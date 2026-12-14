@@ -1,0 +1,2969 @@
+minggu_mulai,jumlah_hari_aktif,minggu_penuh,menu_id,nama_menu,kategori_menu,kategori_web,total_porsi_terjual,total_omzet_rp,jumlah_transaksi
+2025-10-27,2,0,soto-ayam,Soto Ayam Kampung,Makanan,makanan,15,225000,7
+2025-10-27,2,0,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,12,156000,6
+2025-10-27,2,0,indomie,Indomie Rebus/Goreng,Makanan,makanan,1,13000,1
+2025-10-27,2,0,nasi-lele,Nasi Lele,Makanan,makanan,2,34000,1
+2025-10-27,2,0,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,10,202000,6
+2025-10-27,2,0,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,2,56000,2
+2025-10-27,2,0,nasi-bebek,Nasi Bebek,Makanan,makanan,0,0,0
+2025-10-27,2,0,nasi-goreng,Nasi Goreng,Makanan,makanan,5,100000,4
+2025-10-27,2,0,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,4
+2025-10-27,2,0,nasi-nila,Nasi Nila,Makanan,makanan,2,44000,2
+2025-10-27,2,0,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,4
+2025-10-27,2,0,tempe-garit,Tempe Garit,Tambahan,tambahan,4,24000,2
+2025-10-27,2,0,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,1,5000,1
+2025-10-27,2,0,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2025-10-27,2,0,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2025-10-27,2,0,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2025-10-27,2,0,nasi,Nasi,Tambahan,tambahan,0,0,0
+2025-10-27,2,0,mendoan,Mendoan,Snack,snack,4,32000,2
+2025-10-27,2,0,bakwan,Bakwan,Snack,snack,3,24000,3
+2025-10-27,2,0,pisang,Pisang,Snack,snack,4,32000,2
+2025-10-27,2,0,singkong,Singkong,Snack,snack,6,60000,5
+2025-10-27,2,0,tahu-walik,Tahu Walik,Snack,snack,2,20000,1
+2025-10-27,2,0,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,2
+2025-10-27,2,0,kentang,Kentang,Snack,snack,3,30000,2
+2025-10-27,2,0,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,1,12000,1
+2025-10-27,2,0,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2025-10-27,2,0,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,6,90000,3
+2025-10-27,2,0,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2025-10-27,2,0,arjuna,Arjuna,Kopi,kopi,3,60000,2
+2025-10-27,2,0,ayem,Ayem,Kopi,kopi,1,20000,1
+2025-10-27,2,0,tresna,Tresna,Kopi,kopi,0,0,0
+2025-10-27,2,0,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2025-10-27,2,0,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,2,16000,1
+2025-10-27,2,0,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,2
+2025-10-27,2,0,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2025-10-27,2,0,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2025-10-27,2,0,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,2
+2025-10-27,2,0,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2025-10-27,2,0,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2025-10-27,2,0,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,1,6000,1
+2025-10-27,2,0,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,0,0,0
+2025-10-27,2,0,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,7,84000,5
+2025-10-27,2,0,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,1
+2025-10-27,2,0,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,1
+2025-10-27,2,0,madu,Madu,Minuman,teh,0,0,0
+2025-10-27,2,0,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,1
+2025-10-27,2,0,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2025-10-27,2,0,madu-jahe,Madu Jahe,Minuman,wedang,0,0,0
+2025-10-27,2,0,teh,Teh,Minuman,teh,13,65000,7
+2025-10-27,2,0,teh-jahe,Teh Jahe,Minuman,teh,4,40000,2
+2025-10-27,2,0,teh-lemon,Teh Lemon,Minuman,teh,5,60000,4
+2025-10-27,2,0,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2025-10-27,2,0,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2025-10-27,2,0,coklat-wae,Coklat Wae,Minuman,teh,2,30000,1
+2025-10-27,2,0,coklat-susu,Coklat Susu,Minuman,teh,0,0,0
+2025-10-27,2,0,matcha,Matcha,Minuman,teh,17,306000,2
+2025-11-03,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,52,780000,23
+2025-11-03,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,14,182000,8
+2025-11-03,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,9,117000,8
+2025-11-03,7,1,nasi-lele,Nasi Lele,Makanan,makanan,4,66000,4
+2025-11-03,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,6,124000,1
+2025-11-03,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,14,394000,8
+2025-11-03,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,132000,4
+2025-11-03,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,7,140000,4
+2025-11-03,7,1,chicken-steak,Chicken Steak,Makanan,makanan,17,425000,9
+2025-11-03,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,90000,3
+2025-11-03,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,17,255000,10
+2025-11-03,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,10,60000,7
+2025-11-03,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,1
+2025-11-03,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2025-11-03,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2025-11-03,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2025-11-03,7,1,nasi,Nasi,Tambahan,tambahan,8,40000,4
+2025-11-03,7,1,mendoan,Mendoan,Snack,snack,18,144000,12
+2025-11-03,7,1,bakwan,Bakwan,Snack,snack,6,48000,6
+2025-11-03,7,1,pisang,Pisang,Snack,snack,22,176000,13
+2025-11-03,7,1,singkong,Singkong,Snack,snack,5,50000,5
+2025-11-03,7,1,tahu-walik,Tahu Walik,Snack,snack,14,140000,11
+2025-11-03,7,1,tahu-bakso,Tahu Bakso,Snack,snack,15,180000,7
+2025-11-03,7,1,kentang,Kentang,Snack,snack,9,90000,8
+2025-11-03,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,4
+2025-11-03,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,7,84000,3
+2025-11-03,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,4
+2025-11-03,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2025-11-03,7,1,arjuna,Arjuna,Kopi,kopi,5,100000,5
+2025-11-03,7,1,ayem,Ayem,Kopi,kopi,6,120000,4
+2025-11-03,7,1,tresna,Tresna,Kopi,kopi,13,286000,3
+2025-11-03,7,1,filter-coffee,Filter Coffee,Kopi,kopi,4,80000,1
+2025-11-03,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,17,136000,7
+2025-11-03,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,3,30000,2
+2025-11-03,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2025-11-03,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,1
+2025-11-03,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,10,100000,3
+2025-11-03,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,2
+2025-11-03,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,6,90000,4
+2025-11-03,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,2,12000,1
+2025-11-03,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,7
+2025-11-03,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,3
+2025-11-03,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,3
+2025-11-03,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2025-11-03,7,1,madu,Madu,Minuman,teh,2,30000,2
+2025-11-03,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,2
+2025-11-03,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2025-11-03,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,3
+2025-11-03,7,1,teh,Teh,Minuman,teh,40,200000,18
+2025-11-03,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2025-11-03,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,5
+2025-11-03,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,2
+2025-11-03,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2025-11-03,7,1,coklat-wae,Coklat Wae,Minuman,teh,11,165000,6
+2025-11-03,7,1,coklat-susu,Coklat Susu,Minuman,teh,3,54000,3
+2025-11-03,7,1,matcha,Matcha,Minuman,teh,13,234000,4
+2025-11-10,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,27,405000,17
+2025-11-10,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,8,104000,6
+2025-11-10,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,4,52000,3
+2025-11-10,7,1,nasi-lele,Nasi Lele,Makanan,makanan,10,160000,5
+2025-11-10,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,100000,2
+2025-11-10,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,142000,3
+2025-11-10,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,3,99000,3
+2025-11-10,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,9,180000,6
+2025-11-10,7,1,chicken-steak,Chicken Steak,Makanan,makanan,2,50000,2
+2025-11-10,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,90000,3
+2025-11-10,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,5
+2025-11-10,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,4
+2025-11-10,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2025-11-10,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2025-11-10,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2025-11-10,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2025-11-10,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,3
+2025-11-10,7,1,mendoan,Mendoan,Snack,snack,21,168000,15
+2025-11-10,7,1,bakwan,Bakwan,Snack,snack,11,88000,7
+2025-11-10,7,1,pisang,Pisang,Snack,snack,6,48000,5
+2025-11-10,7,1,singkong,Singkong,Snack,snack,5,50000,4
+2025-11-10,7,1,tahu-walik,Tahu Walik,Snack,snack,5,50000,3
+2025-11-10,7,1,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,4
+2025-11-10,7,1,kentang,Kentang,Snack,snack,7,70000,3
+2025-11-10,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,1,12000,1
+2025-11-10,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,9,108000,4
+2025-11-10,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,3
+2025-11-10,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2025-11-10,7,1,arjuna,Arjuna,Kopi,kopi,4,80000,3
+2025-11-10,7,1,ayem,Ayem,Kopi,kopi,4,80000,1
+2025-11-10,7,1,tresna,Tresna,Kopi,kopi,1,22000,1
+2025-11-10,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2025-11-10,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,28,224000,8
+2025-11-10,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,4,40000,4
+2025-11-10,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,2
+2025-11-10,7,1,jahe,Jahe,Wedang/Minuman,wedang,4,28000,2
+2025-11-10,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,3,30000,2
+2025-11-10,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,3
+2025-11-10,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,5,75000,4
+2025-11-10,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,4
+2025-11-10,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,3,18000,2
+2025-11-10,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,3
+2025-11-10,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,5,60000,3
+2025-11-10,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,5,60000,1
+2025-11-10,7,1,madu,Madu,Minuman,teh,1,15000,1
+2025-11-10,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2025-11-10,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2025-11-10,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2025-11-10,7,1,teh,Teh,Minuman,teh,19,95000,11
+2025-11-10,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,1
+2025-11-10,7,1,teh-lemon,Teh Lemon,Minuman,teh,11,132000,3
+2025-11-10,7,1,teh-leci,Teh Leci,Minuman,teh,1,15000,1
+2025-11-10,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,2
+2025-11-10,7,1,coklat-wae,Coklat Wae,Minuman,teh,0,0,0
+2025-11-10,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,6
+2025-11-10,7,1,matcha,Matcha,Minuman,teh,5,90000,3
+2025-11-17,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,34,510000,20
+2025-11-17,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,20,260000,7
+2025-11-17,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,7
+2025-11-17,7,1,nasi-lele,Nasi Lele,Makanan,makanan,5,80000,5
+2025-11-17,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,9,186000,4
+2025-11-17,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,3,84000,3
+2025-11-17,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,66000,1
+2025-11-17,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,11,220000,9
+2025-11-17,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,8
+2025-11-17,7,1,nasi-nila,Nasi Nila,Makanan,makanan,6,134000,4
+2025-11-17,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,14,210000,8
+2025-11-17,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,7
+2025-11-17,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2025-11-17,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,4,24000,2
+2025-11-17,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2025-11-17,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2025-11-17,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,1
+2025-11-17,7,1,mendoan,Mendoan,Snack,snack,16,128000,13
+2025-11-17,7,1,bakwan,Bakwan,Snack,snack,6,48000,5
+2025-11-17,7,1,pisang,Pisang,Snack,snack,15,120000,12
+2025-11-17,7,1,singkong,Singkong,Snack,snack,6,60000,6
+2025-11-17,7,1,tahu-walik,Tahu Walik,Snack,snack,5,50000,5
+2025-11-17,7,1,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,4
+2025-11-17,7,1,kentang,Kentang,Snack,snack,19,190000,12
+2025-11-17,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,3
+2025-11-17,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2025-11-17,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,9,135000,3
+2025-11-17,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2025-11-17,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,5
+2025-11-17,7,1,ayem,Ayem,Kopi,kopi,8,160000,4
+2025-11-17,7,1,tresna,Tresna,Kopi,kopi,7,154000,6
+2025-11-17,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,2
+2025-11-17,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,25,200000,12
+2025-11-17,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,6
+2025-11-17,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,13,156000,2
+2025-11-17,7,1,jahe,Jahe,Wedang/Minuman,wedang,3,21000,3
+2025-11-17,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,3
+2025-11-17,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,3
+2025-11-17,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2025-11-17,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,3
+2025-11-17,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,1,6000,1
+2025-11-17,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,4
+2025-11-17,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,2,24000,2
+2025-11-17,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,1
+2025-11-17,7,1,madu,Madu,Minuman,teh,0,0,0
+2025-11-17,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,5,90000,3
+2025-11-17,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2025-11-17,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2025-11-17,7,1,teh,Teh,Minuman,teh,17,85000,11
+2025-11-17,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,2
+2025-11-17,7,1,teh-lemon,Teh Lemon,Minuman,teh,6,72000,5
+2025-11-17,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,3
+2025-11-17,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2025-11-17,7,1,coklat-wae,Coklat Wae,Minuman,teh,8,120000,6
+2025-11-17,7,1,coklat-susu,Coklat Susu,Minuman,teh,10,180000,7
+2025-11-17,7,1,matcha,Matcha,Minuman,teh,16,288000,8
+2025-11-24,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,43,645000,22
+2025-11-24,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,4,52000,3
+2025-11-24,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,4,52000,3
+2025-11-24,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,100000,5
+2025-11-24,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,9,182000,5
+2025-11-24,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,6,170000,4
+2025-11-24,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,7,235000,6
+2025-11-24,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,15,300000,9
+2025-11-24,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,5
+2025-11-24,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,66000,2
+2025-11-24,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,18,270000,9
+2025-11-24,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,4,24000,2
+2025-11-24,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,5,25000,4
+2025-11-24,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,5,30000,2
+2025-11-24,7,1,kepala,Kepala,Tambahan,tambahan,9,63000,5
+2025-11-24,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,1
+2025-11-24,7,1,nasi,Nasi,Tambahan,tambahan,1,5000,1
+2025-11-24,7,1,mendoan,Mendoan,Snack,snack,27,216000,15
+2025-11-24,7,1,bakwan,Bakwan,Snack,snack,14,112000,11
+2025-11-24,7,1,pisang,Pisang,Snack,snack,21,168000,16
+2025-11-24,7,1,singkong,Singkong,Snack,snack,16,160000,8
+2025-11-24,7,1,tahu-walik,Tahu Walik,Snack,snack,2,20000,2
+2025-11-24,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,2
+2025-11-24,7,1,kentang,Kentang,Snack,snack,5,50000,4
+2025-11-24,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,4,48000,4
+2025-11-24,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,5,60000,5
+2025-11-24,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,15,225000,9
+2025-11-24,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2025-11-24,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,5
+2025-11-24,7,1,ayem,Ayem,Kopi,kopi,3,60000,1
+2025-11-24,7,1,tresna,Tresna,Kopi,kopi,3,66000,2
+2025-11-24,7,1,filter-coffee,Filter Coffee,Kopi,kopi,4,80000,2
+2025-11-24,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,13,104000,8
+2025-11-24,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,12,120000,7
+2025-11-24,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2025-11-24,7,1,jahe,Jahe,Wedang/Minuman,wedang,0,0,0
+2025-11-24,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,16,160000,9
+2025-11-24,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,9,90000,4
+2025-11-24,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,4,60000,2
+2025-11-24,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,3,18000,2
+2025-11-24,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,13,78000,8
+2025-11-24,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,2
+2025-11-24,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,7,84000,4
+2025-11-24,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,1
+2025-11-24,7,1,madu,Madu,Minuman,teh,0,0,0
+2025-11-24,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2025-11-24,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2025-11-24,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2025-11-24,7,1,teh,Teh,Minuman,teh,24,120000,13
+2025-11-24,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2025-11-24,7,1,teh-lemon,Teh Lemon,Minuman,teh,27,324000,8
+2025-11-24,7,1,teh-leci,Teh Leci,Minuman,teh,6,90000,3
+2025-11-24,7,1,kombucha,Kombucha,Minuman,jamu,0,0,0
+2025-11-24,7,1,coklat-wae,Coklat Wae,Minuman,teh,7,105000,4
+2025-11-24,7,1,coklat-susu,Coklat Susu,Minuman,teh,2,36000,2
+2025-11-24,7,1,matcha,Matcha,Minuman,teh,5,90000,4
+2025-12-01,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,32,480000,19
+2025-12-01,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,7,91000,5
+2025-12-01,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,17,221000,11
+2025-12-01,7,1,nasi-lele,Nasi Lele,Makanan,makanan,5,80000,3
+2025-12-01,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,7,140000,6
+2025-12-01,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,140000,3
+2025-12-01,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,66000,2
+2025-12-01,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,8
+2025-12-01,7,1,chicken-steak,Chicken Steak,Makanan,makanan,15,375000,8
+2025-12-01,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,90000,2
+2025-12-01,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,18,270000,7
+2025-12-01,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,6,36000,4
+2025-12-01,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,1
+2025-12-01,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2025-12-01,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2025-12-01,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,2
+2025-12-01,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2025-12-01,7,1,mendoan,Mendoan,Snack,snack,10,80000,9
+2025-12-01,7,1,bakwan,Bakwan,Snack,snack,11,88000,9
+2025-12-01,7,1,pisang,Pisang,Snack,snack,17,136000,14
+2025-12-01,7,1,singkong,Singkong,Snack,snack,6,60000,4
+2025-12-01,7,1,tahu-walik,Tahu Walik,Snack,snack,6,60000,5
+2025-12-01,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2025-12-01,7,1,kentang,Kentang,Snack,snack,11,110000,8
+2025-12-01,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,7
+2025-12-01,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,2
+2025-12-01,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,1,15000,1
+2025-12-01,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2025-12-01,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,5
+2025-12-01,7,1,ayem,Ayem,Kopi,kopi,4,80000,3
+2025-12-01,7,1,tresna,Tresna,Kopi,kopi,7,154000,3
+2025-12-01,7,1,filter-coffee,Filter Coffee,Kopi,kopi,1,20000,1
+2025-12-01,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,13,104000,7
+2025-12-01,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,4
+2025-12-01,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2025-12-01,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2025-12-01,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,10,100000,3
+2025-12-01,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,2
+2025-12-01,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2025-12-01,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,3
+2025-12-01,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,15,90000,9
+2025-12-01,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,8,96000,3
+2025-12-01,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,7,84000,5
+2025-12-01,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,7,84000,3
+2025-12-01,7,1,madu,Madu,Minuman,teh,2,30000,2
+2025-12-01,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2025-12-01,7,1,madu-susu,Madu Susu,Minuman,teh,4,72000,2
+2025-12-01,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2025-12-01,7,1,teh,Teh,Minuman,teh,13,65000,11
+2025-12-01,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,3
+2025-12-01,7,1,teh-lemon,Teh Lemon,Minuman,teh,2,24000,1
+2025-12-01,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2025-12-01,7,1,kombucha,Kombucha,Minuman,jamu,5,85000,4
+2025-12-01,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,5
+2025-12-01,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,6
+2025-12-01,7,1,matcha,Matcha,Minuman,teh,9,162000,6
+2025-12-08,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,39,585000,20
+2025-12-08,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,10,130000,6
+2025-12-08,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,5,65000,3
+2025-12-08,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,118000,6
+2025-12-08,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,9,184000,4
+2025-12-08,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,13,368000,8
+2025-12-08,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,11,367000,7
+2025-12-08,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,22,440000,10
+2025-12-08,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,4
+2025-12-08,7,1,nasi-nila,Nasi Nila,Makanan,makanan,5,112000,4
+2025-12-08,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,20,300000,11
+2025-12-08,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,6,36000,5
+2025-12-08,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,6,30000,3
+2025-12-08,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2025-12-08,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2025-12-08,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,2
+2025-12-08,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,4
+2025-12-08,7,1,mendoan,Mendoan,Snack,snack,29,232000,18
+2025-12-08,7,1,bakwan,Bakwan,Snack,snack,2,16000,2
+2025-12-08,7,1,pisang,Pisang,Snack,snack,18,144000,12
+2025-12-08,7,1,singkong,Singkong,Snack,snack,14,140000,10
+2025-12-08,7,1,tahu-walik,Tahu Walik,Snack,snack,5,50000,5
+2025-12-08,7,1,tahu-bakso,Tahu Bakso,Snack,snack,8,96000,4
+2025-12-08,7,1,kentang,Kentang,Snack,snack,9,90000,7
+2025-12-08,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,16,192000,7
+2025-12-08,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,6,72000,5
+2025-12-08,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,13,195000,8
+2025-12-08,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2025-12-08,7,1,arjuna,Arjuna,Kopi,kopi,23,460000,9
+2025-12-08,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2025-12-08,7,1,tresna,Tresna,Kopi,kopi,3,66000,3
+2025-12-08,7,1,filter-coffee,Filter Coffee,Kopi,kopi,9,180000,4
+2025-12-08,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,17,136000,11
+2025-12-08,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,4
+2025-12-08,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2025-12-08,7,1,jahe,Jahe,Wedang/Minuman,wedang,4,28000,4
+2025-12-08,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,13,130000,10
+2025-12-08,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,2
+2025-12-08,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,5,75000,3
+2025-12-08,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,4,24000,3
+2025-12-08,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,7
+2025-12-08,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,4,48000,3
+2025-12-08,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,11,132000,6
+2025-12-08,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,2
+2025-12-08,7,1,madu,Madu,Minuman,teh,1,15000,1
+2025-12-08,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,2
+2025-12-08,7,1,madu-susu,Madu Susu,Minuman,teh,7,126000,3
+2025-12-08,7,1,madu-jahe,Madu Jahe,Minuman,wedang,10,180000,5
+2025-12-08,7,1,teh,Teh,Minuman,teh,25,125000,10
+2025-12-08,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,1
+2025-12-08,7,1,teh-lemon,Teh Lemon,Minuman,teh,10,120000,7
+2025-12-08,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,3
+2025-12-08,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2025-12-08,7,1,coklat-wae,Coklat Wae,Minuman,teh,2,30000,2
+2025-12-08,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,3
+2025-12-08,7,1,matcha,Matcha,Minuman,teh,12,216000,8
+2025-12-15,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,52,780000,29
+2025-12-15,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,28,364000,11
+2025-12-15,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,16,208000,11
+2025-12-15,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,5
+2025-12-15,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,240000,7
+2025-12-15,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,15,426000,5
+2025-12-15,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,134000,4
+2025-12-15,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,15,300000,11
+2025-12-15,7,1,chicken-steak,Chicken Steak,Makanan,makanan,10,250000,8
+2025-12-15,7,1,nasi-nila,Nasi Nila,Makanan,makanan,10,220000,5
+2025-12-15,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,12,180000,8
+2025-12-15,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,19,114000,11
+2025-12-15,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,10,50000,5
+2025-12-15,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2025-12-15,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2025-12-15,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,2
+2025-12-15,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,5
+2025-12-15,7,1,mendoan,Mendoan,Snack,snack,30,240000,21
+2025-12-15,7,1,bakwan,Bakwan,Snack,snack,11,88000,9
+2025-12-15,7,1,pisang,Pisang,Snack,snack,21,168000,17
+2025-12-15,7,1,singkong,Singkong,Snack,snack,6,60000,6
+2025-12-15,7,1,tahu-walik,Tahu Walik,Snack,snack,19,190000,12
+2025-12-15,7,1,tahu-bakso,Tahu Bakso,Snack,snack,5,60000,3
+2025-12-15,7,1,kentang,Kentang,Snack,snack,14,140000,12
+2025-12-15,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,10,120000,7
+2025-12-15,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,3
+2025-12-15,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,7,105000,4
+2025-12-15,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2025-12-15,7,1,arjuna,Arjuna,Kopi,kopi,17,340000,7
+2025-12-15,7,1,ayem,Ayem,Kopi,kopi,6,120000,4
+2025-12-15,7,1,tresna,Tresna,Kopi,kopi,9,198000,6
+2025-12-15,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,1
+2025-12-15,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,22,176000,10
+2025-12-15,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,13,130000,7
+2025-12-15,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,3
+2025-12-15,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,4
+2025-12-15,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,3
+2025-12-15,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,1,10000,1
+2025-12-15,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,8,120000,2
+2025-12-15,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,7
+2025-12-15,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,17,102000,8
+2025-12-15,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,7
+2025-12-15,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,9,108000,5
+2025-12-15,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,6,72000,2
+2025-12-15,7,1,madu,Madu,Minuman,teh,2,30000,2
+2025-12-15,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2025-12-15,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2025-12-15,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,4
+2025-12-15,7,1,teh,Teh,Minuman,teh,33,165000,20
+2025-12-15,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,2
+2025-12-15,7,1,teh-lemon,Teh Lemon,Minuman,teh,12,144000,6
+2025-12-15,7,1,teh-leci,Teh Leci,Minuman,teh,13,195000,9
+2025-12-15,7,1,kombucha,Kombucha,Minuman,jamu,6,102000,3
+2025-12-15,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,5
+2025-12-15,7,1,coklat-susu,Coklat Susu,Minuman,teh,16,288000,6
+2025-12-15,7,1,matcha,Matcha,Minuman,teh,6,108000,6
+2025-12-22,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,39,585000,24
+2025-12-22,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,12,156000,9
+2025-12-22,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,8
+2025-12-22,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,120000,5
+2025-12-22,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,11,224000,6
+2025-12-22,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,20,562000,8
+2025-12-22,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,10,334000,7
+2025-12-22,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,21,420000,16
+2025-12-22,7,1,chicken-steak,Chicken Steak,Makanan,makanan,5,125000,4
+2025-12-22,7,1,nasi-nila,Nasi Nila,Makanan,makanan,0,0,0
+2025-12-22,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,11,165000,6
+2025-12-22,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,8
+2025-12-22,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2025-12-22,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2025-12-22,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2025-12-22,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2025-12-22,7,1,nasi,Nasi,Tambahan,tambahan,11,55000,8
+2025-12-22,7,1,mendoan,Mendoan,Snack,snack,15,120000,13
+2025-12-22,7,1,bakwan,Bakwan,Snack,snack,8,64000,5
+2025-12-22,7,1,pisang,Pisang,Snack,snack,18,144000,14
+2025-12-22,7,1,singkong,Singkong,Snack,snack,8,80000,4
+2025-12-22,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,6
+2025-12-22,7,1,tahu-bakso,Tahu Bakso,Snack,snack,8,96000,7
+2025-12-22,7,1,kentang,Kentang,Snack,snack,11,110000,10
+2025-12-22,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,15,180000,7
+2025-12-22,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2025-12-22,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,5
+2025-12-22,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2025-12-22,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,6
+2025-12-22,7,1,ayem,Ayem,Kopi,kopi,5,100000,4
+2025-12-22,7,1,tresna,Tresna,Kopi,kopi,11,242000,6
+2025-12-22,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,3
+2025-12-22,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,28,224000,17
+2025-12-22,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,12,120000,7
+2025-12-22,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,3
+2025-12-22,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2025-12-22,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,3,30000,3
+2025-12-22,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,2
+2025-12-22,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,4,60000,3
+2025-12-22,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,4
+2025-12-22,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,2,12000,2
+2025-12-22,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,8,96000,5
+2025-12-22,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,13,156000,4
+2025-12-22,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,2
+2025-12-22,7,1,madu,Madu,Minuman,teh,2,30000,1
+2025-12-22,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,7,126000,3
+2025-12-22,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2025-12-22,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2025-12-22,7,1,teh,Teh,Minuman,teh,49,245000,26
+2025-12-22,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2025-12-22,7,1,teh-lemon,Teh Lemon,Minuman,teh,6,72000,4
+2025-12-22,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,4
+2025-12-22,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2025-12-22,7,1,coklat-wae,Coklat Wae,Minuman,teh,12,180000,7
+2025-12-22,7,1,coklat-susu,Coklat Susu,Minuman,teh,11,198000,6
+2025-12-22,7,1,matcha,Matcha,Minuman,teh,9,162000,6
+2025-12-29,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,30,450000,19
+2025-12-29,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,10,130000,6
+2025-12-29,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,7,91000,5
+2025-12-29,7,1,nasi-lele,Nasi Lele,Makanan,makanan,5,82000,4
+2025-12-29,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,18,364000,11
+2025-12-29,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,6,170000,4
+2025-12-29,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,66000,2
+2025-12-29,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,17,340000,10
+2025-12-29,7,1,chicken-steak,Chicken Steak,Makanan,makanan,12,300000,9
+2025-12-29,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2025-12-29,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,10,150000,9
+2025-12-29,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,3
+2025-12-29,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,2
+2025-12-29,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,4,24000,2
+2025-12-29,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2025-12-29,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2025-12-29,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2025-12-29,7,1,mendoan,Mendoan,Snack,snack,17,136000,14
+2025-12-29,7,1,bakwan,Bakwan,Snack,snack,4,32000,3
+2025-12-29,7,1,pisang,Pisang,Snack,snack,18,144000,14
+2025-12-29,7,1,singkong,Singkong,Snack,snack,11,110000,7
+2025-12-29,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,7
+2025-12-29,7,1,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,3
+2025-12-29,7,1,kentang,Kentang,Snack,snack,8,80000,7
+2025-12-29,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,4
+2025-12-29,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,3
+2025-12-29,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,5,75000,4
+2025-12-29,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2025-12-29,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,8
+2025-12-29,7,1,ayem,Ayem,Kopi,kopi,7,140000,5
+2025-12-29,7,1,tresna,Tresna,Kopi,kopi,8,176000,5
+2025-12-29,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2025-12-29,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,22,176000,16
+2025-12-29,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,6
+2025-12-29,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2025-12-29,7,1,jahe,Jahe,Wedang/Minuman,wedang,3,21000,3
+2025-12-29,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,6,60000,5
+2025-12-29,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,1
+2025-12-29,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2025-12-29,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,3
+2025-12-29,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,14,84000,10
+2025-12-29,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,4,48000,2
+2025-12-29,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,3
+2025-12-29,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2025-12-29,7,1,madu,Madu,Minuman,teh,10,150000,5
+2025-12-29,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,6,108000,3
+2025-12-29,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2025-12-29,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2025-12-29,7,1,teh,Teh,Minuman,teh,21,105000,14
+2025-12-29,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,2
+2025-12-29,7,1,teh-lemon,Teh Lemon,Minuman,teh,6,72000,5
+2025-12-29,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,1
+2025-12-29,7,1,kombucha,Kombucha,Minuman,jamu,4,68000,4
+2025-12-29,7,1,coklat-wae,Coklat Wae,Minuman,teh,3,45000,2
+2025-12-29,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,7
+2025-12-29,7,1,matcha,Matcha,Minuman,teh,17,306000,8
+2026-01-05,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,32,480000,21
+2026-01-05,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,8,104000,8
+2026-01-05,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,3
+2026-01-05,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,4
+2026-01-05,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,17,350000,10
+2026-01-05,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,12,336000,10
+2026-01-05,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,66000,1
+2026-01-05,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,14,280000,8
+2026-01-05,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,9
+2026-01-05,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,68000,2
+2026-01-05,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,16,240000,10
+2026-01-05,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,9,54000,7
+2026-01-05,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,1,5000,1
+2026-01-05,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-01-05,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-01-05,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-01-05,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,3
+2026-01-05,7,1,mendoan,Mendoan,Snack,snack,13,104000,12
+2026-01-05,7,1,bakwan,Bakwan,Snack,snack,7,56000,6
+2026-01-05,7,1,pisang,Pisang,Snack,snack,9,72000,9
+2026-01-05,7,1,singkong,Singkong,Snack,snack,5,50000,4
+2026-01-05,7,1,tahu-walik,Tahu Walik,Snack,snack,9,90000,6
+2026-01-05,7,1,tahu-bakso,Tahu Bakso,Snack,snack,0,0,0
+2026-01-05,7,1,kentang,Kentang,Snack,snack,23,230000,14
+2026-01-05,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,6
+2026-01-05,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,2
+2026-01-05,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,18,270000,6
+2026-01-05,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-01-05,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,5
+2026-01-05,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-01-05,7,1,tresna,Tresna,Kopi,kopi,10,220000,5
+2026-01-05,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,3
+2026-01-05,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,13,104000,8
+2026-01-05,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,4
+2026-01-05,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-01-05,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2026-01-05,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,4
+2026-01-05,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,2
+2026-01-05,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,6,90000,4
+2026-01-05,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,6
+2026-01-05,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,10,60000,6
+2026-01-05,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,11,132000,6
+2026-01-05,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,3
+2026-01-05,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-01-05,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-01-05,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-01-05,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-01-05,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,2
+2026-01-05,7,1,teh,Teh,Minuman,teh,35,175000,20
+2026-01-05,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,2
+2026-01-05,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,4
+2026-01-05,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,2
+2026-01-05,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2026-01-05,7,1,coklat-wae,Coklat Wae,Minuman,teh,2,30000,2
+2026-01-05,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,4
+2026-01-05,7,1,matcha,Matcha,Minuman,teh,1,18000,1
+2026-01-12,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,33,495000,25
+2026-01-12,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,10,130000,6
+2026-01-12,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,9
+2026-01-12,7,1,nasi-lele,Nasi Lele,Makanan,makanan,11,180000,7
+2026-01-12,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,6,122000,4
+2026-01-12,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,14,396000,8
+2026-01-12,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,5,165000,4
+2026-01-12,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,12,240000,11
+2026-01-12,7,1,chicken-steak,Chicken Steak,Makanan,makanan,13,325000,8
+2026-01-12,7,1,nasi-nila,Nasi Nila,Makanan,makanan,0,0,0
+2026-01-12,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,9,135000,8
+2026-01-12,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,14,84000,9
+2026-01-12,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,6,30000,3
+2026-01-12,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-01-12,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-01-12,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-01-12,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,3
+2026-01-12,7,1,mendoan,Mendoan,Snack,snack,28,224000,16
+2026-01-12,7,1,bakwan,Bakwan,Snack,snack,8,64000,8
+2026-01-12,7,1,pisang,Pisang,Snack,snack,15,120000,15
+2026-01-12,7,1,singkong,Singkong,Snack,snack,4,40000,4
+2026-01-12,7,1,tahu-walik,Tahu Walik,Snack,snack,6,60000,5
+2026-01-12,7,1,tahu-bakso,Tahu Bakso,Snack,snack,6,72000,6
+2026-01-12,7,1,kentang,Kentang,Snack,snack,8,80000,8
+2026-01-12,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,3
+2026-01-12,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-01-12,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,5,75000,4
+2026-01-12,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-01-12,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,5
+2026-01-12,7,1,ayem,Ayem,Kopi,kopi,8,160000,4
+2026-01-12,7,1,tresna,Tresna,Kopi,kopi,18,396000,8
+2026-01-12,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,5
+2026-01-12,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,18,144000,11
+2026-01-12,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,6
+2026-01-12,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,5,60000,4
+2026-01-12,7,1,jahe,Jahe,Wedang/Minuman,wedang,9,63000,5
+2026-01-12,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,6,60000,5
+2026-01-12,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,2
+2026-01-12,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,7,105000,4
+2026-01-12,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,10,60000,7
+2026-01-12,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,4
+2026-01-12,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,10,120000,7
+2026-01-12,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,2,24000,2
+2026-01-12,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,7,84000,4
+2026-01-12,7,1,madu,Madu,Minuman,teh,2,30000,1
+2026-01-12,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-01-12,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2026-01-12,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,2
+2026-01-12,7,1,teh,Teh,Minuman,teh,40,200000,24
+2026-01-12,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-01-12,7,1,teh-lemon,Teh Lemon,Minuman,teh,14,168000,8
+2026-01-12,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,1
+2026-01-12,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-01-12,7,1,coklat-wae,Coklat Wae,Minuman,teh,10,150000,5
+2026-01-12,7,1,coklat-susu,Coklat Susu,Minuman,teh,5,90000,3
+2026-01-12,7,1,matcha,Matcha,Minuman,teh,10,180000,6
+2026-01-19,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,40,600000,23
+2026-01-19,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,2,26000,2
+2026-01-19,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,5
+2026-01-19,7,1,nasi-lele,Nasi Lele,Makanan,makanan,12,196000,2
+2026-01-19,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,244000,8
+2026-01-19,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,4,112000,3
+2026-01-19,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,1,35000,1
+2026-01-19,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,15,300000,9
+2026-01-19,7,1,chicken-steak,Chicken Steak,Makanan,makanan,25,625000,10
+2026-01-19,7,1,nasi-nila,Nasi Nila,Makanan,makanan,2,44000,2
+2026-01-19,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,19,285000,13
+2026-01-19,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,3
+2026-01-19,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,4
+2026-01-19,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-01-19,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-01-19,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-01-19,7,1,nasi,Nasi,Tambahan,tambahan,3,15000,3
+2026-01-19,7,1,mendoan,Mendoan,Snack,snack,24,192000,18
+2026-01-19,7,1,bakwan,Bakwan,Snack,snack,8,64000,7
+2026-01-19,7,1,pisang,Pisang,Snack,snack,18,144000,12
+2026-01-19,7,1,singkong,Singkong,Snack,snack,7,70000,5
+2026-01-19,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,7
+2026-01-19,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-01-19,7,1,kentang,Kentang,Snack,snack,8,80000,6
+2026-01-19,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,3,36000,2
+2026-01-19,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-01-19,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,3,45000,3
+2026-01-19,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-01-19,7,1,arjuna,Arjuna,Kopi,kopi,14,280000,6
+2026-01-19,7,1,ayem,Ayem,Kopi,kopi,5,100000,4
+2026-01-19,7,1,tresna,Tresna,Kopi,kopi,5,110000,2
+2026-01-19,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,3
+2026-01-19,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,24,192000,9
+2026-01-19,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,12,120000,10
+2026-01-19,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2026-01-19,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-01-19,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,15,150000,12
+2026-01-19,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,1
+2026-01-19,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-01-19,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,3,18000,2
+2026-01-19,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,8
+2026-01-19,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,7,84000,2
+2026-01-19,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,2,24000,2
+2026-01-19,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,1,12000,1
+2026-01-19,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-01-19,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,1
+2026-01-19,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-01-19,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,1
+2026-01-19,7,1,teh,Teh,Minuman,teh,44,220000,17
+2026-01-19,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-01-19,7,1,teh-lemon,Teh Lemon,Minuman,teh,3,36000,2
+2026-01-19,7,1,teh-leci,Teh Leci,Minuman,teh,3,45000,2
+2026-01-19,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,2
+2026-01-19,7,1,coklat-wae,Coklat Wae,Minuman,teh,21,315000,10
+2026-01-19,7,1,coklat-susu,Coklat Susu,Minuman,teh,14,252000,7
+2026-01-19,7,1,matcha,Matcha,Minuman,teh,5,90000,4
+2026-01-26,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,47,705000,27
+2026-01-26,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,11,143000,9
+2026-01-26,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,9,117000,9
+2026-01-26,7,1,nasi-lele,Nasi Lele,Makanan,makanan,8,130000,6
+2026-01-26,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,242000,6
+2026-01-26,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,10,282000,6
+2026-01-26,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,200000,4
+2026-01-26,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,9,180000,7
+2026-01-26,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,5
+2026-01-26,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,88000,1
+2026-01-26,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,17,255000,8
+2026-01-26,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,5
+2026-01-26,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-01-26,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-01-26,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-01-26,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,4,20000,3
+2026-01-26,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,4
+2026-01-26,7,1,mendoan,Mendoan,Snack,snack,19,152000,13
+2026-01-26,7,1,bakwan,Bakwan,Snack,snack,10,80000,9
+2026-01-26,7,1,pisang,Pisang,Snack,snack,14,112000,12
+2026-01-26,7,1,singkong,Singkong,Snack,snack,5,50000,5
+2026-01-26,7,1,tahu-walik,Tahu Walik,Snack,snack,11,110000,8
+2026-01-26,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,2
+2026-01-26,7,1,kentang,Kentang,Snack,snack,15,150000,13
+2026-01-26,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,6,72000,4
+2026-01-26,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-01-26,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,5,75000,2
+2026-01-26,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-01-26,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,7
+2026-01-26,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-01-26,7,1,tresna,Tresna,Kopi,kopi,3,66000,2
+2026-01-26,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,2
+2026-01-26,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,16,128000,11
+2026-01-26,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,8,80000,6
+2026-01-26,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,2
+2026-01-26,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,1
+2026-01-26,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,3
+2026-01-26,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,4
+2026-01-26,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-01-26,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,4,24000,4
+2026-01-26,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,8
+2026-01-26,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,6
+2026-01-26,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,11,132000,5
+2026-01-26,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,1,12000,1
+2026-01-26,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-01-26,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-01-26,7,1,madu-susu,Madu Susu,Minuman,teh,4,72000,1
+2026-01-26,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,1
+2026-01-26,7,1,teh,Teh,Minuman,teh,38,190000,21
+2026-01-26,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-01-26,7,1,teh-lemon,Teh Lemon,Minuman,teh,14,168000,8
+2026-01-26,7,1,teh-leci,Teh Leci,Minuman,teh,3,45000,3
+2026-01-26,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,3
+2026-01-26,7,1,coklat-wae,Coklat Wae,Minuman,teh,3,45000,3
+2026-01-26,7,1,coklat-susu,Coklat Susu,Minuman,teh,6,108000,3
+2026-01-26,7,1,matcha,Matcha,Minuman,teh,30,540000,13
+2026-02-02,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,27,405000,16
+2026-02-02,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,16,208000,13
+2026-02-02,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,3,39000,1
+2026-02-02,7,1,nasi-lele,Nasi Lele,Makanan,makanan,1,16000,1
+2026-02-02,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,11,222000,9
+2026-02-02,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,196000,7
+2026-02-02,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,5,167000,2
+2026-02-02,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,6
+2026-02-02,7,1,chicken-steak,Chicken Steak,Makanan,makanan,8,200000,5
+2026-02-02,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2026-02-02,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,1,15000,1
+2026-02-02,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,13,78000,8
+2026-02-02,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,3
+2026-02-02,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,1
+2026-02-02,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-02-02,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-02-02,7,1,nasi,Nasi,Tambahan,tambahan,1,5000,1
+2026-02-02,7,1,mendoan,Mendoan,Snack,snack,15,120000,11
+2026-02-02,7,1,bakwan,Bakwan,Snack,snack,6,48000,5
+2026-02-02,7,1,pisang,Pisang,Snack,snack,6,48000,5
+2026-02-02,7,1,singkong,Singkong,Snack,snack,12,120000,9
+2026-02-02,7,1,tahu-walik,Tahu Walik,Snack,snack,5,50000,4
+2026-02-02,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-02-02,7,1,kentang,Kentang,Snack,snack,13,130000,9
+2026-02-02,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,1,12000,1
+2026-02-02,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,5,60000,2
+2026-02-02,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,3
+2026-02-02,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-02-02,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,6
+2026-02-02,7,1,ayem,Ayem,Kopi,kopi,7,140000,4
+2026-02-02,7,1,tresna,Tresna,Kopi,kopi,6,132000,4
+2026-02-02,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,2
+2026-02-02,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,10,80000,5
+2026-02-02,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,6
+2026-02-02,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-02-02,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,2
+2026-02-02,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,2,20000,2
+2026-02-02,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,4
+2026-02-02,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,1
+2026-02-02,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,3
+2026-02-02,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,2
+2026-02-02,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,2
+2026-02-02,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,0,0,0
+2026-02-02,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,3
+2026-02-02,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-02-02,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-02-02,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,1
+2026-02-02,7,1,madu-jahe,Madu Jahe,Minuman,wedang,6,108000,3
+2026-02-02,7,1,teh,Teh,Minuman,teh,21,105000,11
+2026-02-02,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-02-02,7,1,teh-lemon,Teh Lemon,Minuman,teh,3,36000,1
+2026-02-02,7,1,teh-leci,Teh Leci,Minuman,teh,1,15000,1
+2026-02-02,7,1,kombucha,Kombucha,Minuman,jamu,6,102000,5
+2026-02-02,7,1,coklat-wae,Coklat Wae,Minuman,teh,2,30000,2
+2026-02-02,7,1,coklat-susu,Coklat Susu,Minuman,teh,10,180000,6
+2026-02-02,7,1,matcha,Matcha,Minuman,teh,6,108000,4
+2026-02-09,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,36,540000,20
+2026-02-09,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,5,65000,4
+2026-02-09,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,18,234000,7
+2026-02-09,7,1,nasi-lele,Nasi Lele,Makanan,makanan,2,32000,1
+2026-02-09,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,7,142000,5
+2026-02-09,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,6,168000,5
+2026-02-09,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,68000,1
+2026-02-09,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,16,320000,11
+2026-02-09,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,5
+2026-02-09,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,68000,3
+2026-02-09,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,14,210000,8
+2026-02-09,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,8,48000,7
+2026-02-09,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,3
+2026-02-09,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-02-09,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-02-09,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-02-09,7,1,nasi,Nasi,Tambahan,tambahan,8,40000,5
+2026-02-09,7,1,mendoan,Mendoan,Snack,snack,15,120000,13
+2026-02-09,7,1,bakwan,Bakwan,Snack,snack,5,40000,3
+2026-02-09,7,1,pisang,Pisang,Snack,snack,13,104000,12
+2026-02-09,7,1,singkong,Singkong,Snack,snack,7,70000,6
+2026-02-09,7,1,tahu-walik,Tahu Walik,Snack,snack,10,100000,5
+2026-02-09,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,2
+2026-02-09,7,1,kentang,Kentang,Snack,snack,17,170000,10
+2026-02-09,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,3,36000,3
+2026-02-09,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,5,60000,3
+2026-02-09,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,4
+2026-02-09,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-02-09,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,5
+2026-02-09,7,1,ayem,Ayem,Kopi,kopi,0,0,0
+2026-02-09,7,1,tresna,Tresna,Kopi,kopi,7,154000,4
+2026-02-09,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2026-02-09,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,25,200000,13
+2026-02-09,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,7,70000,5
+2026-02-09,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,19,228000,3
+2026-02-09,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-02-09,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,11,110000,5
+2026-02-09,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2026-02-09,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-02-09,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,2
+2026-02-09,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,2,12000,2
+2026-02-09,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,1,12000,1
+2026-02-09,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,0,0,0
+2026-02-09,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,3
+2026-02-09,7,1,madu,Madu,Minuman,teh,4,60000,2
+2026-02-09,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-02-09,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-02-09,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,3
+2026-02-09,7,1,teh,Teh,Minuman,teh,12,60000,8
+2026-02-09,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,1
+2026-02-09,7,1,teh-lemon,Teh Lemon,Minuman,teh,2,24000,2
+2026-02-09,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,3
+2026-02-09,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,2
+2026-02-09,7,1,coklat-wae,Coklat Wae,Minuman,teh,14,210000,8
+2026-02-09,7,1,coklat-susu,Coklat Susu,Minuman,teh,11,198000,6
+2026-02-09,7,1,matcha,Matcha,Minuman,teh,0,0,0
+2026-02-16,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,36,540000,21
+2026-02-16,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,2,26000,2
+2026-02-16,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,7
+2026-02-16,7,1,nasi-lele,Nasi Lele,Makanan,makanan,3,48000,2
+2026-02-16,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,9,184000,6
+2026-02-16,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,3,84000,3
+2026-02-16,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,202000,2
+2026-02-16,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,16,320000,10
+2026-02-16,7,1,chicken-steak,Chicken Steak,Makanan,makanan,8,200000,2
+2026-02-16,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2026-02-16,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,5,75000,4
+2026-02-16,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,10,60000,8
+2026-02-16,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-02-16,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-02-16,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,1
+2026-02-16,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,3
+2026-02-16,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2026-02-16,7,1,mendoan,Mendoan,Snack,snack,16,128000,10
+2026-02-16,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-02-16,7,1,pisang,Pisang,Snack,snack,7,56000,5
+2026-02-16,7,1,singkong,Singkong,Snack,snack,3,30000,3
+2026-02-16,7,1,tahu-walik,Tahu Walik,Snack,snack,5,50000,4
+2026-02-16,7,1,tahu-bakso,Tahu Bakso,Snack,snack,13,156000,7
+2026-02-16,7,1,kentang,Kentang,Snack,snack,9,90000,8
+2026-02-16,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,5
+2026-02-16,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-02-16,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,3,45000,3
+2026-02-16,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,1
+2026-02-16,7,1,arjuna,Arjuna,Kopi,kopi,3,60000,2
+2026-02-16,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-02-16,7,1,tresna,Tresna,Kopi,kopi,7,154000,3
+2026-02-16,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,1
+2026-02-16,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,8,64000,5
+2026-02-16,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,3,30000,2
+2026-02-16,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,2
+2026-02-16,7,1,jahe,Jahe,Wedang/Minuman,wedang,3,21000,1
+2026-02-16,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,16,160000,7
+2026-02-16,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,4
+2026-02-16,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-02-16,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,2
+2026-02-16,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,10,60000,8
+2026-02-16,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,5
+2026-02-16,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,6,72000,4
+2026-02-16,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,3
+2026-02-16,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-02-16,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-02-16,7,1,madu-susu,Madu Susu,Minuman,teh,5,90000,2
+2026-02-16,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2026-02-16,7,1,teh,Teh,Minuman,teh,17,85000,12
+2026-02-16,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-02-16,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,6
+2026-02-16,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,4
+2026-02-16,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-02-16,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,4
+2026-02-16,7,1,coklat-susu,Coklat Susu,Minuman,teh,28,504000,8
+2026-02-16,7,1,matcha,Matcha,Minuman,teh,7,126000,5
+2026-02-23,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,24,360000,19
+2026-02-23,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,9,117000,7
+2026-02-23,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,9
+2026-02-23,7,1,nasi-lele,Nasi Lele,Makanan,makanan,2,32000,2
+2026-02-23,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,6,120000,5
+2026-02-23,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,10,280000,6
+2026-02-23,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,200000,5
+2026-02-23,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,11,220000,9
+2026-02-23,7,1,chicken-steak,Chicken Steak,Makanan,makanan,7,175000,5
+2026-02-23,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,24000,1
+2026-02-23,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,22,330000,15
+2026-02-23,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,10,60000,5
+2026-02-23,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,2
+2026-02-23,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-02-23,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-02-23,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-02-23,7,1,nasi,Nasi,Tambahan,tambahan,7,35000,5
+2026-02-23,7,1,mendoan,Mendoan,Snack,snack,18,144000,13
+2026-02-23,7,1,bakwan,Bakwan,Snack,snack,9,72000,9
+2026-02-23,7,1,pisang,Pisang,Snack,snack,11,88000,11
+2026-02-23,7,1,singkong,Singkong,Snack,snack,6,60000,6
+2026-02-23,7,1,tahu-walik,Tahu Walik,Snack,snack,6,60000,5
+2026-02-23,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,2
+2026-02-23,7,1,kentang,Kentang,Snack,snack,11,110000,9
+2026-02-23,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,12,144000,9
+2026-02-23,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,3
+2026-02-23,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,5,75000,3
+2026-02-23,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-02-23,7,1,arjuna,Arjuna,Kopi,kopi,19,380000,12
+2026-02-23,7,1,ayem,Ayem,Kopi,kopi,4,80000,2
+2026-02-23,7,1,tresna,Tresna,Kopi,kopi,4,88000,3
+2026-02-23,7,1,filter-coffee,Filter Coffee,Kopi,kopi,6,120000,3
+2026-02-23,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,20,160000,13
+2026-02-23,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,16,160000,9
+2026-02-23,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-02-23,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-02-23,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,2,20000,2
+2026-02-23,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,3
+2026-02-23,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,3
+2026-02-23,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,0,0,0
+2026-02-23,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,7,42000,3
+2026-02-23,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,3
+2026-02-23,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,6,72000,5
+2026-02-23,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,5,60000,3
+2026-02-23,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-02-23,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-02-23,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2026-02-23,7,1,madu-jahe,Madu Jahe,Minuman,wedang,0,0,0
+2026-02-23,7,1,teh,Teh,Minuman,teh,25,125000,16
+2026-02-23,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-02-23,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,6
+2026-02-23,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,2
+2026-02-23,7,1,kombucha,Kombucha,Minuman,jamu,0,0,0
+2026-02-23,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,4
+2026-02-23,7,1,coklat-susu,Coklat Susu,Minuman,teh,4,72000,4
+2026-02-23,7,1,matcha,Matcha,Minuman,teh,12,216000,8
+2026-03-02,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,40,600000,24
+2026-03-02,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,17,221000,9
+2026-03-02,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,19,247000,14
+2026-03-02,7,1,nasi-lele,Nasi Lele,Makanan,makanan,4,68000,4
+2026-03-02,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,7,144000,5
+2026-03-02,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,8,224000,5
+2026-03-02,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,0,0,0
+2026-03-02,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,22,440000,13
+2026-03-02,7,1,chicken-steak,Chicken Steak,Makanan,makanan,10,250000,6
+2026-03-02,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,68000,1
+2026-03-02,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,11,165000,6
+2026-03-02,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,4
+2026-03-02,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,3
+2026-03-02,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,1
+2026-03-02,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-03-02,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,6,30000,2
+2026-03-02,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2026-03-02,7,1,mendoan,Mendoan,Snack,snack,13,104000,10
+2026-03-02,7,1,bakwan,Bakwan,Snack,snack,15,120000,13
+2026-03-02,7,1,pisang,Pisang,Snack,snack,11,88000,6
+2026-03-02,7,1,singkong,Singkong,Snack,snack,19,190000,12
+2026-03-02,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,7
+2026-03-02,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-03-02,7,1,kentang,Kentang,Snack,snack,8,80000,7
+2026-03-02,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,4
+2026-03-02,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2026-03-02,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,4
+2026-03-02,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-03-02,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,4
+2026-03-02,7,1,ayem,Ayem,Kopi,kopi,5,100000,2
+2026-03-02,7,1,tresna,Tresna,Kopi,kopi,5,110000,4
+2026-03-02,7,1,filter-coffee,Filter Coffee,Kopi,kopi,9,180000,3
+2026-03-02,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,19,152000,12
+2026-03-02,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,12,120000,8
+2026-03-02,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2026-03-02,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-03-02,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,8,80000,6
+2026-03-02,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,2
+2026-03-02,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-03-02,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,15,90000,9
+2026-03-02,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,12,72000,8
+2026-03-02,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,2
+2026-03-02,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,10,120000,5
+2026-03-02,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,1,12000,1
+2026-03-02,7,1,madu,Madu,Minuman,teh,4,60000,2
+2026-03-02,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,2
+2026-03-02,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,1
+2026-03-02,7,1,madu-jahe,Madu Jahe,Minuman,wedang,8,144000,4
+2026-03-02,7,1,teh,Teh,Minuman,teh,24,120000,15
+2026-03-02,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-03-02,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,6
+2026-03-02,7,1,teh-leci,Teh Leci,Minuman,teh,14,210000,7
+2026-03-02,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-03-02,7,1,coklat-wae,Coklat Wae,Minuman,teh,1,15000,1
+2026-03-02,7,1,coklat-susu,Coklat Susu,Minuman,teh,9,162000,8
+2026-03-02,7,1,matcha,Matcha,Minuman,teh,8,144000,4
+2026-03-09,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,39,585000,23
+2026-03-09,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,17,221000,11
+2026-03-09,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,11,143000,8
+2026-03-09,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,116000,5
+2026-03-09,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,15,302000,8
+2026-03-09,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,308000,7
+2026-03-09,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,136000,3
+2026-03-09,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,22,440000,15
+2026-03-09,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,5
+2026-03-09,7,1,nasi-nila,Nasi Nila,Makanan,makanan,6,132000,3
+2026-03-09,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,10,150000,7
+2026-03-09,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,7
+2026-03-09,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-03-09,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-03-09,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,1
+2026-03-09,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,3
+2026-03-09,7,1,nasi,Nasi,Tambahan,tambahan,11,55000,8
+2026-03-09,7,1,mendoan,Mendoan,Snack,snack,18,144000,14
+2026-03-09,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-03-09,7,1,pisang,Pisang,Snack,snack,18,144000,11
+2026-03-09,7,1,singkong,Singkong,Snack,snack,17,170000,11
+2026-03-09,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,7
+2026-03-09,7,1,tahu-bakso,Tahu Bakso,Snack,snack,7,84000,5
+2026-03-09,7,1,kentang,Kentang,Snack,snack,7,70000,7
+2026-03-09,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,13,156000,7
+2026-03-09,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,5,60000,3
+2026-03-09,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,3
+2026-03-09,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,6,90000,3
+2026-03-09,7,1,arjuna,Arjuna,Kopi,kopi,18,360000,9
+2026-03-09,7,1,ayem,Ayem,Kopi,kopi,3,60000,2
+2026-03-09,7,1,tresna,Tresna,Kopi,kopi,4,88000,1
+2026-03-09,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,2
+2026-03-09,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,32,256000,15
+2026-03-09,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,16,160000,9
+2026-03-09,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,5,60000,2
+2026-03-09,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,1
+2026-03-09,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,3
+2026-03-09,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,4
+2026-03-09,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-03-09,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,9,54000,5
+2026-03-09,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,8,48000,3
+2026-03-09,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,2
+2026-03-09,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,14,168000,7
+2026-03-09,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2026-03-09,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-03-09,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,1
+2026-03-09,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-03-09,7,1,madu-jahe,Madu Jahe,Minuman,wedang,6,108000,4
+2026-03-09,7,1,teh,Teh,Minuman,teh,26,130000,17
+2026-03-09,7,1,teh-jahe,Teh Jahe,Minuman,teh,5,50000,4
+2026-03-09,7,1,teh-lemon,Teh Lemon,Minuman,teh,6,72000,6
+2026-03-09,7,1,teh-leci,Teh Leci,Minuman,teh,6,90000,4
+2026-03-09,7,1,kombucha,Kombucha,Minuman,jamu,0,0,0
+2026-03-09,7,1,coklat-wae,Coklat Wae,Minuman,teh,10,150000,3
+2026-03-09,7,1,coklat-susu,Coklat Susu,Minuman,teh,4,72000,4
+2026-03-09,7,1,matcha,Matcha,Minuman,teh,7,126000,4
+2026-03-16,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,18,270000,15
+2026-03-16,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,8,104000,6
+2026-03-16,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,4,52000,4
+2026-03-16,7,1,nasi-lele,Nasi Lele,Makanan,makanan,3,50000,3
+2026-03-16,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,15,306000,13
+2026-03-16,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,22,620000,12
+2026-03-16,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,66000,2
+2026-03-16,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,14,280000,8
+2026-03-16,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,8
+2026-03-16,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,68000,2
+2026-03-16,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,14,210000,10
+2026-03-16,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,5
+2026-03-16,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-03-16,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,2
+2026-03-16,7,1,kepala,Kepala,Tambahan,tambahan,4,28000,2
+2026-03-16,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,5,25000,2
+2026-03-16,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,4
+2026-03-16,7,1,mendoan,Mendoan,Snack,snack,12,96000,11
+2026-03-16,7,1,bakwan,Bakwan,Snack,snack,10,80000,6
+2026-03-16,7,1,pisang,Pisang,Snack,snack,11,88000,7
+2026-03-16,7,1,singkong,Singkong,Snack,snack,10,100000,7
+2026-03-16,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,6
+2026-03-16,7,1,tahu-bakso,Tahu Bakso,Snack,snack,5,60000,4
+2026-03-16,7,1,kentang,Kentang,Snack,snack,6,60000,5
+2026-03-16,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,6
+2026-03-16,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,2
+2026-03-16,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,6,90000,4
+2026-03-16,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-03-16,7,1,arjuna,Arjuna,Kopi,kopi,17,340000,10
+2026-03-16,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-03-16,7,1,tresna,Tresna,Kopi,kopi,6,132000,4
+2026-03-16,7,1,filter-coffee,Filter Coffee,Kopi,kopi,1,20000,1
+2026-03-16,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,14,112000,13
+2026-03-16,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,15,150000,7
+2026-03-16,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,3
+2026-03-16,7,1,jahe,Jahe,Wedang/Minuman,wedang,7,49000,4
+2026-03-16,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,4
+2026-03-16,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,5,50000,3
+2026-03-16,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,6,90000,4
+2026-03-16,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,9,54000,4
+2026-03-16,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,5,30000,5
+2026-03-16,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,4
+2026-03-16,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,0,0,0
+2026-03-16,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,5,60000,4
+2026-03-16,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-03-16,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,4,72000,2
+2026-03-16,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-03-16,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2026-03-16,7,1,teh,Teh,Minuman,teh,30,150000,16
+2026-03-16,7,1,teh-jahe,Teh Jahe,Minuman,teh,5,50000,2
+2026-03-16,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,3
+2026-03-16,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,2
+2026-03-16,7,1,kombucha,Kombucha,Minuman,jamu,7,119000,2
+2026-03-16,7,1,coklat-wae,Coklat Wae,Minuman,teh,6,90000,4
+2026-03-16,7,1,coklat-susu,Coklat Susu,Minuman,teh,3,54000,2
+2026-03-16,7,1,matcha,Matcha,Minuman,teh,8,144000,5
+2026-03-23,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,39,585000,24
+2026-03-23,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,13,169000,10
+2026-03-23,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,8
+2026-03-23,7,1,nasi-lele,Nasi Lele,Makanan,makanan,14,234000,9
+2026-03-23,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,14,280000,7
+2026-03-23,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,6,168000,3
+2026-03-23,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,202000,4
+2026-03-23,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,11,220000,10
+2026-03-23,7,1,chicken-steak,Chicken Steak,Makanan,makanan,3,75000,3
+2026-03-23,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,66000,3
+2026-03-23,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,1,15000,1
+2026-03-23,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,8
+2026-03-23,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,7,35000,4
+2026-03-23,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-03-23,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-03-23,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-03-23,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,4
+2026-03-23,7,1,mendoan,Mendoan,Snack,snack,20,160000,12
+2026-03-23,7,1,bakwan,Bakwan,Snack,snack,6,48000,5
+2026-03-23,7,1,pisang,Pisang,Snack,snack,8,64000,7
+2026-03-23,7,1,singkong,Singkong,Snack,snack,8,80000,6
+2026-03-23,7,1,tahu-walik,Tahu Walik,Snack,snack,4,40000,3
+2026-03-23,7,1,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,4
+2026-03-23,7,1,kentang,Kentang,Snack,snack,10,100000,9
+2026-03-23,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,3,36000,3
+2026-03-23,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2026-03-23,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,3
+2026-03-23,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-03-23,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,6
+2026-03-23,7,1,ayem,Ayem,Kopi,kopi,5,100000,2
+2026-03-23,7,1,tresna,Tresna,Kopi,kopi,3,66000,3
+2026-03-23,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-03-23,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,15,120000,12
+2026-03-23,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,5
+2026-03-23,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2026-03-23,7,1,jahe,Jahe,Wedang/Minuman,wedang,7,49000,2
+2026-03-23,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,7,70000,3
+2026-03-23,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,2
+2026-03-23,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-03-23,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,2
+2026-03-23,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,1,6000,1
+2026-03-23,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,8,96000,5
+2026-03-23,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,6,72000,4
+2026-03-23,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-03-23,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-03-23,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,2
+2026-03-23,7,1,madu-susu,Madu Susu,Minuman,teh,5,90000,3
+2026-03-23,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,4
+2026-03-23,7,1,teh,Teh,Minuman,teh,33,165000,13
+2026-03-23,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-03-23,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,3
+2026-03-23,7,1,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2026-03-23,7,1,kombucha,Kombucha,Minuman,jamu,6,102000,3
+2026-03-23,7,1,coklat-wae,Coklat Wae,Minuman,teh,9,135000,4
+2026-03-23,7,1,coklat-susu,Coklat Susu,Minuman,teh,8,144000,7
+2026-03-23,7,1,matcha,Matcha,Minuman,teh,3,54000,2
+2026-03-30,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,36,540000,25
+2026-03-30,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,13,169000,10
+2026-03-30,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,7,91000,5
+2026-03-30,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,100000,5
+2026-03-30,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,262000,9
+2026-03-30,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,196000,5
+2026-03-30,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,198000,4
+2026-03-30,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,21,420000,10
+2026-03-30,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,10
+2026-03-30,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,90000,3
+2026-03-30,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,10,150000,7
+2026-03-30,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,1,6000,1
+2026-03-30,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,2
+2026-03-30,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,1
+2026-03-30,7,1,kepala,Kepala,Tambahan,tambahan,5,35000,3
+2026-03-30,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-03-30,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,4
+2026-03-30,7,1,mendoan,Mendoan,Snack,snack,20,160000,16
+2026-03-30,7,1,bakwan,Bakwan,Snack,snack,9,72000,8
+2026-03-30,7,1,pisang,Pisang,Snack,snack,12,96000,12
+2026-03-30,7,1,singkong,Singkong,Snack,snack,9,90000,9
+2026-03-30,7,1,tahu-walik,Tahu Walik,Snack,snack,10,100000,8
+2026-03-30,7,1,tahu-bakso,Tahu Bakso,Snack,snack,8,96000,6
+2026-03-30,7,1,kentang,Kentang,Snack,snack,10,100000,9
+2026-03-30,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,11,132000,7
+2026-03-30,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,3
+2026-03-30,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,7,105000,5
+2026-03-30,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-03-30,7,1,arjuna,Arjuna,Kopi,kopi,12,240000,8
+2026-03-30,7,1,ayem,Ayem,Kopi,kopi,6,120000,5
+2026-03-30,7,1,tresna,Tresna,Kopi,kopi,9,198000,6
+2026-03-30,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,2
+2026-03-30,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,12,96000,8
+2026-03-30,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,5,50000,3
+2026-03-30,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,6,72000,4
+2026-03-30,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2026-03-30,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,3
+2026-03-30,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2026-03-30,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,7,105000,3
+2026-03-30,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,5
+2026-03-30,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,4
+2026-03-30,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,4
+2026-03-30,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,2
+2026-03-30,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,2
+2026-03-30,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-03-30,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,2
+2026-03-30,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2026-03-30,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2026-03-30,7,1,teh,Teh,Minuman,teh,34,170000,19
+2026-03-30,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-03-30,7,1,teh-lemon,Teh Lemon,Minuman,teh,18,216000,6
+2026-03-30,7,1,teh-leci,Teh Leci,Minuman,teh,8,120000,4
+2026-03-30,7,1,kombucha,Kombucha,Minuman,jamu,4,68000,3
+2026-03-30,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,3
+2026-03-30,7,1,coklat-susu,Coklat Susu,Minuman,teh,17,306000,7
+2026-03-30,7,1,matcha,Matcha,Minuman,teh,2,36000,2
+2026-04-06,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,22,330000,13
+2026-04-06,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,3,39000,3
+2026-04-06,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,14,182000,6
+2026-04-06,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,5
+2026-04-06,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,6,122000,2
+2026-04-06,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,196000,6
+2026-04-06,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,7,231000,4
+2026-04-06,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,11,220000,8
+2026-04-06,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,11
+2026-04-06,7,1,nasi-nila,Nasi Nila,Makanan,makanan,6,134000,5
+2026-04-06,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,11,165000,8
+2026-04-06,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,5
+2026-04-06,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-04-06,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-04-06,7,1,kepala,Kepala,Tambahan,tambahan,5,35000,3
+2026-04-06,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-04-06,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,1
+2026-04-06,7,1,mendoan,Mendoan,Snack,snack,12,96000,11
+2026-04-06,7,1,bakwan,Bakwan,Snack,snack,5,40000,5
+2026-04-06,7,1,pisang,Pisang,Snack,snack,7,56000,5
+2026-04-06,7,1,singkong,Singkong,Snack,snack,5,50000,5
+2026-04-06,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,7
+2026-04-06,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-04-06,7,1,kentang,Kentang,Snack,snack,11,110000,9
+2026-04-06,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,10,120000,6
+2026-04-06,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-04-06,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,4
+2026-04-06,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-04-06,7,1,arjuna,Arjuna,Kopi,kopi,4,80000,3
+2026-04-06,7,1,ayem,Ayem,Kopi,kopi,11,220000,5
+2026-04-06,7,1,tresna,Tresna,Kopi,kopi,1,22000,1
+2026-04-06,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,3
+2026-04-06,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,18,144000,10
+2026-04-06,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,7,70000,5
+2026-04-06,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,1
+2026-04-06,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2026-04-06,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,4
+2026-04-06,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,3
+2026-04-06,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-04-06,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,3
+2026-04-06,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,15,90000,6
+2026-04-06,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,2
+2026-04-06,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,2,24000,2
+2026-04-06,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,5,60000,3
+2026-04-06,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-04-06,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,9,162000,3
+2026-04-06,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-04-06,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2026-04-06,7,1,teh,Teh,Minuman,teh,22,110000,13
+2026-04-06,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-04-06,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,5
+2026-04-06,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,4
+2026-04-06,7,1,kombucha,Kombucha,Minuman,jamu,4,68000,3
+2026-04-06,7,1,coklat-wae,Coklat Wae,Minuman,teh,2,30000,1
+2026-04-06,7,1,coklat-susu,Coklat Susu,Minuman,teh,3,54000,3
+2026-04-06,7,1,matcha,Matcha,Minuman,teh,6,108000,4
+2026-04-13,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,21,315000,15
+2026-04-13,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,25,325000,8
+2026-04-13,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,20,260000,15
+2026-04-13,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,96000,4
+2026-04-13,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,8,162000,5
+2026-04-13,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,14,394000,8
+2026-04-13,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,7,233000,4
+2026-04-13,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,14,280000,7
+2026-04-13,7,1,chicken-steak,Chicken Steak,Makanan,makanan,10,250000,8
+2026-04-13,7,1,nasi-nila,Nasi Nila,Makanan,makanan,2,44000,2
+2026-04-13,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,11,165000,8
+2026-04-13,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,8,48000,6
+2026-04-13,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,1
+2026-04-13,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-04-13,7,1,kepala,Kepala,Tambahan,tambahan,4,28000,3
+2026-04-13,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,1
+2026-04-13,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,1
+2026-04-13,7,1,mendoan,Mendoan,Snack,snack,15,120000,13
+2026-04-13,7,1,bakwan,Bakwan,Snack,snack,12,96000,10
+2026-04-13,7,1,pisang,Pisang,Snack,snack,13,104000,9
+2026-04-13,7,1,singkong,Singkong,Snack,snack,11,110000,10
+2026-04-13,7,1,tahu-walik,Tahu Walik,Snack,snack,9,90000,8
+2026-04-13,7,1,tahu-bakso,Tahu Bakso,Snack,snack,0,0,0
+2026-04-13,7,1,kentang,Kentang,Snack,snack,11,110000,10
+2026-04-13,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,5
+2026-04-13,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,8,96000,4
+2026-04-13,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,2,30000,2
+2026-04-13,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,6,90000,4
+2026-04-13,7,1,arjuna,Arjuna,Kopi,kopi,5,100000,3
+2026-04-13,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-04-13,7,1,tresna,Tresna,Kopi,kopi,8,176000,4
+2026-04-13,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,1
+2026-04-13,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,7,56000,4
+2026-04-13,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,5
+2026-04-13,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-04-13,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-04-13,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,3,30000,3
+2026-04-13,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,10,100000,6
+2026-04-13,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-04-13,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,3,18000,2
+2026-04-13,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,8,48000,4
+2026-04-13,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,3
+2026-04-13,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,5,60000,3
+2026-04-13,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-04-13,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-04-13,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,9,162000,5
+2026-04-13,7,1,madu-susu,Madu Susu,Minuman,teh,9,162000,5
+2026-04-13,7,1,madu-jahe,Madu Jahe,Minuman,wedang,13,234000,5
+2026-04-13,7,1,teh,Teh,Minuman,teh,27,135000,16
+2026-04-13,7,1,teh-jahe,Teh Jahe,Minuman,teh,7,70000,3
+2026-04-13,7,1,teh-lemon,Teh Lemon,Minuman,teh,10,120000,5
+2026-04-13,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-04-13,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-04-13,7,1,coklat-wae,Coklat Wae,Minuman,teh,3,45000,2
+2026-04-13,7,1,coklat-susu,Coklat Susu,Minuman,teh,8,144000,5
+2026-04-13,7,1,matcha,Matcha,Minuman,teh,2,36000,1
+2026-04-20,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,46,690000,21
+2026-04-20,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,22,286000,14
+2026-04-20,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,18,234000,8
+2026-04-20,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,114000,4
+2026-04-20,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,7,144000,5
+2026-04-20,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,2,56000,2
+2026-04-20,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,132000,2
+2026-04-20,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,10
+2026-04-20,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,8
+2026-04-20,7,1,nasi-nila,Nasi Nila,Makanan,makanan,8,178000,4
+2026-04-20,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,14,210000,8
+2026-04-20,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,12,72000,6
+2026-04-20,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-04-20,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-04-20,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-04-20,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,4,20000,2
+2026-04-20,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,3
+2026-04-20,7,1,mendoan,Mendoan,Snack,snack,18,144000,11
+2026-04-20,7,1,bakwan,Bakwan,Snack,snack,10,80000,9
+2026-04-20,7,1,pisang,Pisang,Snack,snack,9,72000,8
+2026-04-20,7,1,singkong,Singkong,Snack,snack,3,30000,3
+2026-04-20,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,5
+2026-04-20,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,2
+2026-04-20,7,1,kentang,Kentang,Snack,snack,13,130000,9
+2026-04-20,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,13,156000,8
+2026-04-20,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,2
+2026-04-20,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,6
+2026-04-20,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,12,180000,4
+2026-04-20,7,1,arjuna,Arjuna,Kopi,kopi,26,520000,9
+2026-04-20,7,1,ayem,Ayem,Kopi,kopi,7,140000,3
+2026-04-20,7,1,tresna,Tresna,Kopi,kopi,1,22000,1
+2026-04-20,7,1,filter-coffee,Filter Coffee,Kopi,kopi,8,160000,4
+2026-04-20,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,22,176000,13
+2026-04-20,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,7
+2026-04-20,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,6,72000,3
+2026-04-20,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,2
+2026-04-20,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,7,70000,5
+2026-04-20,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,5
+2026-04-20,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-04-20,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,6
+2026-04-20,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,4,24000,2
+2026-04-20,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,2,24000,1
+2026-04-20,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,3
+2026-04-20,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,1
+2026-04-20,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-04-20,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-04-20,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-04-20,7,1,madu-jahe,Madu Jahe,Minuman,wedang,7,126000,2
+2026-04-20,7,1,teh,Teh,Minuman,teh,21,105000,17
+2026-04-20,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-04-20,7,1,teh-lemon,Teh Lemon,Minuman,teh,1,12000,1
+2026-04-20,7,1,teh-leci,Teh Leci,Minuman,teh,3,45000,2
+2026-04-20,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-04-20,7,1,coklat-wae,Coklat Wae,Minuman,teh,12,180000,5
+2026-04-20,7,1,coklat-susu,Coklat Susu,Minuman,teh,6,108000,4
+2026-04-20,7,1,matcha,Matcha,Minuman,teh,14,252000,7
+2026-04-27,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,46,690000,23
+2026-04-27,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,17,221000,11
+2026-04-27,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,13,169000,8
+2026-04-27,7,1,nasi-lele,Nasi Lele,Makanan,makanan,9,150000,6
+2026-04-27,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,266000,8
+2026-04-27,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,312000,7
+2026-04-27,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,1,33000,1
+2026-04-27,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,12,240000,7
+2026-04-27,7,1,chicken-steak,Chicken Steak,Makanan,makanan,4,100000,4
+2026-04-27,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,70000,2
+2026-04-27,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,17,255000,7
+2026-04-27,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,5
+2026-04-27,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,3
+2026-04-27,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-04-27,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-04-27,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-04-27,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,3
+2026-04-27,7,1,mendoan,Mendoan,Snack,snack,19,152000,16
+2026-04-27,7,1,bakwan,Bakwan,Snack,snack,8,64000,6
+2026-04-27,7,1,pisang,Pisang,Snack,snack,17,136000,14
+2026-04-27,7,1,singkong,Singkong,Snack,snack,7,70000,6
+2026-04-27,7,1,tahu-walik,Tahu Walik,Snack,snack,14,140000,9
+2026-04-27,7,1,tahu-bakso,Tahu Bakso,Snack,snack,4,48000,2
+2026-04-27,7,1,kentang,Kentang,Snack,snack,27,270000,16
+2026-04-27,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,19,228000,11
+2026-04-27,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-04-27,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,14,210000,6
+2026-04-27,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,3,45000,2
+2026-04-27,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,6
+2026-04-27,7,1,ayem,Ayem,Kopi,kopi,3,60000,2
+2026-04-27,7,1,tresna,Tresna,Kopi,kopi,7,154000,2
+2026-04-27,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,4
+2026-04-27,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,10,80000,7
+2026-04-27,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,4
+2026-04-27,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-04-27,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-04-27,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,6,60000,4
+2026-04-27,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,8,80000,4
+2026-04-27,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-04-27,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,2,12000,2
+2026-04-27,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,5,30000,4
+2026-04-27,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,3
+2026-04-27,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,11,132000,5
+2026-04-27,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,9,108000,3
+2026-04-27,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-04-27,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,4,72000,2
+2026-04-27,7,1,madu-susu,Madu Susu,Minuman,teh,5,90000,2
+2026-04-27,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2026-04-27,7,1,teh,Teh,Minuman,teh,33,165000,17
+2026-04-27,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-04-27,7,1,teh-lemon,Teh Lemon,Minuman,teh,17,204000,7
+2026-04-27,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,3
+2026-04-27,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2026-04-27,7,1,coklat-wae,Coklat Wae,Minuman,teh,1,15000,1
+2026-04-27,7,1,coklat-susu,Coklat Susu,Minuman,teh,7,126000,5
+2026-04-27,7,1,matcha,Matcha,Minuman,teh,10,180000,4
+2026-05-04,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,20,300000,16
+2026-05-04,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,3,39000,1
+2026-05-04,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,7,91000,6
+2026-05-04,7,1,nasi-lele,Nasi Lele,Makanan,makanan,2,32000,2
+2026-05-04,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,262000,9
+2026-05-04,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,2,56000,2
+2026-05-04,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,198000,4
+2026-05-04,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,11,220000,9
+2026-05-04,7,1,chicken-steak,Chicken Steak,Makanan,makanan,8,200000,7
+2026-05-04,7,1,nasi-nila,Nasi Nila,Makanan,makanan,2,48000,2
+2026-05-04,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,17,255000,9
+2026-05-04,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,5
+2026-05-04,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,1,5000,1
+2026-05-04,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-05-04,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,1
+2026-05-04,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-05-04,7,1,nasi,Nasi,Tambahan,tambahan,0,0,0
+2026-05-04,7,1,mendoan,Mendoan,Snack,snack,10,80000,10
+2026-05-04,7,1,bakwan,Bakwan,Snack,snack,9,72000,6
+2026-05-04,7,1,pisang,Pisang,Snack,snack,8,64000,7
+2026-05-04,7,1,singkong,Singkong,Snack,snack,1,10000,1
+2026-05-04,7,1,tahu-walik,Tahu Walik,Snack,snack,3,30000,3
+2026-05-04,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-05-04,7,1,kentang,Kentang,Snack,snack,15,150000,8
+2026-05-04,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,4
+2026-05-04,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,2
+2026-05-04,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,6,90000,5
+2026-05-04,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-05-04,7,1,arjuna,Arjuna,Kopi,kopi,4,80000,3
+2026-05-04,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-05-04,7,1,tresna,Tresna,Kopi,kopi,0,0,0
+2026-05-04,7,1,filter-coffee,Filter Coffee,Kopi,kopi,6,120000,5
+2026-05-04,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,11,88000,7
+2026-05-04,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,5
+2026-05-04,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-05-04,7,1,jahe,Jahe,Wedang/Minuman,wedang,3,21000,2
+2026-05-04,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,0,0,0
+2026-05-04,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,1,10000,1
+2026-05-04,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-05-04,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,10,60000,2
+2026-05-04,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,8,48000,4
+2026-05-04,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,5
+2026-05-04,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,2
+2026-05-04,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2026-05-04,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-05-04,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,4,72000,2
+2026-05-04,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-05-04,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2026-05-04,7,1,teh,Teh,Minuman,teh,29,145000,14
+2026-05-04,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,1
+2026-05-04,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,5
+2026-05-04,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,5
+2026-05-04,7,1,kombucha,Kombucha,Minuman,jamu,5,85000,5
+2026-05-04,7,1,coklat-wae,Coklat Wae,Minuman,teh,7,105000,5
+2026-05-04,7,1,coklat-susu,Coklat Susu,Minuman,teh,3,54000,2
+2026-05-04,7,1,matcha,Matcha,Minuman,teh,7,126000,5
+2026-05-11,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,40,600000,20
+2026-05-11,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,13,169000,7
+2026-05-11,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,9,117000,8
+2026-05-11,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,4
+2026-05-11,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,100000,5
+2026-05-11,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,10,284000,6
+2026-05-11,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,0,0,0
+2026-05-11,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,8,160000,4
+2026-05-11,7,1,chicken-steak,Chicken Steak,Makanan,makanan,8,200000,7
+2026-05-11,7,1,nasi-nila,Nasi Nila,Makanan,makanan,8,186000,6
+2026-05-11,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,6
+2026-05-11,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,4,24000,3
+2026-05-11,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,1,5000,1
+2026-05-11,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-05-11,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-05-11,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-05-11,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,4
+2026-05-11,7,1,mendoan,Mendoan,Snack,snack,11,88000,8
+2026-05-11,7,1,bakwan,Bakwan,Snack,snack,5,40000,3
+2026-05-11,7,1,pisang,Pisang,Snack,snack,12,96000,10
+2026-05-11,7,1,singkong,Singkong,Snack,snack,8,80000,5
+2026-05-11,7,1,tahu-walik,Tahu Walik,Snack,snack,20,200000,12
+2026-05-11,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,2
+2026-05-11,7,1,kentang,Kentang,Snack,snack,7,70000,6
+2026-05-11,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,4
+2026-05-11,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,6,72000,4
+2026-05-11,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,6
+2026-05-11,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,1
+2026-05-11,7,1,arjuna,Arjuna,Kopi,kopi,15,300000,7
+2026-05-11,7,1,ayem,Ayem,Kopi,kopi,3,60000,2
+2026-05-11,7,1,tresna,Tresna,Kopi,kopi,10,220000,5
+2026-05-11,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-05-11,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,11,88000,9
+2026-05-11,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,7,70000,5
+2026-05-11,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,1
+2026-05-11,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-05-11,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,2
+2026-05-11,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,10,100000,5
+2026-05-11,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-05-11,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,3,18000,3
+2026-05-11,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,5,30000,4
+2026-05-11,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,3
+2026-05-11,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,7,84000,3
+2026-05-11,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,7,84000,4
+2026-05-11,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-05-11,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-05-11,7,1,madu-susu,Madu Susu,Minuman,teh,10,180000,3
+2026-05-11,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,1
+2026-05-11,7,1,teh,Teh,Minuman,teh,20,100000,10
+2026-05-11,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,2
+2026-05-11,7,1,teh-lemon,Teh Lemon,Minuman,teh,0,0,0
+2026-05-11,7,1,teh-leci,Teh Leci,Minuman,teh,6,90000,3
+2026-05-11,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-05-11,7,1,coklat-wae,Coklat Wae,Minuman,teh,17,255000,6
+2026-05-11,7,1,coklat-susu,Coklat Susu,Minuman,teh,11,198000,6
+2026-05-11,7,1,matcha,Matcha,Minuman,teh,3,54000,3
+2026-05-18,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,60,900000,27
+2026-05-18,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,7,91000,6
+2026-05-18,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,12,156000,7
+2026-05-18,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,96000,6
+2026-05-18,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,264000,8
+2026-05-18,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,15,426000,5
+2026-05-18,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,200000,4
+2026-05-18,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,20,400000,14
+2026-05-18,7,1,chicken-steak,Chicken Steak,Makanan,makanan,8,200000,4
+2026-05-18,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,66000,2
+2026-05-18,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,17,255000,8
+2026-05-18,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,9,54000,7
+2026-05-18,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,5,25000,2
+2026-05-18,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-05-18,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,2
+2026-05-18,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-05-18,7,1,nasi,Nasi,Tambahan,tambahan,9,45000,6
+2026-05-18,7,1,mendoan,Mendoan,Snack,snack,17,136000,12
+2026-05-18,7,1,bakwan,Bakwan,Snack,snack,8,64000,6
+2026-05-18,7,1,pisang,Pisang,Snack,snack,14,112000,10
+2026-05-18,7,1,singkong,Singkong,Snack,snack,13,130000,9
+2026-05-18,7,1,tahu-walik,Tahu Walik,Snack,snack,23,230000,13
+2026-05-18,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-05-18,7,1,kentang,Kentang,Snack,snack,13,130000,10
+2026-05-18,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,6
+2026-05-18,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-05-18,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,7
+2026-05-18,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,2
+2026-05-18,7,1,arjuna,Arjuna,Kopi,kopi,15,300000,10
+2026-05-18,7,1,ayem,Ayem,Kopi,kopi,7,140000,4
+2026-05-18,7,1,tresna,Tresna,Kopi,kopi,1,22000,1
+2026-05-18,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-05-18,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,15,120000,8
+2026-05-18,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,7
+2026-05-18,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,5,60000,4
+2026-05-18,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2026-05-18,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,3
+2026-05-18,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,12,120000,7
+2026-05-18,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-05-18,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,5
+2026-05-18,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,5,30000,4
+2026-05-18,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,15,180000,10
+2026-05-18,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,4
+2026-05-18,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,11,132000,6
+2026-05-18,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-05-18,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,2
+2026-05-18,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2026-05-18,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,3
+2026-05-18,7,1,teh,Teh,Minuman,teh,33,165000,20
+2026-05-18,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-05-18,7,1,teh-lemon,Teh Lemon,Minuman,teh,5,60000,5
+2026-05-18,7,1,teh-leci,Teh Leci,Minuman,teh,8,120000,5
+2026-05-18,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-05-18,7,1,coklat-wae,Coklat Wae,Minuman,teh,19,285000,8
+2026-05-18,7,1,coklat-susu,Coklat Susu,Minuman,teh,21,378000,5
+2026-05-18,7,1,matcha,Matcha,Minuman,teh,4,72000,3
+2026-05-25,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,45,675000,25
+2026-05-25,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,10,130000,8
+2026-05-25,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,8
+2026-05-25,7,1,nasi-lele,Nasi Lele,Makanan,makanan,4,68000,4
+2026-05-25,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,242000,7
+2026-05-25,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,9,258000,4
+2026-05-25,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,198000,3
+2026-05-25,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,5
+2026-05-25,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,7
+2026-05-25,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,92000,4
+2026-05-25,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,5,75000,4
+2026-05-25,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,13,78000,7
+2026-05-25,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-05-25,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,1
+2026-05-25,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,3
+2026-05-25,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,6,30000,2
+2026-05-25,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,3
+2026-05-25,7,1,mendoan,Mendoan,Snack,snack,13,104000,13
+2026-05-25,7,1,bakwan,Bakwan,Snack,snack,6,48000,6
+2026-05-25,7,1,pisang,Pisang,Snack,snack,14,112000,12
+2026-05-25,7,1,singkong,Singkong,Snack,snack,9,90000,6
+2026-05-25,7,1,tahu-walik,Tahu Walik,Snack,snack,3,30000,3
+2026-05-25,7,1,tahu-bakso,Tahu Bakso,Snack,snack,7,84000,6
+2026-05-25,7,1,kentang,Kentang,Snack,snack,9,90000,8
+2026-05-25,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,22,264000,8
+2026-05-25,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,1
+2026-05-25,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,4
+2026-05-25,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-05-25,7,1,arjuna,Arjuna,Kopi,kopi,9,180000,4
+2026-05-25,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-05-25,7,1,tresna,Tresna,Kopi,kopi,3,66000,3
+2026-05-25,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-05-25,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,13,104000,6
+2026-05-25,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,5,50000,4
+2026-05-25,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-05-25,7,1,jahe,Jahe,Wedang/Minuman,wedang,5,35000,2
+2026-05-25,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,4
+2026-05-25,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2026-05-25,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-05-25,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,6
+2026-05-25,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,19,114000,8
+2026-05-25,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,5
+2026-05-25,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,11,132000,7
+2026-05-25,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,6,72000,1
+2026-05-25,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-05-25,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,1
+2026-05-25,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2026-05-25,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2026-05-25,7,1,teh,Teh,Minuman,teh,33,165000,18
+2026-05-25,7,1,teh-jahe,Teh Jahe,Minuman,teh,5,50000,3
+2026-05-25,7,1,teh-lemon,Teh Lemon,Minuman,teh,6,72000,3
+2026-05-25,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-05-25,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-05-25,7,1,coklat-wae,Coklat Wae,Minuman,teh,4,60000,3
+2026-05-25,7,1,coklat-susu,Coklat Susu,Minuman,teh,0,0,0
+2026-05-25,7,1,matcha,Matcha,Minuman,teh,7,126000,6
+2026-06-01,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,56,840000,30
+2026-06-01,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,15,195000,10
+2026-06-01,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,17,221000,12
+2026-06-01,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,96000,5
+2026-06-01,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,15,302000,9
+2026-06-01,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,16,454000,9
+2026-06-01,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,132000,2
+2026-06-01,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,15,300000,12
+2026-06-01,7,1,chicken-steak,Chicken Steak,Makanan,makanan,21,525000,17
+2026-06-01,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,90000,3
+2026-06-01,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,12,180000,8
+2026-06-01,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,7
+2026-06-01,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,3
+2026-06-01,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,2
+2026-06-01,7,1,kepala,Kepala,Tambahan,tambahan,5,35000,4
+2026-06-01,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-06-01,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,1
+2026-06-01,7,1,mendoan,Mendoan,Snack,snack,26,208000,17
+2026-06-01,7,1,bakwan,Bakwan,Snack,snack,6,48000,6
+2026-06-01,7,1,pisang,Pisang,Snack,snack,17,136000,15
+2026-06-01,7,1,singkong,Singkong,Snack,snack,17,170000,13
+2026-06-01,7,1,tahu-walik,Tahu Walik,Snack,snack,6,60000,4
+2026-06-01,7,1,tahu-bakso,Tahu Bakso,Snack,snack,10,120000,5
+2026-06-01,7,1,kentang,Kentang,Snack,snack,17,170000,11
+2026-06-01,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,17,204000,8
+2026-06-01,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,14,168000,4
+2026-06-01,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,3
+2026-06-01,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-06-01,7,1,arjuna,Arjuna,Kopi,kopi,13,260000,11
+2026-06-01,7,1,ayem,Ayem,Kopi,kopi,3,60000,2
+2026-06-01,7,1,tresna,Tresna,Kopi,kopi,7,154000,7
+2026-06-01,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2026-06-01,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,14,112000,6
+2026-06-01,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,12,120000,6
+2026-06-01,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-06-01,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-06-01,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,3,30000,3
+2026-06-01,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,8,80000,2
+2026-06-01,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-06-01,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,6
+2026-06-01,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,10,60000,5
+2026-06-01,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,7,84000,5
+2026-06-01,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,6,72000,4
+2026-06-01,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-06-01,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-06-01,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,7,126000,5
+2026-06-01,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2026-06-01,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-06-01,7,1,teh,Teh,Minuman,teh,66,330000,28
+2026-06-01,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-06-01,7,1,teh-lemon,Teh Lemon,Minuman,teh,20,240000,10
+2026-06-01,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-06-01,7,1,kombucha,Kombucha,Minuman,jamu,6,102000,4
+2026-06-01,7,1,coklat-wae,Coklat Wae,Minuman,teh,6,90000,5
+2026-06-01,7,1,coklat-susu,Coklat Susu,Minuman,teh,20,360000,9
+2026-06-01,7,1,matcha,Matcha,Minuman,teh,7,126000,6
+2026-06-08,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,35,525000,23
+2026-06-08,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,20,260000,12
+2026-06-08,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,23,299000,9
+2026-06-08,7,1,nasi-lele,Nasi Lele,Makanan,makanan,14,232000,9
+2026-06-08,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,9,184000,4
+2026-06-08,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,9,256000,6
+2026-06-08,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,10,332000,6
+2026-06-08,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,16,320000,11
+2026-06-08,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,6
+2026-06-08,7,1,nasi-nila,Nasi Nila,Makanan,makanan,7,156000,4
+2026-06-08,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,13,195000,9
+2026-06-08,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,16,96000,11
+2026-06-08,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,7,35000,5
+2026-06-08,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-06-08,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,3
+2026-06-08,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-06-08,7,1,nasi,Nasi,Tambahan,tambahan,9,45000,5
+2026-06-08,7,1,mendoan,Mendoan,Snack,snack,14,112000,11
+2026-06-08,7,1,bakwan,Bakwan,Snack,snack,3,24000,3
+2026-06-08,7,1,pisang,Pisang,Snack,snack,12,96000,11
+2026-06-08,7,1,singkong,Singkong,Snack,snack,5,50000,5
+2026-06-08,7,1,tahu-walik,Tahu Walik,Snack,snack,10,100000,7
+2026-06-08,7,1,tahu-bakso,Tahu Bakso,Snack,snack,7,84000,6
+2026-06-08,7,1,kentang,Kentang,Snack,snack,12,120000,11
+2026-06-08,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,9,108000,6
+2026-06-08,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-06-08,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,5
+2026-06-08,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,1
+2026-06-08,7,1,arjuna,Arjuna,Kopi,kopi,9,180000,7
+2026-06-08,7,1,ayem,Ayem,Kopi,kopi,9,180000,4
+2026-06-08,7,1,tresna,Tresna,Kopi,kopi,0,0,0
+2026-06-08,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,3
+2026-06-08,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,20,160000,10
+2026-06-08,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,5
+2026-06-08,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,7,84000,3
+2026-06-08,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,1
+2026-06-08,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,1,10000,1
+2026-06-08,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,5,50000,2
+2026-06-08,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-06-08,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,9,54000,6
+2026-06-08,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,14,84000,6
+2026-06-08,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,14,168000,9
+2026-06-08,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,12,144000,7
+2026-06-08,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,5,60000,4
+2026-06-08,7,1,madu,Madu,Minuman,teh,2,30000,1
+2026-06-08,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,8,144000,3
+2026-06-08,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-06-08,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,2
+2026-06-08,7,1,teh,Teh,Minuman,teh,24,120000,16
+2026-06-08,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-06-08,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,7
+2026-06-08,7,1,teh-leci,Teh Leci,Minuman,teh,5,75000,2
+2026-06-08,7,1,kombucha,Kombucha,Minuman,jamu,4,68000,2
+2026-06-08,7,1,coklat-wae,Coklat Wae,Minuman,teh,6,90000,3
+2026-06-08,7,1,coklat-susu,Coklat Susu,Minuman,teh,11,198000,7
+2026-06-08,7,1,matcha,Matcha,Minuman,teh,9,162000,7
+2026-06-15,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,27,405000,16
+2026-06-15,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,5,65000,4
+2026-06-15,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,7,91000,7
+2026-06-15,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,4
+2026-06-15,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,11,228000,10
+2026-06-15,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,16,448000,10
+2026-06-15,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,5,167000,3
+2026-06-15,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,9,180000,6
+2026-06-15,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,6
+2026-06-15,7,1,nasi-nila,Nasi Nila,Makanan,makanan,13,296000,3
+2026-06-15,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,19,285000,11
+2026-06-15,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,14,84000,10
+2026-06-15,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,1,5000,1
+2026-06-15,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-06-15,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-06-15,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-06-15,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2026-06-15,7,1,mendoan,Mendoan,Snack,snack,15,120000,10
+2026-06-15,7,1,bakwan,Bakwan,Snack,snack,17,136000,11
+2026-06-15,7,1,pisang,Pisang,Snack,snack,11,88000,4
+2026-06-15,7,1,singkong,Singkong,Snack,snack,5,50000,3
+2026-06-15,7,1,tahu-walik,Tahu Walik,Snack,snack,15,150000,11
+2026-06-15,7,1,tahu-bakso,Tahu Bakso,Snack,snack,8,96000,5
+2026-06-15,7,1,kentang,Kentang,Snack,snack,8,80000,8
+2026-06-15,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,7
+2026-06-15,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2026-06-15,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,10,150000,7
+2026-06-15,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-06-15,7,1,arjuna,Arjuna,Kopi,kopi,19,380000,6
+2026-06-15,7,1,ayem,Ayem,Kopi,kopi,13,260000,5
+2026-06-15,7,1,tresna,Tresna,Kopi,kopi,5,110000,3
+2026-06-15,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-06-15,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,10,80000,9
+2026-06-15,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,15,150000,6
+2026-06-15,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,1
+2026-06-15,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,3
+2026-06-15,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,14,140000,3
+2026-06-15,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,3
+2026-06-15,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,1
+2026-06-15,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,5
+2026-06-15,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,8,48000,4
+2026-06-15,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,1
+2026-06-15,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,10,120000,5
+2026-06-15,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,2
+2026-06-15,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-06-15,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-06-15,7,1,madu-susu,Madu Susu,Minuman,teh,6,108000,1
+2026-06-15,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-06-15,7,1,teh,Teh,Minuman,teh,31,155000,15
+2026-06-15,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-06-15,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,3
+2026-06-15,7,1,teh-leci,Teh Leci,Minuman,teh,3,45000,2
+2026-06-15,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-06-15,7,1,coklat-wae,Coklat Wae,Minuman,teh,4,60000,3
+2026-06-15,7,1,coklat-susu,Coklat Susu,Minuman,teh,19,342000,9
+2026-06-15,7,1,matcha,Matcha,Minuman,teh,4,72000,3
+2026-06-22,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,31,465000,22
+2026-06-22,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,22,286000,8
+2026-06-22,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,19,247000,12
+2026-06-22,7,1,nasi-lele,Nasi Lele,Makanan,makanan,4,64000,4
+2026-06-22,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,4,80000,3
+2026-06-22,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,310000,8
+2026-06-22,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,2,68000,2
+2026-06-22,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,9
+2026-06-22,7,1,chicken-steak,Chicken Steak,Makanan,makanan,7,175000,6
+2026-06-22,7,1,nasi-nila,Nasi Nila,Makanan,makanan,2,44000,2
+2026-06-22,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,6,90000,6
+2026-06-22,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,9,54000,6
+2026-06-22,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-06-22,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-06-22,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-06-22,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,4,20000,2
+2026-06-22,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,4
+2026-06-22,7,1,mendoan,Mendoan,Snack,snack,16,128000,11
+2026-06-22,7,1,bakwan,Bakwan,Snack,snack,8,64000,7
+2026-06-22,7,1,pisang,Pisang,Snack,snack,9,72000,8
+2026-06-22,7,1,singkong,Singkong,Snack,snack,13,130000,11
+2026-06-22,7,1,tahu-walik,Tahu Walik,Snack,snack,4,40000,3
+2026-06-22,7,1,tahu-bakso,Tahu Bakso,Snack,snack,5,60000,4
+2026-06-22,7,1,kentang,Kentang,Snack,snack,15,150000,14
+2026-06-22,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,20,240000,10
+2026-06-22,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,2
+2026-06-22,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,4
+2026-06-22,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,3,45000,2
+2026-06-22,7,1,arjuna,Arjuna,Kopi,kopi,6,120000,5
+2026-06-22,7,1,ayem,Ayem,Kopi,kopi,17,340000,4
+2026-06-22,7,1,tresna,Tresna,Kopi,kopi,12,264000,5
+2026-06-22,7,1,filter-coffee,Filter Coffee,Kopi,kopi,2,40000,1
+2026-06-22,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,10,80000,6
+2026-06-22,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,3,30000,2
+2026-06-22,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-06-22,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-06-22,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,6,60000,6
+2026-06-22,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,4
+2026-06-22,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-06-22,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,4
+2026-06-22,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,9,54000,6
+2026-06-22,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,4
+2026-06-22,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,8,96000,4
+2026-06-22,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,9,108000,4
+2026-06-22,7,1,madu,Madu,Minuman,teh,3,45000,2
+2026-06-22,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-06-22,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-06-22,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,4
+2026-06-22,7,1,teh,Teh,Minuman,teh,21,105000,15
+2026-06-22,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-06-22,7,1,teh-lemon,Teh Lemon,Minuman,teh,14,168000,7
+2026-06-22,7,1,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2026-06-22,7,1,kombucha,Kombucha,Minuman,jamu,0,0,0
+2026-06-22,7,1,coklat-wae,Coklat Wae,Minuman,teh,0,0,0
+2026-06-22,7,1,coklat-susu,Coklat Susu,Minuman,teh,10,180000,7
+2026-06-22,7,1,matcha,Matcha,Minuman,teh,4,72000,4
+2026-06-29,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,44,660000,24
+2026-06-29,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,26,338000,13
+2026-06-29,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,16,208000,10
+2026-06-29,7,1,nasi-lele,Nasi Lele,Makanan,makanan,1,16000,1
+2026-06-29,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,17,342000,9
+2026-06-29,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,12,340000,7
+2026-06-29,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,8,264000,6
+2026-06-29,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,20,400000,13
+2026-06-29,7,1,chicken-steak,Chicken Steak,Makanan,makanan,9,225000,7
+2026-06-29,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2026-06-29,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,9,135000,7
+2026-06-29,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,6,36000,6
+2026-06-29,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,5,25000,3
+2026-06-29,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-06-29,7,1,kepala,Kepala,Tambahan,tambahan,5,35000,3
+2026-06-29,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,6,30000,4
+2026-06-29,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,3
+2026-06-29,7,1,mendoan,Mendoan,Snack,snack,33,264000,22
+2026-06-29,7,1,bakwan,Bakwan,Snack,snack,18,144000,10
+2026-06-29,7,1,pisang,Pisang,Snack,snack,18,144000,11
+2026-06-29,7,1,singkong,Singkong,Snack,snack,6,60000,4
+2026-06-29,7,1,tahu-walik,Tahu Walik,Snack,snack,8,80000,5
+2026-06-29,7,1,tahu-bakso,Tahu Bakso,Snack,snack,6,72000,4
+2026-06-29,7,1,kentang,Kentang,Snack,snack,13,130000,10
+2026-06-29,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,6,72000,4
+2026-06-29,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,5,60000,3
+2026-06-29,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,21,315000,11
+2026-06-29,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-06-29,7,1,arjuna,Arjuna,Kopi,kopi,6,120000,3
+2026-06-29,7,1,ayem,Ayem,Kopi,kopi,4,80000,4
+2026-06-29,7,1,tresna,Tresna,Kopi,kopi,2,44000,2
+2026-06-29,7,1,filter-coffee,Filter Coffee,Kopi,kopi,1,20000,1
+2026-06-29,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,14,112000,11
+2026-06-29,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,13,130000,9
+2026-06-29,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-06-29,7,1,jahe,Jahe,Wedang/Minuman,wedang,10,70000,2
+2026-06-29,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,16,160000,6
+2026-06-29,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,7,70000,4
+2026-06-29,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,1
+2026-06-29,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,4
+2026-06-29,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,6
+2026-06-29,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,3
+2026-06-29,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,5,60000,4
+2026-06-29,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2026-06-29,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-06-29,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,7,126000,6
+2026-06-29,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2026-06-29,7,1,madu-jahe,Madu Jahe,Minuman,wedang,5,90000,3
+2026-06-29,7,1,teh,Teh,Minuman,teh,59,295000,22
+2026-06-29,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-06-29,7,1,teh-lemon,Teh Lemon,Minuman,teh,10,120000,7
+2026-06-29,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,1
+2026-06-29,7,1,kombucha,Kombucha,Minuman,jamu,10,170000,3
+2026-06-29,7,1,coklat-wae,Coklat Wae,Minuman,teh,7,105000,5
+2026-06-29,7,1,coklat-susu,Coklat Susu,Minuman,teh,25,450000,11
+2026-06-29,7,1,matcha,Matcha,Minuman,teh,8,144000,6
+2026-07-06,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,50,750000,29
+2026-07-06,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,8,104000,7
+2026-07-06,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,11,143000,4
+2026-07-06,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,114000,3
+2026-07-06,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,4,80000,4
+2026-07-06,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,9,252000,6
+2026-07-06,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,0,0,0
+2026-07-06,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,23,460000,10
+2026-07-06,7,1,chicken-steak,Chicken Steak,Makanan,makanan,6,150000,5
+2026-07-06,7,1,nasi-nila,Nasi Nila,Makanan,makanan,8,180000,6
+2026-07-06,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,6
+2026-07-06,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,12,72000,9
+2026-07-06,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,4,20000,2
+2026-07-06,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-07-06,7,1,kepala,Kepala,Tambahan,tambahan,5,35000,4
+2026-07-06,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,5,25000,3
+2026-07-06,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,3
+2026-07-06,7,1,mendoan,Mendoan,Snack,snack,9,72000,8
+2026-07-06,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-07-06,7,1,pisang,Pisang,Snack,snack,12,96000,7
+2026-07-06,7,1,singkong,Singkong,Snack,snack,3,30000,3
+2026-07-06,7,1,tahu-walik,Tahu Walik,Snack,snack,12,120000,10
+2026-07-06,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,1
+2026-07-06,7,1,kentang,Kentang,Snack,snack,10,100000,8
+2026-07-06,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,6,72000,3
+2026-07-06,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,2
+2026-07-06,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,1,15000,1
+2026-07-06,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-07-06,7,1,arjuna,Arjuna,Kopi,kopi,8,160000,5
+2026-07-06,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-07-06,7,1,tresna,Tresna,Kopi,kopi,6,132000,3
+2026-07-06,7,1,filter-coffee,Filter Coffee,Kopi,kopi,4,80000,2
+2026-07-06,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,15,120000,10
+2026-07-06,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,5
+2026-07-06,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,12,144000,2
+2026-07-06,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-07-06,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,7,70000,6
+2026-07-06,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,10,100000,6
+2026-07-06,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,2
+2026-07-06,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,4,24000,4
+2026-07-06,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,5
+2026-07-06,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,4,48000,3
+2026-07-06,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,9,108000,8
+2026-07-06,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,3
+2026-07-06,7,1,madu,Madu,Minuman,teh,3,45000,3
+2026-07-06,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,5,90000,3
+2026-07-06,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,3
+2026-07-06,7,1,madu-jahe,Madu Jahe,Minuman,wedang,2,36000,2
+2026-07-06,7,1,teh,Teh,Minuman,teh,24,120000,17
+2026-07-06,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,2
+2026-07-06,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,3
+2026-07-06,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-07-06,7,1,kombucha,Kombucha,Minuman,jamu,5,85000,3
+2026-07-06,7,1,coklat-wae,Coklat Wae,Minuman,teh,10,150000,4
+2026-07-06,7,1,coklat-susu,Coklat Susu,Minuman,teh,13,234000,8
+2026-07-06,7,1,matcha,Matcha,Minuman,teh,8,144000,7
+2026-07-13,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,30,450000,17
+2026-07-13,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,7,91000,6
+2026-07-13,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,14,182000,10
+2026-07-13,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,116000,4
+2026-07-13,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,10,200000,6
+2026-07-13,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,198000,5
+2026-07-13,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,16,532000,9
+2026-07-13,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,22,440000,10
+2026-07-13,7,1,chicken-steak,Chicken Steak,Makanan,makanan,5,125000,3
+2026-07-13,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,88000,3
+2026-07-13,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,16,240000,13
+2026-07-13,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,2,12000,2
+2026-07-13,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,5,25000,2
+2026-07-13,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,4,24000,3
+2026-07-13,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-07-13,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-07-13,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,2
+2026-07-13,7,1,mendoan,Mendoan,Snack,snack,14,112000,10
+2026-07-13,7,1,bakwan,Bakwan,Snack,snack,7,56000,6
+2026-07-13,7,1,pisang,Pisang,Snack,snack,18,144000,13
+2026-07-13,7,1,singkong,Singkong,Snack,snack,11,110000,8
+2026-07-13,7,1,tahu-walik,Tahu Walik,Snack,snack,9,90000,9
+2026-07-13,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-07-13,7,1,kentang,Kentang,Snack,snack,8,80000,7
+2026-07-13,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,9,108000,5
+2026-07-13,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,6,72000,4
+2026-07-13,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,3,45000,2
+2026-07-13,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-07-13,7,1,arjuna,Arjuna,Kopi,kopi,23,460000,12
+2026-07-13,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-07-13,7,1,tresna,Tresna,Kopi,kopi,6,132000,4
+2026-07-13,7,1,filter-coffee,Filter Coffee,Kopi,kopi,1,20000,1
+2026-07-13,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,21,168000,15
+2026-07-13,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,9,90000,4
+2026-07-13,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-07-13,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,2
+2026-07-13,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,4
+2026-07-13,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,2
+2026-07-13,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,1
+2026-07-13,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,12,72000,5
+2026-07-13,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,4,24000,3
+2026-07-13,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,3
+2026-07-13,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,3
+2026-07-13,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,8,96000,5
+2026-07-13,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-07-13,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,6,108000,3
+2026-07-13,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-07-13,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-07-13,7,1,teh,Teh,Minuman,teh,14,70000,10
+2026-07-13,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,4
+2026-07-13,7,1,teh-lemon,Teh Lemon,Minuman,teh,5,60000,4
+2026-07-13,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,3
+2026-07-13,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2026-07-13,7,1,coklat-wae,Coklat Wae,Minuman,teh,9,135000,5
+2026-07-13,7,1,coklat-susu,Coklat Susu,Minuman,teh,6,108000,3
+2026-07-13,7,1,matcha,Matcha,Minuman,teh,12,216000,6
+2026-07-20,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,27,405000,20
+2026-07-20,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,6,78000,6
+2026-07-20,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,7
+2026-07-20,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,114000,3
+2026-07-20,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,19,382000,8
+2026-07-20,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,9,252000,7
+2026-07-20,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,9,301000,4
+2026-07-20,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,20,400000,10
+2026-07-20,7,1,chicken-steak,Chicken Steak,Makanan,makanan,3,75000,3
+2026-07-20,7,1,nasi-nila,Nasi Nila,Makanan,makanan,7,154000,4
+2026-07-20,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,8,120000,6
+2026-07-20,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,3,18000,1
+2026-07-20,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,2
+2026-07-20,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,2
+2026-07-20,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,3
+2026-07-20,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-07-20,7,1,nasi,Nasi,Tambahan,tambahan,3,15000,2
+2026-07-20,7,1,mendoan,Mendoan,Snack,snack,23,184000,16
+2026-07-20,7,1,bakwan,Bakwan,Snack,snack,8,64000,8
+2026-07-20,7,1,pisang,Pisang,Snack,snack,7,56000,6
+2026-07-20,7,1,singkong,Singkong,Snack,snack,6,60000,5
+2026-07-20,7,1,tahu-walik,Tahu Walik,Snack,snack,11,110000,8
+2026-07-20,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-07-20,7,1,kentang,Kentang,Snack,snack,18,180000,14
+2026-07-20,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,19,228000,8
+2026-07-20,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-07-20,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,11,165000,6
+2026-07-20,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-07-20,7,1,arjuna,Arjuna,Kopi,kopi,9,180000,6
+2026-07-20,7,1,ayem,Ayem,Kopi,kopi,2,40000,2
+2026-07-20,7,1,tresna,Tresna,Kopi,kopi,4,88000,4
+2026-07-20,7,1,filter-coffee,Filter Coffee,Kopi,kopi,8,160000,4
+2026-07-20,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,11,88000,8
+2026-07-20,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,3
+2026-07-20,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-07-20,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-07-20,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,9,90000,6
+2026-07-20,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,2
+2026-07-20,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-07-20,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,4
+2026-07-20,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,12,72000,7
+2026-07-20,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,3
+2026-07-20,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,2
+2026-07-20,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2026-07-20,7,1,madu,Madu,Minuman,teh,4,60000,3
+2026-07-20,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,5,90000,3
+2026-07-20,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2026-07-20,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2026-07-20,7,1,teh,Teh,Minuman,teh,30,150000,16
+2026-07-20,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,3
+2026-07-20,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,8
+2026-07-20,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,3
+2026-07-20,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-07-20,7,1,coklat-wae,Coklat Wae,Minuman,teh,21,315000,8
+2026-07-20,7,1,coklat-susu,Coklat Susu,Minuman,teh,12,216000,7
+2026-07-20,7,1,matcha,Matcha,Minuman,teh,3,54000,3
+2026-07-27,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,24,360000,13
+2026-07-27,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,5,65000,5
+2026-07-27,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,15,195000,6
+2026-07-27,7,1,nasi-lele,Nasi Lele,Makanan,makanan,3,50000,2
+2026-07-27,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,3,60000,3
+2026-07-27,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,6,168000,4
+2026-07-27,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,134000,2
+2026-07-27,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,20,400000,12
+2026-07-27,7,1,chicken-steak,Chicken Steak,Makanan,makanan,12,300000,7
+2026-07-27,7,1,nasi-nila,Nasi Nila,Makanan,makanan,6,136000,3
+2026-07-27,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,11,165000,8
+2026-07-27,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,17,102000,9
+2026-07-27,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,2
+2026-07-27,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-07-27,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,1
+2026-07-27,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-07-27,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,4
+2026-07-27,7,1,mendoan,Mendoan,Snack,snack,3,24000,3
+2026-07-27,7,1,bakwan,Bakwan,Snack,snack,8,64000,6
+2026-07-27,7,1,pisang,Pisang,Snack,snack,19,152000,11
+2026-07-27,7,1,singkong,Singkong,Snack,snack,7,70000,6
+2026-07-27,7,1,tahu-walik,Tahu Walik,Snack,snack,4,40000,4
+2026-07-27,7,1,tahu-bakso,Tahu Bakso,Snack,snack,2,24000,2
+2026-07-27,7,1,kentang,Kentang,Snack,snack,13,130000,8
+2026-07-27,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,11,132000,6
+2026-07-27,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,2
+2026-07-27,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,3,45000,2
+2026-07-27,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,5,75000,3
+2026-07-27,7,1,arjuna,Arjuna,Kopi,kopi,12,240000,8
+2026-07-27,7,1,ayem,Ayem,Kopi,kopi,9,180000,3
+2026-07-27,7,1,tresna,Tresna,Kopi,kopi,9,198000,4
+2026-07-27,7,1,filter-coffee,Filter Coffee,Kopi,kopi,6,120000,3
+2026-07-27,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,18,144000,12
+2026-07-27,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,1,10000,1
+2026-07-27,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-07-27,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-07-27,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,11,110000,5
+2026-07-27,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,1,10000,1
+2026-07-27,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,2,30000,2
+2026-07-27,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,6,36000,3
+2026-07-27,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,4
+2026-07-27,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,2,24000,2
+2026-07-27,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,15,180000,3
+2026-07-27,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,1,12000,1
+2026-07-27,7,1,madu,Madu,Minuman,teh,2,30000,2
+2026-07-27,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,2
+2026-07-27,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-07-27,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-07-27,7,1,teh,Teh,Minuman,teh,22,110000,13
+2026-07-27,7,1,teh-jahe,Teh Jahe,Minuman,teh,6,60000,3
+2026-07-27,7,1,teh-lemon,Teh Lemon,Minuman,teh,2,24000,2
+2026-07-27,7,1,teh-leci,Teh Leci,Minuman,teh,1,15000,1
+2026-07-27,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-07-27,7,1,coklat-wae,Coklat Wae,Minuman,teh,4,60000,3
+2026-07-27,7,1,coklat-susu,Coklat Susu,Minuman,teh,7,126000,5
+2026-07-27,7,1,matcha,Matcha,Minuman,teh,10,180000,6
+2026-08-03,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,25,375000,16
+2026-08-03,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,5,65000,5
+2026-08-03,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,9,117000,6
+2026-08-03,7,1,nasi-lele,Nasi Lele,Makanan,makanan,2,34000,2
+2026-08-03,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,25,504000,9
+2026-08-03,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,140000,5
+2026-08-03,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,7,233000,5
+2026-08-03,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,13,260000,10
+2026-08-03,7,1,chicken-steak,Chicken Steak,Makanan,makanan,15,375000,7
+2026-08-03,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,70000,2
+2026-08-03,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,12,180000,8
+2026-08-03,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,8,48000,7
+2026-08-03,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-08-03,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-08-03,7,1,kepala,Kepala,Tambahan,tambahan,4,28000,3
+2026-08-03,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-08-03,7,1,nasi,Nasi,Tambahan,tambahan,9,45000,4
+2026-08-03,7,1,mendoan,Mendoan,Snack,snack,27,216000,17
+2026-08-03,7,1,bakwan,Bakwan,Snack,snack,6,48000,3
+2026-08-03,7,1,pisang,Pisang,Snack,snack,10,80000,7
+2026-08-03,7,1,singkong,Singkong,Snack,snack,8,80000,5
+2026-08-03,7,1,tahu-walik,Tahu Walik,Snack,snack,12,120000,10
+2026-08-03,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-08-03,7,1,kentang,Kentang,Snack,snack,10,100000,8
+2026-08-03,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,10,120000,8
+2026-08-03,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,7,84000,3
+2026-08-03,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,4,60000,4
+2026-08-03,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,5,75000,3
+2026-08-03,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,4
+2026-08-03,7,1,ayem,Ayem,Kopi,kopi,9,180000,2
+2026-08-03,7,1,tresna,Tresna,Kopi,kopi,6,132000,4
+2026-08-03,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2026-08-03,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,22,176000,9
+2026-08-03,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,5
+2026-08-03,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-08-03,7,1,jahe,Jahe,Wedang/Minuman,wedang,3,21000,3
+2026-08-03,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,1,10000,1
+2026-08-03,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2026-08-03,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-08-03,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,5
+2026-08-03,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,7,42000,6
+2026-08-03,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,1,12000,1
+2026-08-03,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,3
+2026-08-03,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,1
+2026-08-03,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-08-03,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,4,72000,3
+2026-08-03,7,1,madu-susu,Madu Susu,Minuman,teh,3,54000,2
+2026-08-03,7,1,madu-jahe,Madu Jahe,Minuman,wedang,7,126000,2
+2026-08-03,7,1,teh,Teh,Minuman,teh,28,140000,15
+2026-08-03,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,2
+2026-08-03,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,6
+2026-08-03,7,1,teh-leci,Teh Leci,Minuman,teh,6,90000,2
+2026-08-03,7,1,kombucha,Kombucha,Minuman,jamu,5,85000,4
+2026-08-03,7,1,coklat-wae,Coklat Wae,Minuman,teh,9,135000,8
+2026-08-03,7,1,coklat-susu,Coklat Susu,Minuman,teh,16,288000,9
+2026-08-03,7,1,matcha,Matcha,Minuman,teh,5,90000,2
+2026-08-10,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,46,690000,30
+2026-08-10,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,9,117000,7
+2026-08-10,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,11,143000,8
+2026-08-10,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,118000,3
+2026-08-10,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,102000,4
+2026-08-10,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,308000,8
+2026-08-10,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,132000,2
+2026-08-10,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,15,300000,10
+2026-08-10,7,1,chicken-steak,Chicken Steak,Makanan,makanan,13,325000,10
+2026-08-10,7,1,nasi-nila,Nasi Nila,Makanan,makanan,2,46000,2
+2026-08-10,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,16,240000,9
+2026-08-10,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,15,90000,10
+2026-08-10,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,3
+2026-08-10,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,3,18000,2
+2026-08-10,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,2
+2026-08-10,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,7,35000,4
+2026-08-10,7,1,nasi,Nasi,Tambahan,tambahan,6,30000,2
+2026-08-10,7,1,mendoan,Mendoan,Snack,snack,16,128000,14
+2026-08-10,7,1,bakwan,Bakwan,Snack,snack,8,64000,7
+2026-08-10,7,1,pisang,Pisang,Snack,snack,23,184000,12
+2026-08-10,7,1,singkong,Singkong,Snack,snack,6,60000,6
+2026-08-10,7,1,tahu-walik,Tahu Walik,Snack,snack,4,40000,4
+2026-08-10,7,1,tahu-bakso,Tahu Bakso,Snack,snack,7,84000,5
+2026-08-10,7,1,kentang,Kentang,Snack,snack,14,140000,11
+2026-08-10,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,4
+2026-08-10,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-08-10,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,6,90000,3
+2026-08-10,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-08-10,7,1,arjuna,Arjuna,Kopi,kopi,19,380000,16
+2026-08-10,7,1,ayem,Ayem,Kopi,kopi,3,60000,3
+2026-08-10,7,1,tresna,Tresna,Kopi,kopi,7,154000,3
+2026-08-10,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2026-08-10,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,17,136000,10
+2026-08-10,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,5,50000,4
+2026-08-10,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,2,24000,2
+2026-08-10,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-08-10,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,8,80000,5
+2026-08-10,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,10,100000,6
+2026-08-10,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,6,90000,2
+2026-08-10,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,3
+2026-08-10,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,3
+2026-08-10,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,10,120000,8
+2026-08-10,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,3
+2026-08-10,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,2
+2026-08-10,7,1,madu,Madu,Minuman,teh,4,60000,2
+2026-08-10,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,10,180000,3
+2026-08-10,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,1
+2026-08-10,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,4
+2026-08-10,7,1,teh,Teh,Minuman,teh,38,190000,20
+2026-08-10,7,1,teh-jahe,Teh Jahe,Minuman,teh,4,40000,2
+2026-08-10,7,1,teh-lemon,Teh Lemon,Minuman,teh,7,84000,3
+2026-08-10,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,3
+2026-08-10,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,3
+2026-08-10,7,1,coklat-wae,Coklat Wae,Minuman,teh,7,105000,4
+2026-08-10,7,1,coklat-susu,Coklat Susu,Minuman,teh,7,126000,5
+2026-08-10,7,1,matcha,Matcha,Minuman,teh,10,180000,5
+2026-08-17,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,39,585000,25
+2026-08-17,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,2,26000,2
+2026-08-17,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,12,156000,7
+2026-08-17,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,98000,4
+2026-08-17,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,246000,6
+2026-08-17,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,312000,6
+2026-08-17,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,136000,3
+2026-08-17,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,10,200000,9
+2026-08-17,7,1,chicken-steak,Chicken Steak,Makanan,makanan,10,250000,5
+2026-08-17,7,1,nasi-nila,Nasi Nila,Makanan,makanan,5,112000,2
+2026-08-17,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,5
+2026-08-17,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,3
+2026-08-17,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,7,35000,5
+2026-08-17,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,6,36000,3
+2026-08-17,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-08-17,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-08-17,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,2
+2026-08-17,7,1,mendoan,Mendoan,Snack,snack,18,144000,15
+2026-08-17,7,1,bakwan,Bakwan,Snack,snack,11,88000,10
+2026-08-17,7,1,pisang,Pisang,Snack,snack,9,72000,7
+2026-08-17,7,1,singkong,Singkong,Snack,snack,2,20000,2
+2026-08-17,7,1,tahu-walik,Tahu Walik,Snack,snack,11,110000,11
+2026-08-17,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-08-17,7,1,kentang,Kentang,Snack,snack,8,80000,8
+2026-08-17,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,6,72000,4
+2026-08-17,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-08-17,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,7,105000,3
+2026-08-17,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-08-17,7,1,arjuna,Arjuna,Kopi,kopi,17,340000,9
+2026-08-17,7,1,ayem,Ayem,Kopi,kopi,4,80000,4
+2026-08-17,7,1,tresna,Tresna,Kopi,kopi,2,44000,2
+2026-08-17,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,2
+2026-08-17,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,5,40000,5
+2026-08-17,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,8,80000,5
+2026-08-17,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2026-08-17,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-08-17,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,4
+2026-08-17,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,1
+2026-08-17,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-08-17,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,28,168000,7
+2026-08-17,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,3,18000,3
+2026-08-17,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,8,96000,6
+2026-08-17,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,4
+2026-08-17,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,9,108000,6
+2026-08-17,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-08-17,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,2
+2026-08-17,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-08-17,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2026-08-17,7,1,teh,Teh,Minuman,teh,28,140000,15
+2026-08-17,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-08-17,7,1,teh-lemon,Teh Lemon,Minuman,teh,5,60000,4
+2026-08-17,7,1,teh-leci,Teh Leci,Minuman,teh,3,45000,3
+2026-08-17,7,1,kombucha,Kombucha,Minuman,jamu,14,238000,1
+2026-08-17,7,1,coklat-wae,Coklat Wae,Minuman,teh,4,60000,3
+2026-08-17,7,1,coklat-susu,Coklat Susu,Minuman,teh,14,252000,6
+2026-08-17,7,1,matcha,Matcha,Minuman,teh,3,54000,2
+2026-08-24,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,34,510000,22
+2026-08-24,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,8,104000,6
+2026-08-24,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,8
+2026-08-24,7,1,nasi-lele,Nasi Lele,Makanan,makanan,11,178000,6
+2026-08-24,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,8,160000,7
+2026-08-24,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,31,880000,10
+2026-08-24,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,200000,5
+2026-08-24,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,28,560000,15
+2026-08-24,7,1,chicken-steak,Chicken Steak,Makanan,makanan,12,300000,6
+2026-08-24,7,1,nasi-nila,Nasi Nila,Makanan,makanan,7,156000,6
+2026-08-24,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,2,30000,2
+2026-08-24,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,7
+2026-08-24,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,1
+2026-08-24,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,2
+2026-08-24,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-08-24,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,2
+2026-08-24,7,1,nasi,Nasi,Tambahan,tambahan,7,35000,5
+2026-08-24,7,1,mendoan,Mendoan,Snack,snack,22,176000,14
+2026-08-24,7,1,bakwan,Bakwan,Snack,snack,16,128000,7
+2026-08-24,7,1,pisang,Pisang,Snack,snack,12,96000,10
+2026-08-24,7,1,singkong,Singkong,Snack,snack,6,60000,4
+2026-08-24,7,1,tahu-walik,Tahu Walik,Snack,snack,2,20000,2
+2026-08-24,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-08-24,7,1,kentang,Kentang,Snack,snack,20,200000,17
+2026-08-24,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,9,108000,7
+2026-08-24,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,3
+2026-08-24,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,5,75000,3
+2026-08-24,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-08-24,7,1,arjuna,Arjuna,Kopi,kopi,7,140000,5
+2026-08-24,7,1,ayem,Ayem,Kopi,kopi,9,180000,5
+2026-08-24,7,1,tresna,Tresna,Kopi,kopi,2,44000,2
+2026-08-24,7,1,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,3
+2026-08-24,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,34,272000,10
+2026-08-24,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,10,100000,7
+2026-08-24,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,2
+2026-08-24,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-08-24,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,15,150000,8
+2026-08-24,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,12,120000,2
+2026-08-24,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-08-24,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,3
+2026-08-24,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,2,12000,1
+2026-08-24,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,3
+2026-08-24,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,0,0,0
+2026-08-24,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,4,48000,2
+2026-08-24,7,1,madu,Madu,Minuman,teh,7,105000,3
+2026-08-24,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,3
+2026-08-24,7,1,madu-susu,Madu Susu,Minuman,teh,4,72000,2
+2026-08-24,7,1,madu-jahe,Madu Jahe,Minuman,wedang,6,108000,4
+2026-08-24,7,1,teh,Teh,Minuman,teh,37,185000,18
+2026-08-24,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,2
+2026-08-24,7,1,teh-lemon,Teh Lemon,Minuman,teh,3,36000,2
+2026-08-24,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,3
+2026-08-24,7,1,kombucha,Kombucha,Minuman,jamu,5,85000,3
+2026-08-24,7,1,coklat-wae,Coklat Wae,Minuman,teh,5,75000,3
+2026-08-24,7,1,coklat-susu,Coklat Susu,Minuman,teh,15,270000,8
+2026-08-24,7,1,matcha,Matcha,Minuman,teh,9,162000,8
+2026-08-31,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,26,390000,20
+2026-08-31,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,7,91000,6
+2026-08-31,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,15,195000,5
+2026-08-31,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,112000,5
+2026-08-31,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,3,60000,3
+2026-08-31,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,140000,4
+2026-08-31,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,13,433000,10
+2026-08-31,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,9,180000,6
+2026-08-31,7,1,chicken-steak,Chicken Steak,Makanan,makanan,16,400000,7
+2026-08-31,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2026-08-31,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,8,120000,5
+2026-08-31,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,3
+2026-08-31,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,5,25000,2
+2026-08-31,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-08-31,7,1,kepala,Kepala,Tambahan,tambahan,4,28000,2
+2026-08-31,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-08-31,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,4
+2026-08-31,7,1,mendoan,Mendoan,Snack,snack,18,144000,15
+2026-08-31,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-08-31,7,1,pisang,Pisang,Snack,snack,10,80000,7
+2026-08-31,7,1,singkong,Singkong,Snack,snack,2,20000,2
+2026-08-31,7,1,tahu-walik,Tahu Walik,Snack,snack,12,120000,5
+2026-08-31,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-08-31,7,1,kentang,Kentang,Snack,snack,5,50000,5
+2026-08-31,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,7,84000,4
+2026-08-31,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-08-31,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,2,30000,2
+2026-08-31,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-08-31,7,1,arjuna,Arjuna,Kopi,kopi,11,220000,4
+2026-08-31,7,1,ayem,Ayem,Kopi,kopi,0,0,0
+2026-08-31,7,1,tresna,Tresna,Kopi,kopi,1,22000,1
+2026-08-31,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-08-31,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,6,48000,5
+2026-08-31,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,4
+2026-08-31,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,4,48000,2
+2026-08-31,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-08-31,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,4
+2026-08-31,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,3
+2026-08-31,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-08-31,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,7,42000,3
+2026-08-31,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,12,72000,5
+2026-08-31,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,7,84000,4
+2026-08-31,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,10,120000,4
+2026-08-31,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-08-31,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-08-31,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-08-31,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-08-31,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2026-08-31,7,1,teh,Teh,Minuman,teh,21,105000,11
+2026-08-31,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-08-31,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,4
+2026-08-31,7,1,teh-leci,Teh Leci,Minuman,teh,4,60000,3
+2026-08-31,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,2
+2026-08-31,7,1,coklat-wae,Coklat Wae,Minuman,teh,13,195000,9
+2026-08-31,7,1,coklat-susu,Coklat Susu,Minuman,teh,7,126000,5
+2026-08-31,7,1,matcha,Matcha,Minuman,teh,17,306000,6
+2026-09-07,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,38,570000,25
+2026-09-07,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,5,65000,5
+2026-09-07,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,15,195000,10
+2026-09-07,7,1,nasi-lele,Nasi Lele,Makanan,makanan,1,18000,1
+2026-09-07,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,264000,8
+2026-09-07,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,11,312000,7
+2026-09-07,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,3,101000,2
+2026-09-07,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,4,80000,3
+2026-09-07,7,1,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,7
+2026-09-07,7,1,nasi-nila,Nasi Nila,Makanan,makanan,9,200000,5
+2026-09-07,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,9,135000,8
+2026-09-07,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,9,54000,4
+2026-09-07,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,9,45000,5
+2026-09-07,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,2
+2026-09-07,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-09-07,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-09-07,7,1,nasi,Nasi,Tambahan,tambahan,4,20000,3
+2026-09-07,7,1,mendoan,Mendoan,Snack,snack,11,88000,10
+2026-09-07,7,1,bakwan,Bakwan,Snack,snack,14,112000,9
+2026-09-07,7,1,pisang,Pisang,Snack,snack,21,168000,17
+2026-09-07,7,1,singkong,Singkong,Snack,snack,11,110000,7
+2026-09-07,7,1,tahu-walik,Tahu Walik,Snack,snack,12,120000,8
+2026-09-07,7,1,tahu-bakso,Tahu Bakso,Snack,snack,6,72000,6
+2026-09-07,7,1,kentang,Kentang,Snack,snack,17,170000,11
+2026-09-07,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,2,24000,2
+2026-09-07,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,2,24000,1
+2026-09-07,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,7,105000,5
+2026-09-07,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,3,45000,2
+2026-09-07,7,1,arjuna,Arjuna,Kopi,kopi,23,460000,6
+2026-09-07,7,1,ayem,Ayem,Kopi,kopi,2,40000,1
+2026-09-07,7,1,tresna,Tresna,Kopi,kopi,12,264000,8
+2026-09-07,7,1,filter-coffee,Filter Coffee,Kopi,kopi,4,80000,2
+2026-09-07,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,14,112000,6
+2026-09-07,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,2,20000,2
+2026-09-07,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,13,156000,4
+2026-09-07,7,1,jahe,Jahe,Wedang/Minuman,wedang,4,28000,3
+2026-09-07,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,9,90000,5
+2026-09-07,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,4,40000,2
+2026-09-07,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-09-07,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,8,48000,4
+2026-09-07,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,4,24000,2
+2026-09-07,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,11,132000,5
+2026-09-07,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,0,0,0
+2026-09-07,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,2
+2026-09-07,7,1,madu,Madu,Minuman,teh,5,75000,3
+2026-09-07,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,1,18000,1
+2026-09-07,7,1,madu-susu,Madu Susu,Minuman,teh,0,0,0
+2026-09-07,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-09-07,7,1,teh,Teh,Minuman,teh,33,165000,16
+2026-09-07,7,1,teh-jahe,Teh Jahe,Minuman,teh,5,50000,3
+2026-09-07,7,1,teh-lemon,Teh Lemon,Minuman,teh,9,108000,5
+2026-09-07,7,1,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2026-09-07,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,2
+2026-09-07,7,1,coklat-wae,Coklat Wae,Minuman,teh,16,240000,11
+2026-09-07,7,1,coklat-susu,Coklat Susu,Minuman,teh,14,252000,9
+2026-09-07,7,1,matcha,Matcha,Minuman,teh,7,126000,6
+2026-09-14,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,44,660000,24
+2026-09-14,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,12,156000,6
+2026-09-14,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,10,130000,7
+2026-09-14,7,1,nasi-lele,Nasi Lele,Makanan,makanan,6,96000,5
+2026-09-14,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,3,62000,3
+2026-09-14,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,2,56000,2
+2026-09-14,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,6,202000,5
+2026-09-14,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,14,280000,10
+2026-09-14,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,6
+2026-09-14,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,92000,4
+2026-09-14,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,7,105000,6
+2026-09-14,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,11,66000,8
+2026-09-14,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,6,30000,4
+2026-09-14,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,7,42000,4
+2026-09-14,7,1,kepala,Kepala,Tambahan,tambahan,0,0,0
+2026-09-14,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,3,15000,2
+2026-09-14,7,1,nasi,Nasi,Tambahan,tambahan,3,15000,2
+2026-09-14,7,1,mendoan,Mendoan,Snack,snack,8,64000,7
+2026-09-14,7,1,bakwan,Bakwan,Snack,snack,5,40000,4
+2026-09-14,7,1,pisang,Pisang,Snack,snack,11,88000,8
+2026-09-14,7,1,singkong,Singkong,Snack,snack,9,90000,8
+2026-09-14,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,7
+2026-09-14,7,1,tahu-bakso,Tahu Bakso,Snack,snack,9,108000,7
+2026-09-14,7,1,kentang,Kentang,Snack,snack,11,110000,6
+2026-09-14,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,5,60000,3
+2026-09-14,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,0,0,0
+2026-09-14,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,2,30000,2
+2026-09-14,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,4,60000,3
+2026-09-14,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,7
+2026-09-14,7,1,ayem,Ayem,Kopi,kopi,9,180000,5
+2026-09-14,7,1,tresna,Tresna,Kopi,kopi,6,132000,5
+2026-09-14,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,3
+2026-09-14,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,13,104000,9
+2026-09-14,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,3
+2026-09-14,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,6,72000,3
+2026-09-14,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,1
+2026-09-14,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,16,160000,9
+2026-09-14,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,2,20000,2
+2026-09-14,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-09-14,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,1,6000,1
+2026-09-14,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,2,12000,2
+2026-09-14,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,3
+2026-09-14,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,10,120000,4
+2026-09-14,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,2,24000,1
+2026-09-14,7,1,madu,Madu,Minuman,teh,2,30000,1
+2026-09-14,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,2
+2026-09-14,7,1,madu-susu,Madu Susu,Minuman,teh,2,36000,2
+2026-09-14,7,1,madu-jahe,Madu Jahe,Minuman,wedang,3,54000,2
+2026-09-14,7,1,teh,Teh,Minuman,teh,26,130000,18
+2026-09-14,7,1,teh-jahe,Teh Jahe,Minuman,teh,6,60000,4
+2026-09-14,7,1,teh-lemon,Teh Lemon,Minuman,teh,2,24000,1
+2026-09-14,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-09-14,7,1,kombucha,Kombucha,Minuman,jamu,4,68000,2
+2026-09-14,7,1,coklat-wae,Coklat Wae,Minuman,teh,2,30000,1
+2026-09-14,7,1,coklat-susu,Coklat Susu,Minuman,teh,11,198000,8
+2026-09-14,7,1,matcha,Matcha,Minuman,teh,7,126000,4
+2026-09-21,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,30,450000,16
+2026-09-21,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,9,117000,5
+2026-09-21,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,15,195000,8
+2026-09-21,7,1,nasi-lele,Nasi Lele,Makanan,makanan,5,80000,5
+2026-09-21,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,13,264000,7
+2026-09-21,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,2,56000,1
+2026-09-21,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,134000,2
+2026-09-21,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,8,160000,6
+2026-09-21,7,1,chicken-steak,Chicken Steak,Makanan,makanan,6,150000,6
+2026-09-21,7,1,nasi-nila,Nasi Nila,Makanan,makanan,6,132000,5
+2026-09-21,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,12,180000,7
+2026-09-21,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,5,30000,3
+2026-09-21,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,3,15000,1
+2026-09-21,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,4,24000,3
+2026-09-21,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,2
+2026-09-21,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-09-21,7,1,nasi,Nasi,Tambahan,tambahan,8,40000,5
+2026-09-21,7,1,mendoan,Mendoan,Snack,snack,14,112000,13
+2026-09-21,7,1,bakwan,Bakwan,Snack,snack,8,64000,7
+2026-09-21,7,1,pisang,Pisang,Snack,snack,10,80000,9
+2026-09-21,7,1,singkong,Singkong,Snack,snack,5,50000,5
+2026-09-21,7,1,tahu-walik,Tahu Walik,Snack,snack,9,90000,9
+2026-09-21,7,1,tahu-bakso,Tahu Bakso,Snack,snack,6,72000,5
+2026-09-21,7,1,kentang,Kentang,Snack,snack,10,100000,6
+2026-09-21,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,12,144000,9
+2026-09-21,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-09-21,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,2,30000,2
+2026-09-21,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,2,30000,1
+2026-09-21,7,1,arjuna,Arjuna,Kopi,kopi,11,220000,9
+2026-09-21,7,1,ayem,Ayem,Kopi,kopi,8,160000,6
+2026-09-21,7,1,tresna,Tresna,Kopi,kopi,8,176000,5
+2026-09-21,7,1,filter-coffee,Filter Coffee,Kopi,kopi,0,0,0
+2026-09-21,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,11,88000,8
+2026-09-21,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,3,30000,3
+2026-09-21,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-09-21,7,1,jahe,Jahe,Wedang/Minuman,wedang,2,14000,2
+2026-09-21,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,12,120000,5
+2026-09-21,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,8,80000,5
+2026-09-21,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-09-21,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,5,30000,5
+2026-09-21,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,13,78000,5
+2026-09-21,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,9,108000,5
+2026-09-21,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,5,60000,4
+2026-09-21,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,7,84000,3
+2026-09-21,7,1,madu,Madu,Minuman,teh,3,45000,2
+2026-09-21,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,2,36000,1
+2026-09-21,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-09-21,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2026-09-21,7,1,teh,Teh,Minuman,teh,25,125000,19
+2026-09-21,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-09-21,7,1,teh-lemon,Teh Lemon,Minuman,teh,3,36000,1
+2026-09-21,7,1,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2026-09-21,7,1,kombucha,Kombucha,Minuman,jamu,1,17000,1
+2026-09-21,7,1,coklat-wae,Coklat Wae,Minuman,teh,8,120000,5
+2026-09-21,7,1,coklat-susu,Coklat Susu,Minuman,teh,4,72000,2
+2026-09-21,7,1,matcha,Matcha,Minuman,teh,6,108000,3
+2026-09-28,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,22,330000,17
+2026-09-28,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,10,130000,7
+2026-09-28,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,5,65000,3
+2026-09-28,7,1,nasi-lele,Nasi Lele,Makanan,makanan,8,128000,4
+2026-09-28,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,12,242000,7
+2026-09-28,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,8,226000,5
+2026-09-28,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,3,99000,3
+2026-09-28,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,14,280000,10
+2026-09-28,7,1,chicken-steak,Chicken Steak,Makanan,makanan,12,300000,9
+2026-09-28,7,1,nasi-nila,Nasi Nila,Makanan,makanan,4,88000,3
+2026-09-28,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,13,195000,7
+2026-09-28,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,7,42000,4
+2026-09-28,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,2,10000,2
+2026-09-28,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,2,12000,2
+2026-09-28,7,1,kepala,Kepala,Tambahan,tambahan,4,28000,3
+2026-09-28,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,6,30000,5
+2026-09-28,7,1,nasi,Nasi,Tambahan,tambahan,3,15000,2
+2026-09-28,7,1,mendoan,Mendoan,Snack,snack,20,160000,17
+2026-09-28,7,1,bakwan,Bakwan,Snack,snack,6,48000,5
+2026-09-28,7,1,pisang,Pisang,Snack,snack,12,96000,12
+2026-09-28,7,1,singkong,Singkong,Snack,snack,5,50000,4
+2026-09-28,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,7
+2026-09-28,7,1,tahu-bakso,Tahu Bakso,Snack,snack,5,60000,5
+2026-09-28,7,1,kentang,Kentang,Snack,snack,7,70000,7
+2026-09-28,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,6,72000,5
+2026-09-28,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,4,48000,2
+2026-09-28,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,9,135000,6
+2026-09-28,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-09-28,7,1,arjuna,Arjuna,Kopi,kopi,10,200000,7
+2026-09-28,7,1,ayem,Ayem,Kopi,kopi,3,60000,2
+2026-09-28,7,1,tresna,Tresna,Kopi,kopi,0,0,0
+2026-09-28,7,1,filter-coffee,Filter Coffee,Kopi,kopi,9,180000,3
+2026-09-28,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,11,88000,7
+2026-09-28,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,11,110000,6
+2026-09-28,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,1,12000,1
+2026-09-28,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,2
+2026-09-28,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,7,70000,6
+2026-09-28,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,3,30000,2
+2026-09-28,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-09-28,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,2,12000,2
+2026-09-28,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,5,30000,4
+2026-09-28,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,13,156000,9
+2026-09-28,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,3,36000,3
+2026-09-28,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,1,12000,1
+2026-09-28,7,1,madu,Madu,Minuman,teh,5,75000,2
+2026-09-28,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-09-28,7,1,madu-susu,Madu Susu,Minuman,teh,6,108000,3
+2026-09-28,7,1,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2026-09-28,7,1,teh,Teh,Minuman,teh,21,105000,13
+2026-09-28,7,1,teh-jahe,Teh Jahe,Minuman,teh,0,0,0
+2026-09-28,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,2
+2026-09-28,7,1,teh-leci,Teh Leci,Minuman,teh,2,30000,2
+2026-09-28,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,3
+2026-09-28,7,1,coklat-wae,Coklat Wae,Minuman,teh,9,135000,6
+2026-09-28,7,1,coklat-susu,Coklat Susu,Minuman,teh,15,270000,10
+2026-09-28,7,1,matcha,Matcha,Minuman,teh,6,108000,4
+2026-10-05,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,26,390000,19
+2026-10-05,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,15,195000,10
+2026-10-05,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,8,104000,7
+2026-10-05,7,1,nasi-lele,Nasi Lele,Makanan,makanan,1,18000,1
+2026-10-05,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,6,120000,4
+2026-10-05,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,196000,5
+2026-10-05,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,8,266000,6
+2026-10-05,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,17,340000,8
+2026-10-05,7,1,chicken-steak,Chicken Steak,Makanan,makanan,4,100000,3
+2026-10-05,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,66000,3
+2026-10-05,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,13,195000,9
+2026-10-05,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,8,48000,5
+2026-10-05,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-10-05,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,1,6000,1
+2026-10-05,7,1,kepala,Kepala,Tambahan,tambahan,2,14000,1
+2026-10-05,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,0,0,0
+2026-10-05,7,1,nasi,Nasi,Tambahan,tambahan,5,25000,5
+2026-10-05,7,1,mendoan,Mendoan,Snack,snack,12,96000,10
+2026-10-05,7,1,bakwan,Bakwan,Snack,snack,5,40000,4
+2026-10-05,7,1,pisang,Pisang,Snack,snack,16,128000,12
+2026-10-05,7,1,singkong,Singkong,Snack,snack,8,80000,7
+2026-10-05,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,6
+2026-10-05,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,2
+2026-10-05,7,1,kentang,Kentang,Snack,snack,16,160000,11
+2026-10-05,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,11,132000,9
+2026-10-05,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,10,120000,4
+2026-10-05,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,3,45000,3
+2026-10-05,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,1,15000,1
+2026-10-05,7,1,arjuna,Arjuna,Kopi,kopi,11,220000,8
+2026-10-05,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-10-05,7,1,tresna,Tresna,Kopi,kopi,2,44000,1
+2026-10-05,7,1,filter-coffee,Filter Coffee,Kopi,kopi,7,140000,5
+2026-10-05,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,7,56000,6
+2026-10-05,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,6,60000,4
+2026-10-05,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-10-05,7,1,jahe,Jahe,Wedang/Minuman,wedang,7,49000,3
+2026-10-05,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,5,50000,3
+2026-10-05,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,4
+2026-10-05,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,5,75000,3
+2026-10-05,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,10,60000,6
+2026-10-05,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,3,18000,2
+2026-10-05,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,6,72000,4
+2026-10-05,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,4,48000,2
+2026-10-05,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,8,96000,5
+2026-10-05,7,1,madu,Madu,Minuman,teh,2,30000,1
+2026-10-05,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-10-05,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-10-05,7,1,madu-jahe,Madu Jahe,Minuman,wedang,1,18000,1
+2026-10-05,7,1,teh,Teh,Minuman,teh,23,115000,13
+2026-10-05,7,1,teh-jahe,Teh Jahe,Minuman,teh,1,10000,1
+2026-10-05,7,1,teh-lemon,Teh Lemon,Minuman,teh,12,144000,6
+2026-10-05,7,1,teh-leci,Teh Leci,Minuman,teh,7,105000,2
+2026-10-05,7,1,kombucha,Kombucha,Minuman,jamu,2,34000,1
+2026-10-05,7,1,coklat-wae,Coklat Wae,Minuman,teh,12,180000,5
+2026-10-05,7,1,coklat-susu,Coklat Susu,Minuman,teh,12,216000,4
+2026-10-05,7,1,matcha,Matcha,Minuman,teh,0,0,0
+2026-10-12,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,37,555000,23
+2026-10-12,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,11,143000,7
+2026-10-12,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,18,234000,12
+2026-10-12,7,1,nasi-lele,Nasi Lele,Makanan,makanan,3,48000,2
+2026-10-12,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,100000,3
+2026-10-12,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,140000,4
+2026-10-12,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,7,233000,5
+2026-10-12,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,12,240000,8
+2026-10-12,7,1,chicken-steak,Chicken Steak,Makanan,makanan,13,325000,9
+2026-10-12,7,1,nasi-nila,Nasi Nila,Makanan,makanan,1,22000,1
+2026-10-12,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,16,240000,10
+2026-10-12,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,13,78000,9
+2026-10-12,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-10-12,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-10-12,7,1,kepala,Kepala,Tambahan,tambahan,3,21000,2
+2026-10-12,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,2,10000,1
+2026-10-12,7,1,nasi,Nasi,Tambahan,tambahan,7,35000,4
+2026-10-12,7,1,mendoan,Mendoan,Snack,snack,14,112000,13
+2026-10-12,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-10-12,7,1,pisang,Pisang,Snack,snack,6,48000,4
+2026-10-12,7,1,singkong,Singkong,Snack,snack,3,30000,3
+2026-10-12,7,1,tahu-walik,Tahu Walik,Snack,snack,7,70000,6
+2026-10-12,7,1,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-10-12,7,1,kentang,Kentang,Snack,snack,20,200000,12
+2026-10-12,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,3,36000,2
+2026-10-12,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,1,12000,1
+2026-10-12,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,6,90000,3
+2026-10-12,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-10-12,7,1,arjuna,Arjuna,Kopi,kopi,5,100000,3
+2026-10-12,7,1,ayem,Ayem,Kopi,kopi,1,20000,1
+2026-10-12,7,1,tresna,Tresna,Kopi,kopi,6,132000,4
+2026-10-12,7,1,filter-coffee,Filter Coffee,Kopi,kopi,4,80000,3
+2026-10-12,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,9,72000,7
+2026-10-12,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,15,150000,9
+2026-10-12,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,3,36000,2
+2026-10-12,7,1,jahe,Jahe,Wedang/Minuman,wedang,6,42000,2
+2026-10-12,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,4,40000,3
+2026-10-12,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,6,60000,3
+2026-10-12,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,3,45000,2
+2026-10-12,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,4,24000,3
+2026-10-12,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,11,66000,7
+2026-10-12,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,1,12000,1
+2026-10-12,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,7,84000,5
+2026-10-12,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,3,36000,3
+2026-10-12,7,1,madu,Madu,Minuman,teh,1,15000,1
+2026-10-12,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,3,54000,2
+2026-10-12,7,1,madu-susu,Madu Susu,Minuman,teh,10,180000,2
+2026-10-12,7,1,madu-jahe,Madu Jahe,Minuman,wedang,8,144000,5
+2026-10-12,7,1,teh,Teh,Minuman,teh,31,155000,18
+2026-10-12,7,1,teh-jahe,Teh Jahe,Minuman,teh,2,20000,1
+2026-10-12,7,1,teh-lemon,Teh Lemon,Minuman,teh,8,96000,6
+2026-10-12,7,1,teh-leci,Teh Leci,Minuman,teh,0,0,0
+2026-10-12,7,1,kombucha,Kombucha,Minuman,jamu,3,51000,2
+2026-10-12,7,1,coklat-wae,Coklat Wae,Minuman,teh,8,120000,4
+2026-10-12,7,1,coklat-susu,Coklat Susu,Minuman,teh,7,126000,4
+2026-10-12,7,1,matcha,Matcha,Minuman,teh,7,126000,5
+2026-10-19,7,1,soto-ayam,Soto Ayam Kampung,Makanan,makanan,41,615000,20
+2026-10-19,7,1,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,6,78000,6
+2026-10-19,7,1,indomie,Indomie Rebus/Goreng,Makanan,makanan,6,78000,4
+2026-10-19,7,1,nasi-lele,Nasi Lele,Makanan,makanan,7,112000,5
+2026-10-19,7,1,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,106000,4
+2026-10-19,7,1,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,5,140000,2
+2026-10-19,7,1,nasi-bebek,Nasi Bebek,Makanan,makanan,4,134000,3
+2026-10-19,7,1,nasi-goreng,Nasi Goreng,Makanan,makanan,8,160000,5
+2026-10-19,7,1,chicken-steak,Chicken Steak,Makanan,makanan,14,350000,6
+2026-10-19,7,1,nasi-nila,Nasi Nila,Makanan,makanan,3,70000,2
+2026-10-19,7,1,nasi-pecel,Nasi Pecel,Makanan,makanan,9,135000,5
+2026-10-19,7,1,tempe-garit,Tempe Garit,Tambahan,tambahan,9,54000,5
+2026-10-19,7,1,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,6,30000,4
+2026-10-19,7,1,ati-ampela,Ati Ampela,Tambahan,tambahan,0,0,0
+2026-10-19,7,1,kepala,Kepala,Tambahan,tambahan,1,7000,1
+2026-10-19,7,1,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,4,20000,3
+2026-10-19,7,1,nasi,Nasi,Tambahan,tambahan,2,10000,2
+2026-10-19,7,1,mendoan,Mendoan,Snack,snack,16,128000,14
+2026-10-19,7,1,bakwan,Bakwan,Snack,snack,4,32000,4
+2026-10-19,7,1,pisang,Pisang,Snack,snack,5,40000,5
+2026-10-19,7,1,singkong,Singkong,Snack,snack,4,40000,4
+2026-10-19,7,1,tahu-walik,Tahu Walik,Snack,snack,6,60000,6
+2026-10-19,7,1,tahu-bakso,Tahu Bakso,Snack,snack,1,12000,1
+2026-10-19,7,1,kentang,Kentang,Snack,snack,6,60000,6
+2026-10-19,7,1,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,8,96000,5
+2026-10-19,7,1,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,3,36000,3
+2026-10-19,7,1,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,2,30000,2
+2026-10-19,7,1,kopi-jahe,Kopi Jahe,Kopi,kopi,0,0,0
+2026-10-19,7,1,arjuna,Arjuna,Kopi,kopi,5,100000,4
+2026-10-19,7,1,ayem,Ayem,Kopi,kopi,4,80000,2
+2026-10-19,7,1,tresna,Tresna,Kopi,kopi,16,352000,5
+2026-10-19,7,1,filter-coffee,Filter Coffee,Kopi,kopi,3,60000,3
+2026-10-19,7,1,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,5,40000,4
+2026-10-19,7,1,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,7,70000,3
+2026-10-19,7,1,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-10-19,7,1,jahe,Jahe,Wedang/Minuman,wedang,1,7000,1
+2026-10-19,7,1,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,2,20000,2
+2026-10-19,7,1,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,0,0,0
+2026-10-19,7,1,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,1,15000,1
+2026-10-19,7,1,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,16,96000,6
+2026-10-19,7,1,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,2,12000,1
+2026-10-19,7,1,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,5,60000,4
+2026-10-19,7,1,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,1,12000,1
+2026-10-19,7,1,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-10-19,7,1,madu,Madu,Minuman,teh,0,0,0
+2026-10-19,7,1,madu-jeruk,Madu Jeruk,Minuman,teh,6,108000,1
+2026-10-19,7,1,madu-susu,Madu Susu,Minuman,teh,1,18000,1
+2026-10-19,7,1,madu-jahe,Madu Jahe,Minuman,wedang,0,0,0
+2026-10-19,7,1,teh,Teh,Minuman,teh,20,100000,10
+2026-10-19,7,1,teh-jahe,Teh Jahe,Minuman,teh,3,30000,1
+2026-10-19,7,1,teh-lemon,Teh Lemon,Minuman,teh,4,48000,2
+2026-10-19,7,1,teh-leci,Teh Leci,Minuman,teh,1,15000,1
+2026-10-19,7,1,kombucha,Kombucha,Minuman,jamu,0,0,0
+2026-10-19,7,1,coklat-wae,Coklat Wae,Minuman,teh,6,90000,4
+2026-10-19,7,1,coklat-susu,Coklat Susu,Minuman,teh,12,216000,4
+2026-10-19,7,1,matcha,Matcha,Minuman,teh,2,36000,2
+2026-10-26,6,0,soto-ayam,Soto Ayam Kampung,Makanan,makanan,30,450000,16
+2026-10-26,6,0,nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,11,143000,7
+2026-10-26,6,0,indomie,Indomie Rebus/Goreng,Makanan,makanan,7,91000,4
+2026-10-26,6,0,nasi-lele,Nasi Lele,Makanan,makanan,0,0,0
+2026-10-26,6,0,nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,5,100000,3
+2026-10-26,6,0,nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,7,196000,6
+2026-10-26,6,0,nasi-bebek,Nasi Bebek,Makanan,makanan,10,330000,4
+2026-10-26,6,0,nasi-goreng,Nasi Goreng,Makanan,makanan,6,120000,4
+2026-10-26,6,0,chicken-steak,Chicken Steak,Makanan,makanan,11,275000,7
+2026-10-26,6,0,nasi-nila,Nasi Nila,Makanan,makanan,9,204000,3
+2026-10-26,6,0,nasi-pecel,Nasi Pecel,Makanan,makanan,6,90000,4
+2026-10-26,6,0,tempe-garit,Tempe Garit,Tambahan,tambahan,6,36000,4
+2026-10-26,6,0,telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,0,0,0
+2026-10-26,6,0,ati-ampela,Ati Ampela,Tambahan,tambahan,4,24000,2
+2026-10-26,6,0,kepala,Kepala,Tambahan,tambahan,6,42000,3
+2026-10-26,6,0,sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,1,5000,1
+2026-10-26,6,0,nasi,Nasi,Tambahan,tambahan,7,35000,5
+2026-10-26,6,0,mendoan,Mendoan,Snack,snack,12,96000,9
+2026-10-26,6,0,bakwan,Bakwan,Snack,snack,5,40000,4
+2026-10-26,6,0,pisang,Pisang,Snack,snack,16,128000,14
+2026-10-26,6,0,singkong,Singkong,Snack,snack,4,40000,3
+2026-10-26,6,0,tahu-walik,Tahu Walik,Snack,snack,3,30000,3
+2026-10-26,6,0,tahu-bakso,Tahu Bakso,Snack,snack,3,36000,3
+2026-10-26,6,0,kentang,Kentang,Snack,snack,5,50000,5
+2026-10-26,6,0,kopi-bungadi,Kopi BuNgadi,Kopi,kopi,2,24000,2
+2026-10-26,6,0,kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,7,84000,1
+2026-10-26,6,0,kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,8,120000,6
+2026-10-26,6,0,kopi-jahe,Kopi Jahe,Kopi,kopi,4,60000,2
+2026-10-26,6,0,arjuna,Arjuna,Kopi,kopi,7,140000,6
+2026-10-26,6,0,ayem,Ayem,Kopi,kopi,4,80000,3
+2026-10-26,6,0,tresna,Tresna,Kopi,kopi,3,66000,2
+2026-10-26,6,0,filter-coffee,Filter Coffee,Kopi,kopi,5,100000,3
+2026-10-26,6,0,wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,9,72000,6
+2026-10-26,6,0,wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,3,30000,3
+2026-10-26,6,0,wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,0,0,0
+2026-10-26,6,0,jahe,Jahe,Wedang/Minuman,wedang,0,0,0
+2026-10-26,6,0,jahe-susu,Jahe Susu,Wedang/Minuman,wedang,7,70000,4
+2026-10-26,6,0,jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,12,120000,4
+2026-10-26,6,0,jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,0,0,0
+2026-10-26,6,0,jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,3,18000,2
+2026-10-26,6,0,jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,6,36000,4
+2026-10-26,6,0,beras-kencur,Beras Kencur,Wedang/Minuman,jamu,3,36000,2
+2026-10-26,6,0,kunir-asem,Kunir Asem,Wedang/Minuman,jamu,9,108000,7
+2026-10-26,6,0,gula-asem,Gula Asem,Wedang/Minuman,jamu,0,0,0
+2026-10-26,6,0,madu,Madu,Minuman,teh,0,0,0
+2026-10-26,6,0,madu-jeruk,Madu Jeruk,Minuman,teh,0,0,0
+2026-10-26,6,0,madu-susu,Madu Susu,Minuman,teh,2,36000,1
+2026-10-26,6,0,madu-jahe,Madu Jahe,Minuman,wedang,4,72000,3
+2026-10-26,6,0,teh,Teh,Minuman,teh,19,95000,11
+2026-10-26,6,0,teh-jahe,Teh Jahe,Minuman,teh,2,20000,2
+2026-10-26,6,0,teh-lemon,Teh Lemon,Minuman,teh,6,72000,4
+2026-10-26,6,0,teh-leci,Teh Leci,Minuman,teh,1,15000,1
+2026-10-26,6,0,kombucha,Kombucha,Minuman,jamu,0,0,0
+2026-10-26,6,0,coklat-wae,Coklat Wae,Minuman,teh,7,105000,4
+2026-10-26,6,0,coklat-susu,Coklat Susu,Minuman,teh,7,126000,5
+2026-10-26,6,0,matcha,Matcha,Minuman,teh,2,36000,2

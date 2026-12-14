@@ -1,0 +1,57 @@
+menu_id,nama_menu,kategori_menu,kategori_web,stasiun_dapur,varian_tersedia,harga_minimum_rp,harga_maksimum_rp,tags_ai,mengandung_kopi,cocok_rombongan,deskripsi_menu,bahan_utama,jumlah_terjual_referensi,sumber_informasi_menu,catatan
+soto-ayam,Soto Ayam Kampung,Makanan,makanan,makanan,Reguler,15000,15000,"khas,laris,berkuah,berat",0,1,Soto ayam kampung kuah rempah bening hangat dengan nasi dan suwiran ayam.,"ayam kampung,beras,bihun,bumbu soto",238,menu_photo,Foto menu (+10 ref Soto Ayam Nasi Pisah)
+nasi-telor-bungadi,Nasi Telor BuNgadi,Makanan,makanan,makanan,Reguler,13000,13000,"khas,berat",0,1,Nasi putih hangat dengan telur olahan khas Bu Ngadi dan sambal.,"beras,telur,cabai,bawang",56,menu_photo,Foto menu
+indomie,Indomie Rebus/Goreng,Makanan,makanan,makanan,Goreng/Rebus,13000,13000,"laris,berat,berkuah",0,1,Indomie rebus atau goreng hangat disajikan dengan sayur dan telur.,"mie instan,telur,sawi",61,menu_photo,Foto menu (ref POS: Indomie Telor)
+nasi-lele,Nasi Lele,Makanan,makanan,makanan,Goreng/Bakar,16000,18000,berat,0,1,"Nasi putih dengan lele goreng atau bakar, lalapan, dan sambal.","lele,beras,lalapan,sambal",30,menu_photo,Foto menu (ref POS: 24 Goreng + 6 Bakar)
+nasi-ayam-kota,Nasi Ayam Kota,Makanan,makanan,makanan,Goreng/Bakar,20000,22000,berat,0,1,"Nasi putih dengan ayam negeri goreng atau bakar, lalapan, dan sambal.","ayam negeri,beras,lalapan,sambal",53,menu_photo,Foto menu (ref POS: 48 Goreng + 5 Bakar)
+nasi-ayam-kampung,Nasi Ayam Kampung,Makanan,makanan,makanan,Goreng/Bakar,28000,30000,"khas,berat",0,1,Nasi putih dengan ayam kampung goreng atau bakar berbumbu tradisional.,"ayam kampung,beras,bumbu ungkep,sambal",40,menu_photo,Foto menu (ref POS: 37 Goreng + 3 Bakar)
+nasi-bebek,Nasi Bebek,Makanan,makanan,makanan,Goreng/Bakar,33000,35000,berat,0,0,"Nasi putih dengan bebek goreng atau bakar empuk, lalapan, dan sambal.","bebek,beras,bumbu ungkep,sambal",22,menu_photo,Foto menu (ref POS: Bebek Goreng)
+nasi-goreng,Nasi Goreng,Makanan,makanan,makanan,Reguler,20000,20000,"laris,berat",0,1,Nasi goreng bumbu gurih rumahan dengan telur dan pelengkap.,"beras,telur,kecap,bawang",82,menu_photo,Foto menu
+chicken-steak,Chicken Steak,Makanan,makanan,makanan,Reguler,25000,25000,berat,0,0,Dada ayam krispi/panggang dengan saus gurih dan sayuran pendamping.,"fillet ayam,tepung,kentang,saus steak",58,menu_photo,Foto menu
+nasi-nila,Nasi Nila,Makanan,makanan,makanan,Goreng/Bakar,22000,24000,berat,0,1,"Nasi putih dengan ikan nila goreng atau bakar, lalapan, dan sambal.","ikan nila,beras,kecap,sambal",17,menu_photo,Foto menu (ref POS: 13 Goreng + 4 Bakar)
+nasi-pecel,Nasi Pecel,Makanan,makanan,makanan,Reguler,15000,15000,"khas,laris,berat",0,1,"Nasi putih dengan sayuran rebus segar, bumbu kacang rumahan, dan rempeyek.","beras,sayuran,kacang tanah,gula jawa",63,menu_photo,Foto menu
+tempe-garit,Tempe Garit,Tambahan,tambahan,makanan,Reguler,6000,6000,ringan,0,1,Tempe goreng tipis gurih berbumbu bawang ketumbar.,"tempe,bawang putih,minyak",47,menu_photo,Foto menu
+telur-dadar-ceplok,Telur Dadar/Ceplok,Tambahan,tambahan,makanan,Dadar/Ceplok,5000,5000,ringan,0,0,Tambahan telur dadar atau telur ceplok goreng hangat.,"telur,minyak",13,menu_photo,Foto menu (ref POS: 10 Dadar + 3 Ceplok)
+ati-ampela,Ati Ampela,Tambahan,tambahan,makanan,Reguler,6000,6000,ringan,0,0,Ati ampela ayam ungkep goreng sebagai lauk tambahan.,"ati ampela,bumbu ungkep",6,menu_photo,Foto menu
+kepala,Kepala,Tambahan,tambahan,makanan,Reguler,7000,7000,ringan,0,0,Kepala ayam ungkep goreng gurih.,"kepala ayam,bumbu ungkep",9,menu_photo,Foto menu (ref POS: Kepala Goreng)
+sambal-bawang-kecap,Sambal Bawang/Kecap,Tambahan,tambahan,makanan,Bawang/Kecap,5000,5000,ringan,0,0,Tambahan sambal bawang pedas atau sambal kecap manis.,"cabai,bawang,kecap",6,menu_photo,Foto menu (ref POS: Sambel Bawang)
+nasi,Nasi,Tambahan,tambahan,makanan,Reguler,5000,5000,ringan,0,0,Tambahan seporsi nasi putih hangat.,beras,23,menu_photo,Foto menu
+mendoan,Mendoan,Snack,snack,makanan,Reguler,8000,8000,"khas,laris,ringan",0,1,Tempe mendoan goreng tepung hangat dengan sambal kecap.,"tempe,tepung terigu,daun bawang,kecap",164,menu_photo,Foto menu
+bakwan,Bakwan,Snack,snack,makanan,Reguler,8000,8000,"laris,ringan",0,1,Bakwan sayur goreng renyah hangat untuk camilan sharing.,"tepung terigu,kol,wortel,minyak",79,menu_photo,Foto menu
+pisang,Pisang,Snack,snack,makanan,Reguler,8000,8000,"laris,ringan",0,1,Pisang goreng hangat manis renyah cocok teman wedang dan kopi.,"pisang kepok,tepung,minyak",130,menu_photo,Foto menu (ref POS: Pisang Goreng)
+singkong,Singkong,Snack,snack,makanan,Reguler,10000,10000,"khas,ringan",0,1,Singkong goreng empuk gurih cocok disantap ramai-ramai.,"singkong,bawang putih,minyak",71,menu_photo,Foto menu (ref POS: Singkong Goreng)
+tahu-walik,Tahu Walik,Snack,snack,makanan,Reguler,10000,10000,"laris,ringan",0,1,Tahu pong balik isi aci gurih renyah dengan cocolan sambal.,"tahu pong,tepung tapioka,minyak",77,menu_photo,Foto menu
+tahu-bakso,Tahu Bakso,Snack,snack,makanan,Reguler,12000,12000,ringan,0,1,Tahu bakso isi daging hangat dengan cabai rawit.,"tahu,adonan bakso,cabai rawit",37,menu_photo,Foto menu
+kentang,Kentang,Snack,snack,makanan,Reguler,10000,10000,"laris,ringan",0,1,Kentang goreng renyah dengan saus sambal dan tomat.,"kentang,minyak,saus",115,menu_photo,Foto menu (ref POS: Kentang Goreng)
+kopi-bungadi,Kopi BuNgadi,Kopi,kopi,minuman,Panas/Es,12000,12000,"khas,kopi,panas,es",1,1,"Kopi racikan khas kedai Bu Ngadi, tersedia panas atau es.","biji kopi,gula",48,menu_photo,Foto menu
+kopi-tarik-ireng,Kopi Tarik Ireng,Kopi,kopi,minuman,Panas/Es,12000,12000,"kopi,panas,es",1,0,Kopi hitam pekat ditarik hingga berbusa halus.,"kopi robusta,gula",12,menu_photo,Foto menu
+kopi-tarik-susu,Kopi Tarik Susu,Kopi,kopi,minuman,Panas/Es,15000,15000,"kopi,panas,es",1,1,Kopi tarik lembut berpadu susu kental manis.,"kopi robusta,susu",37,menu_photo,Foto menu
+kopi-jahe,Kopi Jahe,Kopi,kopi,minuman,Panas/Es,15000,15000,"khas,kopi,panas",1,0,Seduhan kopi hangat dipadukan jahe bakar aromatik.,"kopi,jahe bakar,gula",6,menu_photo,Foto menu
+arjuna,Arjuna,Kopi,kopi,minuman,Es/Panas,20000,20000,"khas,laris,kopi,es,panas",1,1,Signature kopi susu Bu Ngadi bercita rasa lembut dan manis seimbang.,"espresso,susu segar,gula aren",68,menu_photo,Foto menu
+ayem,Ayem,Kopi,kopi,minuman,Es/Panas,20000,20000,"khas,kopi,es,panas",1,0,Signature kopi rempah/creamy khas Bu Ngadi.,"espresso,susu,sirup rempah",21,menu_photo,Foto menu
+tresna,Tresna,Kopi,kopi,minuman,Es/Panas,22000,22000,"khas,kopi,es,panas",1,0,Signature kopi susu spesial Bu Ngadi dengan aroma manis khas.,"espresso,susu segar,sirup spesial",26,menu_photo,Foto menu
+filter-coffee,Filter Coffee,Kopi,kopi,minuman,Panas/Es,20000,20000,"kopi,panas,es",1,0,Seduhan manual brew single origin pilihan.,"biji kopi arabika,air mineral",12,menu_photo,Foto menu
+wedang-uwuh,Wedang Uwuh,Wedang/Minuman,wedang,minuman,Panas/Es,8000,8000,"khas,laris,panas,es",0,1,"Wedang rempah tradisional kayu secang, jahe bakar, cengkeh, dan gula batu.","kayu secang,jahe bakar,cengkeh,gula batu",76,menu_photo,Foto menu
+wedang-uwuh-bungadi,Wedang Uwuh BuNgadi,Wedang/Minuman,wedang,minuman,Panas/Es,10000,10000,"khas,laris,panas,es",0,1,Racikan wedang uwuh spesial resep khas Bu Ngadi dengan rempah lebih kaya.,"kayu secang,jahe bakar,kapulaga,cengkeh,gula batu",34,menu_photo,Foto menu
+wedang-uwuh-temanten,Wedang Uwuh Temanten,Wedang/Minuman,wedang,minuman,Panas/Es,12000,12000,"khas,panas,es",0,0,Wedang uwuh varian temanten beraroma rempah wangi dan hangat.,"kayu secang,jahe,serai,rempah temanten,gula batu",7,menu_photo,Foto menu
+jahe,Jahe,Wedang/Minuman,wedang,minuman,Panas/Es,7000,7000,"panas,es",0,1,Wedang jahe bakar tradisional hangat melegakan tenggorokan.,"jahe bakar,gula batu",8,menu_photo,Foto menu
+jahe-susu,Jahe Susu,Wedang/Minuman,wedang,minuman,Panas/Es,10000,10000,"khas,panas,es",0,1,Jahe bakar hangat dipadukan susu manis creamy.,"jahe bakar,susu,gula",28,menu_photo,Foto menu
+jahe-jeruk,Jahe Jeruk,Wedang/Minuman,wedang,minuman,Panas/Es,10000,10000,"panas,es",0,1,Perpaduan hangatnya jahe dan segarnya perasan jeruk.,"jahe,jeruk peras,gula",15,menu_photo,Foto menu
+jahe-coklat,Jahe Coklat,Wedang/Minuman,wedang,minuman,Panas/Es,15000,15000,"panas,es",0,0,Minuman coklat lembut dengan sentuhan hangat jahe.,"jahe,bubuk coklat,susu",9,menu_photo,Foto menu
+jeruk-nipis,Jeruk Nipis,Wedang/Minuman,teh,minuman,Es/Panas,6000,6000,"es,panas",0,1,"Perasan jeruk nipis segar, bisa disajikan es atau hangat.","jeruk nipis,gula",40,menu_photo,Foto menu
+jeruk-wedang,Jeruk Wedang,Wedang/Minuman,teh,minuman,Panas/Es,6000,6000,"panas,es",0,1,Perasan jeruk manis segar disajikan hangat atau dingin.,"jeruk peras,gula",46,menu_photo,Foto menu
+beras-kencur,Beras Kencur,Wedang/Minuman,jamu,minuman,Es/Panas,12000,12000,"khas,es,panas",0,1,"Jamu beras kencur rumahan khas Patuk, manis hangat dan segar.","beras,kencur,jahe,gula jawa",36,menu_photo,Foto menu
+kunir-asem,Kunir Asem,Wedang/Minuman,jamu,minuman,Es/Panas,12000,12000,"khas,es,panas",0,1,Jamu kunyit asam jawa segar tanpa pengawet.,"kunyit,asam jawa,gula jawa",27,menu_photo,Foto menu
+gula-asem,Gula Asem,Wedang/Minuman,jamu,minuman,Es/Panas,12000,12000,"khas,es,panas",0,1,Minuman tradisional gula jawa dan asam segar.,"asam jawa,gula jawa",15,menu_photo,Foto menu
+madu,Madu,Minuman,teh,minuman,Panas/Es,15000,15000,"panas,es",0,0,Seduhan madu murni alami hangat atau dingin.,"madu murni,air mineral",,menu_photo,Foto menu (bobot simulasi awal; belum ada ref POS)
+madu-jeruk,Madu Jeruk,Minuman,teh,minuman,Es/Panas,18000,18000,"khas,panas,es",0,1,Perpaduan madu murni dan perasan jeruk segar.,"madu murni,jeruk peras",15,menu_photo,Foto menu
+madu-susu,Madu Susu,Minuman,teh,minuman,Panas/Es,18000,18000,"panas,es",0,0,Susu hangat atau dingin berpadu manisnya madu murni.,"madu murni,susu segar",,menu_photo,Foto menu (bobot simulasi awal; belum ada ref POS)
+madu-jahe,Madu Jahe,Minuman,wedang,minuman,Panas/Es,18000,18000,"panas,es",0,0,Jahe hangat dipadukan madu murni untuk kebugaran tubuh.,"jahe,madu murni",9,menu_photo,Foto menu (ref POS: Jahe Madu)
+teh,Teh,Minuman,teh,minuman,Es/Panas,5000,5000,"laris,es,panas",0,1,"Teh seduh harum khas Jawa, bisa es atau panas.","teh tubruk,gula",223,menu_photo,Foto menu
+teh-jahe,Teh Jahe,Minuman,teh,minuman,Panas/Es,10000,10000,"panas,es",0,1,Teh tubruk hangat dengan irisan jahe segar.,"teh tubruk,jahe,gula",10,menu_photo,Foto menu
+teh-lemon,Teh Lemon,Minuman,teh,minuman,Es/Panas,12000,12000,"es,panas",0,1,Teh segar dengan perasan lemon.,"teh,lemon,gula",47,menu_photo,Foto menu
+teh-leci,Teh Leci,Minuman,teh,minuman,Es/Panas,15000,15000,es,0,1,Es teh manis segar dengan buah dan sirup leci.,"teh,sirup leci,buah leci",22,menu_photo,Foto menu
+kombucha,Kombucha,Minuman,jamu,minuman,Dingin,17000,17000,"khas,es",0,0,"Teh fermentasi alami khas Bu Ngadi, asam segar dan dingin.","teh fermentasi,scoby,gula",15,menu_photo,Foto menu
+coklat-wae,Coklat Wae,Minuman,teh,minuman,Es/Panas,15000,15000,"es,panas",0,1,Minuman coklat pekat klasik non-kopi.,"bubuk coklat,gula",46,menu_photo,Foto menu
+coklat-susu,Coklat Susu,Minuman,teh,minuman,Es/Panas,18000,18000,"laris,es,panas",0,1,Minuman coklat creamy dengan susu segar non-kopi.,"bubuk coklat,susu segar",51,menu_photo,Foto menu
+matcha,Matcha,Minuman,teh,minuman,Es/Panas,18000,18000,"es,panas",0,1,Minuman matcha susu lembut non-kopi.,"bubuk matcha,susu segar",47,menu_photo,Foto menu
