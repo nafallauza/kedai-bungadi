@@ -8,7 +8,6 @@ import { Logo, btnPrimary, btnSecondary, input } from '../components/ui';
 export default function StaffLoginPage() {
   const navigate = useNavigate();
   const location = useLocation();
-  const target = location.state?.from || '/kasir';
 
   const [username, setUsername] = useState('kasir1');
   const [password, setPassword] = useState('');
@@ -50,7 +49,7 @@ export default function StaffLoginPage() {
         <div className="absolute right-10 bottom-10 left-10 text-kertas">
           <Logo light subtitle="Patuk, Gunungkidul" />
           <p className="mt-4 max-w-md font-display text-[32px] font-semibold leading-tight text-kertas">
-            Kelola antrean meja, menu harian, dan laporan kedai dari satu layar.
+            Sugeng rawuh. Wedang sudah ditunggu.
           </p>
           <p className="mt-2 text-sm text-kopi-200">{site.shortAddress}</p>
         </div>
@@ -74,7 +73,7 @@ export default function StaffLoginPage() {
             Masuk untuk staf
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-kopi-600">
-            Khusus kasir, dapur, dan pemilik kedai. Pelanggan tidak perlu masuk — cukup scan QR di meja.
+            Untuk kasir dan pemilik. Pelanggan cukup scan QR di meja.
           </p>
 
           <form onSubmit={submit} className="mt-6 space-y-4">
@@ -118,25 +117,24 @@ export default function StaffLoginPage() {
 
             <button type="submit" disabled={loading} className={`${btnPrimary} w-full`}>
               <KeyRound strokeWidth={1.75} className="size-4" aria-hidden="true" />
-              {loading ? 'Memeriksa akun…' : 'Masuk ke dashboard'}
+              {loading ? 'Memeriksa akun…' : 'Masuk'}
             </button>
           </form>
 
           <div className="mt-6 rounded-[14px] border border-kopi-200 bg-kertas p-4">
             <p className="flex items-center gap-1.5 text-xs font-semibold text-kopi-800">
               <ShieldCheck strokeWidth={1.75} className="size-4 text-terakota-700" aria-hidden="true" />
-              Akun uji coba cepat
+              Akun demo
             </p>
             <p className="mt-1 text-xs text-kopi-600">
-              Sandi: <code className="rounded bg-kopi-100 px-1.5 py-0.5 font-semibold text-kopi-900">bungadi2026</code> · Tujuan:{' '}
-              <code className="text-kopi-800">{target}</code>
+              Sandi: <code className="rounded bg-kopi-100 px-1.5 py-0.5 font-semibold text-kopi-900">bungadi2026</code>
             </p>
             <div className="mt-3 grid grid-cols-2 gap-2">
               <button type="button" onClick={() => quickFill('kasir1')} className={`${btnSecondary} min-h-[44px] px-3 text-xs`}>
-                Isi akun Kasir
+                Isi akun kasir
               </button>
               <button type="button" onClick={() => quickFill('admin')} className={`${btnSecondary} min-h-[44px] px-3 text-xs`}>
-                Isi akun Pemilik
+                Isi akun pemilik
               </button>
             </div>
           </div>

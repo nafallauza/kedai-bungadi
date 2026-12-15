@@ -5,16 +5,16 @@ import { categoryDefaultImage } from '../data/menu';
 
 export const cx = (...classes) => classes.filter(Boolean).join(' ');
 
-export const card = 'rounded-[16px] border border-kopi-200 bg-kertas shadow-soft';
+export const card = 'rounded-[8px] border border-kopi-200 bg-kertas shadow-soft';
 export const btn =
-  'inline-flex items-center justify-center gap-2 rounded-[12px] px-5 min-h-[48px] py-2.5 text-[14px] font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed';
+  'inline-flex items-center justify-center gap-2 rounded-[8px] px-5 min-h-[48px] py-2.5 text-[14px] font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed';
 export const btnPrimary = cx(btn, 'bg-terakota-700 text-kertas hover:bg-terakota-800');
 export const btnSecondary = cx(btn, 'border border-kopi-200 bg-kertas text-kopi-900 hover:bg-kopi-100');
 export const btnGhost = cx(btn, 'text-kopi-600 hover:bg-kopi-100 hover:text-kopi-900');
 export const btnLight = cx(btn, 'bg-kertas text-kopi-900 hover:bg-kertas-tua');
 export const btnOutlineLight = cx(btn, 'border border-emas/40 text-kertas hover:bg-white/10');
 export const input =
-  'w-full rounded-[12px] border border-kopi-200 bg-kertas px-[14px] min-h-[48px] text-[14px] text-kopi-900 placeholder:text-kopi-500 transition focus:border-terakota-700';
+  'w-full rounded-[8px] border border-kopi-200 bg-kertas px-[14px] min-h-[48px] text-[14px] text-kopi-900 placeholder:text-kopi-500 transition focus:border-terakota-700';
 
 export function CupMark({ className = 'size-5' }) {
   return (
@@ -86,13 +86,13 @@ export function MenuThumb({ item, className = 'size-[84px]', width = 84, height 
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         onError={() => setBroken(true)}
-        className={cx(className, 'shrink-0 rounded-[14px] bg-kopi-100 object-cover')}
+        className={cx(className, 'shrink-0 rounded-[4px] bg-kopi-100 object-cover')}
       />
     );
   }
   const Icon = categoryIcon[item?.category] ?? Coffee;
   return (
-    <div className={cx(className, 'grid shrink-0 place-items-center rounded-[14px] bg-kopi-100 text-kopi-600')}>
+    <div className={cx(className, 'grid shrink-0 place-items-center rounded-[4px] bg-kopi-100 text-kopi-600')}>
       <Icon strokeWidth={1.5} className="size-1/3" aria-hidden="true" />
     </div>
   );
@@ -122,7 +122,7 @@ export function Stepper({ value, onChange, max = 99 }) {
       <button
         type="button"
         onClick={() => onChange(value - 1)}
-        className="grid size-[44px] place-items-center rounded-[10px] border border-kopi-200 bg-kertas text-kopi-900 transition-colors hover:bg-kopi-100"
+        className="grid size-[44px] place-items-center rounded-[6px] border border-kopi-200 bg-kertas text-kopi-900 transition-colors hover:bg-kopi-100"
         aria-label="Kurangi"
       >
         <Minus strokeWidth={1.75} className="size-[18px]" />
@@ -133,7 +133,7 @@ export function Stepper({ value, onChange, max = 99 }) {
       <button
         type="button"
         onClick={() => onChange(Math.min(max, value + 1))}
-        className="grid size-[44px] place-items-center rounded-[10px] bg-terakota-700 text-kertas transition-colors hover:bg-terakota-800"
+        className="grid size-[44px] place-items-center rounded-[6px] bg-terakota-700 text-kertas transition-colors hover:bg-terakota-800"
         aria-label="Tambah"
       >
         <Plus strokeWidth={1.75} className="size-[18px]" />
@@ -204,8 +204,8 @@ export function Sheet({ open, onClose, title, subtitle = null, fullScreen = fals
         className={cx(
           'relative flex w-full animate-slide-up flex-col bg-kertas shadow-lift',
           fullScreen
-            ? 'h-dvh rounded-none border-0 sm:h-[min(844px,calc(100dvh-2rem))] sm:max-w-[420px] sm:rounded-[24px] sm:border sm:border-kopi-200'
-            : 'max-h-[92dvh] rounded-t-[24px] border border-kopi-200 sm:max-w-lg sm:rounded-[24px]',
+            ? 'h-dvh rounded-none border-0 sm:h-[min(844px,calc(100dvh-2rem))] sm:max-w-[420px] sm:rounded-[12px] sm:border sm:border-kopi-200'
+            : 'max-h-[92dvh] rounded-t-[14px] border border-kopi-200 sm:max-w-lg sm:rounded-[12px]',
         )}
       >
         <div className="flex items-center justify-between gap-3 border-b border-kopi-200/80 px-5 py-3.5">
@@ -227,7 +227,7 @@ export function Sheet({ open, onClose, title, subtitle = null, fullScreen = fals
           <div
             className={cx(
               'border-t border-kopi-200/80 bg-kertas px-5 pt-3.5 pb-[max(0.875rem,env(safe-area-inset-bottom))]',
-              fullScreen ? 'sm:rounded-b-[24px]' : 'rounded-b-[24px]',
+              fullScreen ? 'sm:rounded-b-[12px]' : 'rounded-b-[14px]',
             )}
           >
             {footer}
@@ -280,11 +280,7 @@ export function Loading({ text = 'Memuat…' }) {
 export function EmptyState({ icon: Icon, title, children }) {
   return (
     <div className="flex flex-col items-center px-6 py-14 text-center">
-      {Icon && (
-        <div className="mb-3 grid size-14 place-items-center rounded-2xl bg-kertas-tua text-terakota-700">
-          <Icon strokeWidth={1.5} className="size-7" aria-hidden="true" />
-        </div>
-      )}
+      {Icon && <Icon strokeWidth={1.5} className="mb-3 size-8 text-kopi-400" aria-hidden="true" />}
       <p className="font-display text-[22px] font-bold text-kopi-900">{title}</p>
       {children && <div className="mt-1.5 max-w-xs text-sm text-kopi-600">{children}</div>}
     </div>

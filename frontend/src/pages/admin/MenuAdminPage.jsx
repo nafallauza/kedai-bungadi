@@ -264,10 +264,10 @@ export default function MenuAdminPage() {
       <header className="flex flex-col gap-4 border-b border-kopi-200 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-[32px] font-bold leading-tight tracking-[-0.02em] text-kopi-950">
-            Kelola Menu
+            Menu
           </h1>
           <p className="mt-1 text-sm text-kopi-600">
-            {menu?.length ?? 0} menu terdaftar · {availableCount} tersedia hari ini. Perubahan langsung tampil di HP pelanggan.
+            {availableCount} dari {menu?.length ?? 0} menu tersedia hari ini
           </p>
         </div>
         <button type="button" onClick={() => setAdding(true)} className={btnPrimary}>

@@ -131,10 +131,10 @@ export default function TablesPage() {
       <header className="no-print flex flex-col gap-4 border-b border-kopi-200 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-[32px] font-bold leading-tight tracking-[-0.02em] text-kopi-950">
-            Meja & QR Code
+            Meja & QR
           </h1>
           <p className="mt-1 max-w-[62ch] text-sm text-kopi-600">
-            {tables?.length ?? 0} meja terdaftar. Unduh atau cetak kartu QR untuk dipasang di tiap meja kedai.
+            {tables?.length ?? 0} meja. Tempel kartu QR di tiap meja.
           </p>
         </div>
 

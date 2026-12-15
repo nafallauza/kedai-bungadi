@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './index.css';
 import { SessionProvider } from './lib/session';
-import { CustomerLayout, RequireTable, StaffLayout } from './components/layouts';
+import { AdminLayout, CustomerLayout, KasirLayout, RequireTable } from './components/layouts';
 import LandingPage from './pages/LandingPage';
 import DemoPage from './pages/DemoPage';
 import StaffLoginPage from './pages/StaffLoginPage';
@@ -40,9 +40,11 @@ createRoot(document.getElementById('root')).render(
             <Route path="/pesanan/:id" element={<OrderStatusPage />} />
           </Route>
 
-          {/* Staf kedai: kasir/dapur & admin (dilindungi gerbang masuk staf) */}
-          <Route element={<StaffLayout />}>
+          {/* Staf: kasir (antrean + catat pesanan) terpisah dari admin pemilik */}
+          <Route element={<KasirLayout />}>
             <Route path="/kasir" element={<CashierPage />} />
+          </Route>
+          <Route element={<AdminLayout />}>
             <Route path="/admin" element={<SummaryPage />} />
             <Route path="/admin/menu" element={<MenuAdminPage />} />
             <Route path="/admin/meja" element={<TablesPage />} />
