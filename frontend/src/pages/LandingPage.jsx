@@ -1,20 +1,20 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, MessageCircle } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import gsap from 'gsap';
 import { site } from '../data/site';
-import { initScroll, revealWords } from '../lib/scroll';
-import { Logo, cx } from '../components/ui';
-import Hero, { wrap } from '../components/landing/Hero';
-import { About, Atmosphere, Facilities, MenuShowcase, waGroup } from '../components/landing/sections';
-import { Group, SiteFooter, Visit } from '../components/landing/visit';
+import { initScroll, revealFrames, revealWords } from '../lib/scroll';
+import { cx } from '../components/ui';
+import Hero, { btnRed, wrap } from '../components/landing/Hero';
+import { Gallery, MenuBoard, Story } from '../components/landing/sections';
+import { SiteFooter, Sunset, Visit } from '../components/landing/visit';
 
 const nav = [
-  { href: '#tentang', label: 'Tentang' },
+  { href: '#cerita', label: 'Cerita' },
   { href: '#menu', label: 'Menu' },
   { href: '#suasana', label: 'Suasana' },
-  { href: '#fasilitas', label: 'Fasilitas' },
-  { href: '#kunjungi', label: 'Kunjungi' },
+  { href: '#senja', label: 'Senja' },
+  { href: '#kunjungi', label: 'Lokasi' },
 ];
 
 export default function LandingPage() {
@@ -24,58 +24,52 @@ export default function LandingPage() {
   useEffect(() => {
     const stopScroll = initScroll();
     const stopReveal = revealWords([...document.querySelectorAll('[data-reveal]')]);
-    // Satu momen di hero: foto balkon bergeser pelan saat halaman discroll
-    const parallax = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const stopFrames = revealFrames();
+    // Satu momen pembuka: foto balkon mengendur pelan dari sedikit lebih dekat
+    const intro = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       ? null
-      : gsap.to('[data-parallax]', {
-          yPercent: 10,
-          ease: 'none',
-          scrollTrigger: { trigger: heroRef.current, start: 'top top', end: 'bottom top', scrub: true },
-        });
+      : gsap.fromTo('[data-hero-photo]', { scale: 1.06 }, { scale: 1, duration: 1.8, ease: 'power2.out' });
     const io = new IntersectionObserver(([entry]) => setPastHero(!entry.isIntersecting), { threshold: 0.15 });
     io.observe(heroRef.current);
     return () => {
       io.disconnect();
-      parallax?.scrollTrigger?.kill();
-      parallax?.kill();
+      intro?.kill();
       stopReveal();
+      stopFrames();
       stopScroll();
     };
   }, []);
 
   return (
     <div className="tamu-ui min-h-dvh text-kopi-900">
-      <header className="sticky top-0 z-40 border-b border-kopi-950/10 bg-kopi-50/92 backdrop-blur-md">
+      <header className="sticky top-0 z-40 bg-kopi-950 text-white">
         <div className={cx(wrap, 'flex h-[72px] items-center justify-between gap-4')}>
-          <Link to="/" aria-label="Beranda Wedang Uwuh Bu Ngadi" className="min-w-0">
-            <Logo />
+          <Link to="/" aria-label="Beranda Wedang Uwuh Bu Ngadi" className="flex min-w-0 items-center gap-3">
+            <img src={site.logo} alt="" width={44} height={44} className="size-11 shrink-0 rounded-[8px] mix-blend-lighten" />
+            <span className="min-w-0 leading-tight">
+              <span className="block truncate font-display text-[18px] font-bold">Bu Ngadi</span>
+              <span className="block truncate text-[12px] text-white/60">Wedang uwuh, Patuk</span>
+            </span>
           </Link>
-          <nav aria-label="Navigasi beranda" className="hidden items-center gap-7 lg:flex">
+          <nav aria-label="Navigasi beranda" className="hidden items-center gap-8 lg:flex">
             {nav.map((n) => (
-              <a key={n.href} href={n.href} className="py-3 text-[14px] font-medium text-kopi-700 hover:text-kopi-950">
+              <a key={n.href} href={n.href} className="py-3 text-[14px] font-medium text-white/70 transition-colors hover:text-white">
                 {n.label}
               </a>
             ))}
           </nav>
-          <a
-            href={waGroup}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center gap-2 rounded-[6px] border border-kopi-950/20 px-4 text-[14px] font-semibold text-kopi-950 hover:bg-kopi-950 hover:text-white"
-          >
-            <MessageCircle strokeWidth={1.75} className="size-4" aria-hidden="true" />
-            <span className="sr-only sm:not-sr-only">Reservasi</span>
-          </a>
+          <Link to="/menu" className={cx(btnRed, 'min-h-[44px] shrink-0 px-4')}>
+            Lihat menu
+          </Link>
         </div>
       </header>
 
       <main>
         <Hero heroRef={heroRef} />
-        <About />
-        <MenuShowcase />
-        <Atmosphere />
-        <Facilities />
-        <Group />
+        <Story />
+        <MenuBoard />
+        <Gallery />
+        <Sunset />
         <Visit />
       </main>
       <SiteFooter />
@@ -83,7 +77,7 @@ export default function LandingPage() {
       {/* HP/tablet: rute selalu terjangkau setelah hero lewat */}
       <div
         className={cx(
-          'fixed inset-x-3 bottom-3 z-40 flex gap-2 transition-all duration-300 lg:hidden',
+          'fixed inset-x-3 bottom-3 z-40 transition-all duration-300 lg:hidden',
           pastHero ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0',
         )}
       >
@@ -92,18 +86,11 @@ export default function LandingPage() {
           target="_blank"
           rel="noreferrer"
           tabIndex={pastHero ? 0 : -1}
-          className="flex min-h-[52px] flex-1 items-center justify-center gap-2 rounded-[8px] bg-terakota-700 text-[15px] font-semibold text-white shadow-lift"
+          className="flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] bg-kopi-950 text-[15px] font-semibold text-white shadow-lift"
         >
-          <MapPin strokeWidth={1.75} className="size-4" aria-hidden="true" />
+          <MapPin strokeWidth={1.75} className="size-4 text-emas" aria-hidden="true" />
           Rute ke kedai
         </a>
-        <Link
-          to="/menu"
-          tabIndex={pastHero ? 0 : -1}
-          className="flex min-h-[52px] items-center rounded-[8px] bg-kopi-950 px-5 text-[15px] font-semibold text-white shadow-lift"
-        >
-          Menu
-        </Link>
       </div>
     </div>
   );

@@ -29,6 +29,8 @@ export function initScroll() {
     removers = [...document.querySelectorAll('.screen-frame')].map((el) =>
       snap.add(Math.max(0, el.getBoundingClientRect().top + window.scrollY - HEADER_HEIGHT)),
     );
+    // Titik paling bawah juga, supaya footer (lebih pendek dari satu layar) tidak ditarik balik ke frame terakhir
+    removers.push(snap.add(document.documentElement.scrollHeight - window.innerHeight));
   };
   // Hitung ulang tiap tinggi halaman berubah (gambar & font selesai dimuat)
   const resizeObserver = new ResizeObserver(placeSnaps);
@@ -53,6 +55,24 @@ export function initScroll() {
     gsap.ticker.remove(tick);
     lenis.destroy();
   };
+}
+
+// Animasi masuk tiap frame: [data-anim="up"] naik bertahap, [data-anim="clip"] foto terbuka dari bawah. Sekali saja per frame.
+export function revealFrames() {
+  if (reducedMotion()) return () => {};
+  // context + revert: kill() saja meninggalkan opacity 0, lalu effect kedua (StrictMode) menganimasikan 0→0
+  const ctx = gsap.context(() => {
+    document.querySelectorAll('.screen-frame').forEach((frame) => {
+      const up = frame.querySelectorAll('[data-anim="up"]');
+      const clip = frame.querySelectorAll('[data-anim="clip"]');
+      const tl = gsap.timeline({ scrollTrigger: { trigger: frame, start: 'top 72%', once: true } });
+      if (clip.length) {
+        tl.fromTo(clip, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.2, ease: 'power3.out', stagger: 0.1 }, 0);
+      }
+      if (up.length) tl.from(up, { y: 36, opacity: 0, duration: 0.8, ease: 'power3.out', stagger: 0.07 }, 0.15);
+    });
+  });
+  return () => ctx.revert();
 }
 
 export function revealWords(elements) {

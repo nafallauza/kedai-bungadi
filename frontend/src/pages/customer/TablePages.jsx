@@ -6,7 +6,6 @@ import { getTable } from '../../lib/api';
 import { useTables } from '../../lib/hooks';
 import { useSession } from '../../lib/session';
 import { Loading, Logo, btnPrimary, btnSecondary, cx, input } from '../../components/ui';
-import { PostcardFace, Postmark } from '../../components/Postcard';
 
 function TablePicker({ onPick }) {
   const { data: tables, loading } = useTables();
@@ -68,7 +67,7 @@ function TablePicker({ onPick }) {
               className="flex min-h-[48px] flex-col items-center justify-center rounded-[6px] border border-kopi-200 bg-kertas px-2 py-2 text-center transition-colors hover:border-kopi-500"
             >
               <span className="text-sm font-semibold text-kopi-900">{t.code}</span>
-              <span className="truncate text-xs text-kopi-600">{t.name.replace(', lantai 2', '')}</span>
+              <span className="truncate text-xs text-kopi-600">{t.name}</span>
             </button>
           ))}
         </div>
@@ -104,14 +103,17 @@ export function ScanPage() {
 
       {/* Contoh kartu QR meja (dekoratif) */}
       <div aria-hidden="true" className="mt-6 flex justify-center">
-        <PostcardFace className="w-[260px] rotate-[-2deg]" innerClassName="relative flex items-end gap-4 p-4">
-          <QRCodeSVG value={`${window.location.origin}/meja/M03`} size={104} fgColor="#221b15" />
-          <span className="pb-1">
-            <span className="block font-display text-[26px] leading-none text-kopi-950">Meja 3</span>
-            <span className="mt-1 block text-[11px] text-kopi-600">Kode M03</span>
-          </span>
-          <Postmark lines={['BU NGADI', '★', 'PATUK']} className="absolute top-3 right-3 size-[54px] text-[7px]" />
-        </PostcardFace>
+        <div className="w-[260px] rounded-[10px] bg-kopi-950 p-4 text-white">
+          <div className="flex items-end gap-4">
+            <span className="rounded-[6px] bg-white p-2">
+              <QRCodeSVG value={`${window.location.origin}/meja/M03`} size={92} fgColor="#16120f" />
+            </span>
+            <span className="pb-1">
+              <span className="block font-display text-[26px] leading-none">Meja 3</span>
+              <span className="mt-1 block text-[12px] text-white/60">Kode M03</span>
+            </span>
+          </div>
+        </div>
       </div>
 
       <h1 className="mt-8 font-display text-[32px] leading-tight text-kopi-950">
@@ -121,7 +123,7 @@ export function ScanPage() {
         Pesan dari meja tanpa antre di kasir. Nomor meja langsung tercatat dari kartu QR.
       </p>
 
-      <ol className="mt-5 divide-y divide-dashed divide-kopi-300 border-y border-kopi-200 text-[14px] text-kopi-800">
+      <ol className="mt-5 divide-y divide-kopi-100 border-y border-kopi-200 text-[14px] text-kopi-800">
         {[
           'Buka kamera HP atau pemindai QR bawaan.',
           'Arahkan ke kode QR di kartu kecil meja.',

@@ -1,9 +1,10 @@
+import { Suspense } from 'react';
 import { Link, Navigate, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
-import { ChefHat, ExternalLink, LayoutDashboard, LogOut, QrCode, UtensilsCrossed } from 'lucide-react';
+import { ExternalLink, LayoutDashboard, LogOut, QrCode, Receipt, UtensilsCrossed } from 'lucide-react';
 import { useOnline } from '../lib/hooks';
 import { useSession } from '../lib/session';
 import { getStaffSession, logoutStaff } from '../lib/api';
-import { Logo, OfflineBanner, cx } from './ui';
+import { Loading, OfflineBanner, cx } from './ui';
 
 // Tampilan pelanggan: penuh di HP; di laptop tetap berbentuk frame HP fokus (max-w-[480px])
 export function CustomerLayout() {
@@ -28,26 +29,35 @@ export function RequireTable() {
 
 const adminNav = [
   { to: '/admin', label: 'Ringkasan', icon: LayoutDashboard, end: true },
+  { to: '/admin/transaksi', label: 'Transaksi', icon: Receipt },
   { to: '/admin/menu', label: 'Menu', icon: UtensilsCrossed },
-  { to: '/admin/meja', label: 'Meja & QR', icon: QrCode },
+  { to: '/admin/meja', label: 'Meja & QR', short: 'Meja', icon: QrCode },
 ];
 
-// Kasir: tanpa sidebar, bar atas ada di CashierPage. Admin boleh ikut membuka layar kasir.
+// Tiga akun terpisah: tiap peran hanya bisa membuka layarnya sendiri
+export const STAFF_HOME = { kasir: '/kasir', dapur: '/dapur', admin: '/admin' };
+
+// Kasir & dapur: tanpa sidebar, bar atas ada di halamannya
 export function KasirLayout() {
   const online = useOnline();
   const location = useLocation();
-  if (!getStaffSession()) return <Navigate to="/masuk" replace state={{ from: location.pathname }} />;
+  const staff = getStaffSession();
+  if (!staff) return <Navigate to="/masuk" replace state={{ from: location.pathname }} />;
+  const home = STAFF_HOME[staff.role];
+  if (location.pathname !== home) return <Navigate to={home} replace />;
   return (
-    <div className="staff-ui min-h-dvh bg-kopi-50">
+    <div className="staff-ui min-h-dvh">
       <div className="no-print">
         <OfflineBanner online={online} />
       </div>
-      <Outlet />
+      <Suspense fallback={<Loading />}>
+          <Outlet />
+        </Suspense>
     </div>
   );
 }
 
-// Admin/pemilik saja; akun kasir dialihkan ke layar kasir
+// Pemilik saja; akun lain dialihkan ke layarnya sendiri
 export function AdminLayout() {
   const online = useOnline();
   const location = useLocation();
@@ -55,7 +65,7 @@ export function AdminLayout() {
   const staff = getStaffSession();
 
   if (!staff) return <Navigate to="/masuk" replace state={{ from: location.pathname }} />;
-  if (staff.role !== 'admin') return <Navigate to="/kasir" replace />;
+  if (staff.role !== 'admin') return <Navigate to={STAFF_HOME[staff.role]} replace />;
 
   const handleLogout = () => {
     logoutStaff();
@@ -63,11 +73,15 @@ export function AdminLayout() {
   };
 
   return (
-    <div className="staff-ui min-h-dvh bg-kopi-50 lg:grid lg:grid-cols-[232px_1fr]">
+    <div className="staff-ui min-h-dvh lg:grid lg:grid-cols-[232px_1fr]">
       <aside className="no-print bg-kopi-950 text-kopi-200 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:px-3 lg:py-5">
         <div className="flex items-center justify-between px-4 py-3 lg:px-2 lg:pt-0 lg:pb-6">
-          <Link to="/" aria-label="Ke halaman utama kedai">
-            <Logo light subtitle="Panel pemilik" />
+          <Link to="/" aria-label="Ke halaman utama kedai" className="flex items-center gap-2.5">
+            <img src="/images/logo-bungadi.webp" alt="" width={36} height={36} className="size-9 rounded-[8px] ring-1 ring-emas/30" />
+            <span className="leading-tight">
+              <span className="block text-[15px] font-semibold text-white">Bu Ngadi</span>
+              <span className="block text-[12px] text-kopi-300">Panel pemilik</span>
+            </span>
           </Link>
           <button
             type="button"
@@ -80,14 +94,14 @@ export function AdminLayout() {
         </div>
 
         <nav aria-label="Navigasi admin" className="flex border-t border-white/10 px-2 lg:flex-col lg:gap-0.5 lg:border-t-0 lg:px-0">
-          {adminNav.map(({ to, label, icon: Icon, end }) => (
+          {adminNav.map(({ to, label, short, icon: Icon, end }) => (
             <NavLink
               key={to}
               to={to}
               end={end}
               className={({ isActive }) =>
                 cx(
-                  'relative flex min-h-[48px] flex-1 items-center justify-center gap-2 px-2 text-[13px] font-medium transition-colors lg:flex-none lg:justify-start lg:gap-3 lg:rounded-[8px] lg:px-3 lg:text-[14px]',
+                  'relative flex min-h-[48px] flex-1 items-center justify-center gap-1.5 px-1 text-[13px] font-medium transition-colors lg:flex-none lg:justify-start lg:gap-3 lg:rounded-[8px] lg:px-3 lg:text-[14px]',
                   'after:absolute after:inset-x-3 after:bottom-0 after:h-[2px] lg:after:inset-x-auto lg:after:inset-y-3 lg:after:left-0 lg:after:h-auto lg:after:w-[3px] lg:after:rounded-full',
                   isActive
                     ? 'text-white after:bg-emas lg:bg-white/[0.07]'
@@ -96,18 +110,13 @@ export function AdminLayout() {
               }
             >
               <Icon strokeWidth={1.75} className="size-[18px] shrink-0" aria-hidden="true" />
-              {label}
+              <span className="lg:hidden">{short ?? label}</span>
+              <span className="hidden lg:inline">{label}</span>
             </NavLink>
           ))}
         </nav>
 
         <div className="mt-auto hidden border-t border-white/10 pt-4 lg:block">
-          <Link
-            to="/kasir"
-            className="flex min-h-[44px] items-center gap-3 rounded-[8px] px-3 text-[13px] font-medium text-kopi-300 hover:bg-white/[0.04] hover:text-white"
-          >
-            <ChefHat strokeWidth={1.75} className="size-[18px]" aria-hidden="true" /> Buka layar kasir
-          </Link>
           <Link
             to="/menu"
             target="_blank"
@@ -133,7 +142,9 @@ export function AdminLayout() {
         <div className="no-print sticky top-0 z-30">
           <OfflineBanner online={online} />
         </div>
-        <Outlet />
+        <Suspense fallback={<Loading />}>
+          <Outlet />
+        </Suspense>
       </main>
     </div>
   );

@@ -213,7 +213,8 @@ function readBounds(el) {
 function FloatingAssistantButton({ onOpen, hasCart, hidden, containerRef }) {
   const [pos, setPos] = useState(() => {
     const bounds = readBounds(null);
-    return snapFab(bounds.left + bounds.width, Math.round(bounds.height * 0.72), bounds, hasCart);
+    // Mulai di kiri: sisi kanan berisi tombol Tambah tiap menu
+    return snapFab(bounds.left, Math.round(bounds.height * 0.72), bounds, hasCart);
   });
   const [dragging, setDragging] = useState(false);
   const dragRef = useRef(null);
@@ -513,7 +514,7 @@ export default function MenuPage() {
         <div className="mt-5 space-y-8 px-4">
           {grouped.map((group) => (
             <section key={group.id}>
-              <h2 className="border-b-2 border-kopi-950 pb-2 font-display text-[24px] leading-tight text-kopi-950">
+              <h2 className="border-b border-kopi-200 pb-2 font-display text-[24px] leading-tight text-kopi-950">
                 {group.name}
               </h2>
 
@@ -525,49 +526,40 @@ export default function MenuPage() {
                     <li
                       key={item.id}
                       className={cx(
-                        'flex items-start gap-3.5 py-4',
+                        'relative grid grid-cols-[92px_1fr] gap-x-3.5 py-4',
                         !item.available && 'opacity-65',
                       )}
                     >
-                      <button
-                        type="button"
-                        onClick={() => item.available && setSelectedDish(item)}
-                        className="group flex min-w-0 flex-1 items-start gap-3.5 text-left"
-                        aria-label={`Lihat detail ${item.name}`}
-                      >
-                        <MenuThumb item={item} className="size-[92px]" width={92} height={92} />
-                        <span className="min-w-0 flex-1">
-                          <span className="flex flex-wrap items-center gap-1.5">
-                            <span className="text-[15px] font-semibold leading-snug text-kopi-950 group-hover:text-terakota-700">
-                              {item.name}
+                      <MenuThumb item={item} className="row-span-2 size-[92px]" width={92} height={92} />
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {/* Satu tombol detail yang membentang ke seluruh baris; tombol jumlah di atasnya (z-10) */}
+                          <button
+                            type="button"
+                            onClick={() => item.available && setSelectedDish(item)}
+                            aria-label={`Lihat detail ${item.name}`}
+                            className="text-left text-[15px] font-semibold leading-snug text-kopi-950 after:absolute after:inset-0 hover:text-terakota-700"
+                          >
+                            {item.name}
+                          </button>
+                          {isSignature && item.available && (
+                            <span className="rounded-[4px] bg-terakota-50 px-1.5 py-0.5 text-[11px] font-semibold text-terakota-800">
+                              Khas kedai
                             </span>
-                            {isSignature && item.available && (
-                              <span className="rounded-[4px] bg-terakota-50 px-1.5 py-0.5 text-[11px] font-semibold text-terakota-800">
-                                Khas kedai
-                              </span>
-                            )}
-                            {!item.available && (
-                              <span className="rounded-[4px] bg-kopi-100 px-1.5 py-0.5 text-[11px] font-semibold text-kopi-600">
-                                Habis
-                              </span>
-                            )}
-                          </span>
-                          <span className="mt-1 line-clamp-2 block text-[13px] leading-relaxed text-kopi-600">
-                            {item.description}
-                          </span>
-                          <span className="mt-2 block text-[14px] font-semibold tabular-nums text-terakota-700">
-                            {minP === maxP ? formatRupiah(minP) : `${formatRupiah(minP)}–${formatRupiah(maxP)}`}
-                          </span>
+                          )}
+                          {!item.available && (
+                            <span className="rounded-[4px] bg-kopi-100 px-1.5 py-0.5 text-[11px] font-semibold text-kopi-600">
+                              Habis
+                            </span>
+                          )}
+                        </div>
+                        <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-kopi-600">{item.description}</p>
+                      </div>
+                      <div className="relative z-10 mt-2 flex items-center justify-between gap-2 self-end">
+                        <span className="text-[14px] font-semibold tabular-nums text-terakota-700">
+                          {minP === maxP ? formatRupiah(minP) : `${formatRupiah(minP)}–${formatRupiah(maxP)}`}
                         </span>
-                      </button>
-
-                      <div className="shrink-0 self-end">
-                        <MenuRowAction
-                          item={item}
-                          cart={cart}
-                          onOpenDetail={setSelectedDish}
-                          canOrder={canOrder}
-                        />
+                        <MenuRowAction item={item} cart={cart} onOpenDetail={setSelectedDish} canOrder={canOrder} />
                       </div>
                     </li>
                   );

@@ -12,12 +12,12 @@ const OPTIONS = [
   {
     ...PAYMENT_METHODS.kasir,
     icon: Banknote,
-    note: 'Pesanan langsung masuk dapur. Bayar tunai atau QRIS di kasir sebelum pulang.',
+    note: 'Bayar tunai atau QRIS di kasir. Pesanan mulai dibuat setelah lunas.',
   },
   {
     ...PAYMENT_METHODS.qris,
     icon: QrCode,
-    note: 'Kode QRIS kedai muncul setelah pesanan terkirim. Kasir mengecek pembayaranmu.',
+    note: 'Kode QRIS muncul setelah pesanan terkirim. Pesanan mulai dibuat setelah lunas.',
   },
 ];
 
@@ -29,7 +29,6 @@ export default function PaymentPage() {
     cart,
     itemNotes,
     customerName,
-    draftNote,
     clearCart,
     addMyOrder,
   } = useSession();
@@ -59,7 +58,6 @@ export default function PaymentPage() {
       const order = await createOrder({
         tableCode: table.code,
         customerName: customerName.trim(),
-        note: draftNote.trim(),
         paymentMethod: method,
         paymentStatus: 'belum_bayar',
         items: lines.map((l) => ({
@@ -102,7 +100,7 @@ export default function PaymentPage() {
         </ol>
 
         {/* Ringkasan pesanan ringkas */}
-        <section className="border-y-2 border-kopi-950 py-4">
+        <section className="border-y border-kopi-200 py-4">
           <div className="flex items-baseline justify-between gap-2">
             <div>
               <p className="text-xs font-medium text-kopi-600">
@@ -115,7 +113,7 @@ export default function PaymentPage() {
             <p className="text-[20px] font-bold tabular-nums text-terakota-800">{formatRupiah(total)}</p>
           </div>
 
-          <details className="mt-3 border-t border-dashed border-kopi-300 pt-2.5">
+          <details className="mt-3 border-t border-kopi-200 pt-2.5">
             <summary className="inline-flex min-h-[36px] cursor-pointer items-center text-xs font-semibold text-kopi-700 hover:text-terakota-700">
               Lihat rincian {count} item
             </summary>
@@ -132,11 +130,6 @@ export default function PaymentPage() {
                 </li>
               ))}
             </ul>
-            {draftNote && (
-              <p className="mt-2 rounded-[8px] bg-kopi-50 px-2.5 py-1.5 text-xs text-kopi-700">
-                Catatan: {draftNote}
-              </p>
-            )}
           </details>
         </section>
 
@@ -202,7 +195,7 @@ export default function PaymentPage() {
               ? 'Mengirim pesanan…'
               : method === 'qris'
                 ? 'Kirim & tampilkan QRIS'
-                : 'Kirim pesanan ke dapur'}
+                : 'Kirim pesanan'}
           </button>
         </div>
       </form>

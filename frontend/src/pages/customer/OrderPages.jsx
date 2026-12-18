@@ -29,7 +29,6 @@ import {
   btnSecondary,
   cx,
 } from '../../components/ui';
-import { PostcardFace, Postmark } from '../../components/Postcard';
 
 const QRIS_WINDOW_MS = 15 * 60 * 1000;
 
@@ -56,7 +55,8 @@ function QrisPaymentCard({ order }) {
     setBusy(true);
     setError('');
     try {
-      await setPaymentStatus(order.id, 'menunggu_verifikasi');
+      // shortcut: mock gateway — QRIS dianggap lunas begitu pelanggan konfirmasi; ganti dengan webhook Midtrans/Xendit saat ada backend
+      await setPaymentStatus(order.id, 'lunas');
     } catch (err) {
       setError(err.message);
     } finally {
@@ -103,7 +103,7 @@ function QrisPaymentCard({ order }) {
             <p className="mt-2.5 text-xs text-kopi-600">NMID {site.payment.qris.nmid}</p>
           </div>
 
-          <div className="mt-4 flex items-baseline justify-between border-y border-dashed border-kopi-300 py-2.5">
+          <div className="mt-4 flex items-baseline justify-between border-y border-kopi-200 py-2.5">
             <span className="text-xs font-medium text-kopi-600">Total transfer</span>
             <span className="text-[20px] font-bold tabular-nums text-kopi-950">
               {formatRupiah(order.total)}
@@ -113,7 +113,7 @@ function QrisPaymentCard({ order }) {
           <ol className="mt-3.5 space-y-1.5 text-xs leading-relaxed text-kopi-700">
             <li>1. Buka mobile banking atau e-wallet, lalu scan kode QRIS di atas.</li>
             <li>2. Pastikan nama penerima <strong>{site.payment.qris.merchantName}</strong> dan nominal pas.</li>
-            <li>3. Setelah selesai, ketuk tombol di bawah agar kasir segera mengonfirmasi.</li>
+            <li>3. Setelah selesai, ketuk tombol di bawah supaya pesanan mulai dibuat.</li>
           </ol>
 
           {error && (
@@ -125,7 +125,7 @@ function QrisPaymentCard({ order }) {
           <div className="mt-4 space-y-2">
             <button type="button" disabled={busy} onClick={requestVerification} className={cx(btnPrimary, 'w-full')}>
               <QrCode strokeWidth={1.75} className="size-4" aria-hidden="true" />
-              {busy ? 'Mengirim konfirmasi…' : 'Saya sudah transfer, konfirmasi ke kasir'}
+              {busy ? 'Memeriksa pembayaran…' : 'Saya sudah bayar'}
             </button>
             <button type="button" disabled={busy} onClick={switchToCashier} className={cx(btnSecondary, 'w-full text-xs')}>
               Ganti ke Bayar di Kasir saja
@@ -191,23 +191,19 @@ export function OrderStatusPage() {
       <div className="space-y-4 px-4 pt-5">
         {/* Ringkasan kode & status live */}
         <section aria-live="polite">
-        <PostcardFace innerClassName="relative p-5">
-          <Postmark
-            lines={[String(order.tableName).split(',')[0].toUpperCase(), '★', 'PATUK']}
-            className="absolute top-4 right-4 size-[64px] text-[8px]"
-          />
-          <div className="pr-[76px]">
-            <p className="text-xs text-kopi-600">
+        <div className="overflow-hidden rounded-[10px] bg-kertas ring-1 ring-kopi-200">
+          <div className="bg-kopi-950 px-5 py-5 text-white">
+            <p className="text-xs text-white/65">
               {order.customerName ? `Untuk ${order.customerName}, ` : ''}
               {order.tableName}, {formatTime(order.createdAt)}
             </p>
-            <p className="mt-1 font-display text-[34px] leading-none text-kopi-950">{order.code}</p>
-            <div className="mt-3">
+            <div className="mt-1.5 flex items-center justify-between gap-3">
+              <p className="font-display text-[38px] leading-none">{order.code}</p>
               <StatusBadge status={order.status} />
             </div>
           </div>
-
-          <p className="mt-4 border-t border-dashed border-kopi-300 pt-3 text-sm leading-relaxed text-kopi-700">
+          <div className="p-5">
+          <p className="text-sm leading-relaxed text-kopi-700">
             {statusInfo.customerText}
           </p>
 
@@ -249,7 +245,8 @@ export function OrderStatusPage() {
               })}
             </ol>
           )}
-        </PostcardFace>
+          </div>
+        </div>
         </section>
 
         {/* Status pembayaran jujur */}
@@ -257,11 +254,20 @@ export function OrderStatusPage() {
           order.paymentMethod === 'qris' &&
           order.paymentStatus === 'belum_bayar' && <QrisPaymentCard order={order} />}
 
+        {order.status !== 'dibatalkan' && order.paymentMethod === 'kasir' && order.paymentStatus === 'belum_bayar' && (
+          <section className="rounded-[8px] border border-[#f2d6b0] bg-[#fdf4e7] p-4 text-sm text-[#7c3c09]">
+            <p className="font-semibold">Bayar dulu di kasir, ya</p>
+            <p className="mt-1 text-[13px] leading-relaxed">
+              Sebut kode <strong>{order.code}</strong> dan bayar {formatRupiah(order.total)}. Pesanan mulai dibuat setelah lunas.
+            </p>
+          </section>
+        )}
+
         {order.status !== 'dibatalkan' && order.paymentStatus === 'menunggu_verifikasi' && (
           <section className="rounded-[8px] border border-[#f2d6b0] bg-[#fdf4e7] p-4 text-sm text-[#7c3c09]">
             <p className="font-semibold">Menunggu konfirmasi kasir</p>
             <p className="mt-1 text-xs leading-relaxed">
-              Kasir sedang mengecek transfer QRIS-mu. Dapur tetap memproses pesanan, halaman ini ikut berubah sendiri.
+              Kasir sedang mengecek transfer QRIS-mu. Pesanan mulai dibuat setelah lunas, halaman ini ikut berubah sendiri.
             </p>
           </section>
         )}
@@ -270,7 +276,7 @@ export function OrderStatusPage() {
           <section className="flex items-start gap-3 rounded-[8px] border border-[#c2e4cc] bg-[#edf7f0] p-4 text-[#166534]">
             <CheckCircle2 strokeWidth={1.75} className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
             <div>
-              <p className="text-sm font-semibold">Pembayaran lunas dikonfirmasi kasir</p>
+              <p className="text-sm font-semibold">Pembayaran lunas</p>
               <p className="mt-0.5 text-xs">
                 {paymentMethodLabel(order)}. Terima kasih sudah mampir.
               </p>
@@ -279,9 +285,9 @@ export function OrderStatusPage() {
         )}
 
         {/* Rincian hidangan */}
-        <section className="border-y-2 border-kopi-950 py-4">
+        <section className="border-y border-kopi-200 py-4">
           <h2 className="text-sm font-semibold text-kopi-950">Rincian pesanan</h2>
-          <ul className="mt-2 divide-y divide-dashed divide-kopi-300 text-sm">
+          <ul className="mt-2 divide-y divide-kopi-100 text-sm">
             {order.items.map((it, idx) => (
               <li key={`${it.menuId}-${it.choiceId}-${idx}`} className="py-2.5">
                 <div className="flex justify-between gap-2">
@@ -297,13 +303,8 @@ export function OrderStatusPage() {
             ))}
           </ul>
 
-          {order.note && (
-            <p className="mt-3 border-l-2 border-terakota-700 pl-3 text-xs text-kopi-700">
-              Catatan dapur: {order.note}
-            </p>
-          )}
 
-          <div className="mt-3 flex items-center justify-between border-t-2 border-dashed border-kopi-400 pt-3.5">
+          <div className="mt-3 flex items-center justify-between border-t border-kopi-200 pt-3.5">
             <span className="text-sm font-semibold text-kopi-900">Total</span>
             <span className="text-[18px] font-bold tabular-nums text-kopi-950">
               {formatRupiah(order.total)}
@@ -314,9 +315,6 @@ export function OrderStatusPage() {
             <PaymentBadge status={order.paymentStatus} />
             <span className="font-medium text-kopi-700">
               {paymentMethodLabel(order)}
-              {order.paymentMethod === 'kasir' && order.paymentStatus === 'belum_bayar'
-                ? ', bayar sebelum pulang'
-                : ''}
             </span>
           </div>
         </section>
@@ -380,7 +378,7 @@ export function MyOrdersPage() {
                   </div>
                   <StatusBadge status={o.status} />
                 </div>
-                <div className="mt-3 flex items-center justify-between border-t border-dashed border-kopi-300 pt-2.5 text-sm">
+                <div className="mt-3 flex items-center justify-between border-t border-kopi-200 pt-2.5 text-sm">
                   <PaymentBadge status={o.paymentStatus} />
                   <span className="font-bold tabular-nums text-kopi-950">{formatRupiah(o.total)}</span>
                 </div>

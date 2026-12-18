@@ -6,11 +6,11 @@
   - Tinta kayu & kopi sangrai: #221b15 / #5f4a37 / #6b5644 (kontras >= 5.5:1)
   - Aksen terakota buku menu:  #7f3b25 / #663123
   - Aksen emas cangkir (hanya detail kecil di latar gelap): #e8c98a
-  - Display: Gambarino (Fontshare, hanya 400) | UI & angka: Plus Jakarta Sans
+  - Display: Cabinet Grotesk 500/700/800 (Fontshare) | UI & angka: Plus Jakarta Sans
 */
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Gambarino", Georgia, "Times New Roman", serif;
+  --font-display: "Cabinet Grotesk", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
   --color-kopi-50: #f7f3ee;
   --color-kopi-100: #ece3d6;
@@ -67,20 +67,22 @@
   background-color: var(--color-kertas);
 }
 
-/* Tepi prangko kartu pos: lubang setengah lingkaran di keempat sisi, isi (content-box) tetap utuh */
-@utility stamp-edge {
-  /* 8px: hanya baris lubang terluar yang terlihat; isi jangan diberi padding di elemen ini */
-  padding: 8px;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, radial-gradient(circle at 6px 6px, #0000 4px, #000 4.6px) -6px -6px / 12px 12px;
-  mask: linear-gradient(#000 0 0) content-box, radial-gradient(circle at 6px 6px, #0000 4px, #000 4.6px) -6px -6px / 12px 12px;
-}
-
-/* Area tamu (landing + pelanggan): kabut pagi Patuk sebagai dasar, merah secang wedang uwuh sebagai aksen */
+/* Area tamu (landing + pelanggan), arah "Cakrawala": arang + emas pucat dari logo, dasar putih/abu netral (bukan krem), merah secang sebagai aksen */
 .tamu-ui {
-  --color-kopi-50: #e9ebe4;
-  --color-kopi-100: #dfe2d8;
-  --color-kertas: #fbf8f1;
-  --color-kertas-tua: #f1ede2;
+  --color-kopi-50: #f3f3f1;
+  --color-kopi-100: #e8e7e3;
+  --color-kopi-200: #d9d6cf;
+  --color-kopi-300: #bcb6ab;
+  --color-kopi-400: #7c7268;
+  --color-kopi-500: #6a6058;
+  --color-kopi-600: #5b524a;
+  --color-kopi-700: #443c35;
+  --color-kopi-800: #2f2924;
+  --color-kopi-900: #1f1a16;
+  --color-kopi-950: #16120f;
+  --color-kertas: #ffffff;
+  --color-kertas-tua: #ecebe7;
+  --color-emas: #d8c7a1;
   --color-terakota-50: #f8ecea;
   --color-terakota-100: #f0d5d3;
   --color-terakota-200: #e2aeab;
@@ -100,16 +102,49 @@
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --color-kertas: #ffffff;
   --color-kertas-tua: #f5efe7;
+  /* Meja kerja staf: kanvas abu hangat, panel putih, lintasan cekung untuk segmented control */
+  --staff-canvas: #f3f1ed;
+  --staff-line: #e7e2da;
+  --staff-track: #ebe7e0;
   color: var(--color-kopi-900);
   caret-color: var(--color-terakota-700);
+  background-color: var(--staff-canvas);
 }
+
+/* Kartu bungkus = versi gelap kartu meja: palet kopi dibalik, jadi semua utilitas kopi-* ikut terbalik */
+.ticket-dark {
+  --color-kopi-50: #2c241d;
+  --color-kopi-100: #3a3027;
+  --color-kopi-200: #4a3e33;
+  --color-kopi-300: #6d6052;
+  --color-kopi-400: #8f8273;
+  --color-kopi-500: #b3a796;
+  --color-kopi-600: #c9bfb1;
+  --color-kopi-700: #ddd4c7;
+  --color-kopi-800: #ebe4da;
+  --color-kopi-900: #f5f0e9;
+  --color-kopi-950: #fbf8f3;
+  --color-terakota-700: #f0a58a;
+  --staff-line: #3a3027;
+  --staff-track: #2c241d;
+  background-color: #1c1611;
+  border-color: #1c1611;
+  color: var(--color-kopi-900);
+}
+.ticket-dark .text-white { color: #1c1611; }
 
 @layer base {
   html {
     -webkit-tap-highlight-color: transparent;
     scroll-behavior: smooth;
+    /* Ruang scrollbar selalu disediakan → halaman tidak bergeser saat isi jadi lebih panjang dari layar */
+    scrollbar-gutter: stable;
+    overflow-y: scroll; /* cadangan untuk browser yang belum menghormati scrollbar-gutter di root */
     color-scheme: light;
-    scrollbar-color: var(--color-kopi-300) var(--color-kopi-50);
+  }
+  /* Layar staf: kanvas root disamakan dengan latar staf supaya jalur scrollbar menyatu */
+  html:has(.staff-ui) {
+    background-color: #f3f1ed;
   }
   body {
     @apply bg-kopi-50 font-sans text-kopi-900 antialiased;
@@ -122,9 +157,14 @@
   h1, h2 {
     text-wrap: balance;
   }
-  /* Gambarino hanya punya 400: jangan biarkan browser membuat tebal palsu */
+  /* Hanya bobot yang dimuat yang dipakai: jangan biarkan browser membuat tebal palsu */
   .font-display {
     font-synthesis: none;
+  }
+  /* Judul area tamu: Cabinet Grotesk tebal; kelas font-* di elemen tetap menang (layer utilities) */
+  .tamu-ui .font-display {
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
   p {
     text-wrap: pretty;
@@ -163,5 +203,28 @@
   }
   .no-print {
     display: none !important;
+  }
+}
+
+/* Scrollbar klasik yang selalu tampil (bukan overlay yang hilang sendiri) */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-kopi-300);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-kopi-400);
+}
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--color-kopi-300) transparent;
   }
 }

@@ -1,91 +1,81 @@
 import { Link } from 'react-router-dom';
-import { MapPin, RotateCcw } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import { site } from '../../data/site';
 import { openStatus } from '../../utils/openStatus';
-import { Postcard, Postmark } from '../Postcard';
-import { btnPrimary, btnSecondary, cx } from '../ui';
+import { btn, cx } from '../ui';
 
-export const wrap = 'mx-auto w-full max-w-[1240px] px-5 sm:px-8 lg:px-12';
+export const wrap = 'mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-12 2xl:px-16';
+// Satu frame = satu layar di desktop (header 72px); HP tinggi ikut isi
+export const frame = 'screen-frame relative flex flex-col justify-center py-16 lg:min-h-[calc(100svh-72px)] lg:py-12';
+export const h2 = 'font-display text-[clamp(34px,4vw,72px)] font-bold leading-[1.04] tracking-[-0.025em]';
+export const btnRed = cx(btn, 'rounded-[8px] bg-terakota-700 text-white hover:bg-terakota-800');
 
 export default function Hero({ heroRef }) {
   const status = openStatus();
+  const facts = [
+    { value: site.rating.score, label: `${site.rating.count} ulasan Google` },
+    { value: '35 menit', label: 'dari Kota Yogyakarta' },
+    { value: '10–20', label: 'buka setiap hari' },
+  ];
 
   return (
     <section
       ref={heroRef}
-      className="screen-frame relative flex flex-col lg:h-[calc(100svh-72px)] lg:min-h-[640px]"
+      className="screen-frame relative isolate flex min-h-[max(560px,calc(100svh-72px))] flex-col justify-end overflow-hidden bg-kopi-950 text-white lg:h-[calc(100svh-72px)] lg:min-h-[600px]"
     >
-      <div className={cx(wrap, 'flex flex-col gap-6 pt-6 lg:flex-row lg:items-start lg:justify-between lg:gap-10 lg:pt-5')}>
-        <h1 className="font-display text-[clamp(52px,10vw,150px)] leading-[0.86] lg:shrink-0 tracking-[-0.03em] text-kopi-950">
-          Wedang Uwuh
-          <span className="block pl-[1.05em]">Bu Ngadi</span>
-        </h1>
+      <img
+        src={site.photos.hero}
+        alt="Balkon kayu lantai dua dengan lampu anyaman, menghadap perbukitan Patuk dan Gunung Merapi"
+        width={1440}
+        height={960}
+        fetchPriority="high"
+        data-hero-photo
+        className="absolute inset-0 -z-10 size-full object-cover object-[60%_40%]"
+      />
+      {/* Gelap di bawah hanya untuk keterbacaan judul, foto tetap utuh di atas */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgb(22_18_15/0.94)_0%,rgb(22_18_15/0.6)_40%,rgb(22_18_15/0)_72%)]"
+      />
 
-        <div className="max-w-[340px] lg:pt-7">
-          <p className="inline-flex items-center gap-2 text-[13px] font-semibold text-kopi-900">
-            <span className={cx('size-2 rounded-full', status.open ? 'bg-daun' : 'bg-kopi-400')} aria-hidden="true" />
+      <div className={cx(wrap, 'grid gap-10 pb-10 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-16 lg:pb-14')}>
+        <div>
+          <p data-anim="up" className="inline-flex items-center gap-2 rounded-full bg-white/12 px-3 py-1.5 text-[13px] font-semibold backdrop-blur-sm">
+            <span className={cx('size-2 rounded-full', status.open ? 'bg-[#7bc47f]' : 'bg-white/50')} aria-hidden="true" />
             {status.label}
           </p>
-          <p className="mt-3 text-[15px] leading-[1.65] text-kopi-700">
-            Kedai wedang rempah dan masakan rumahan di perbukitan Patuk, dengan balkon kayu yang menghadap Merapi.
+          <h1 data-reveal className="mt-5 max-w-[19ch] font-display text-[clamp(42px,6.2vw,124px)] font-extrabold leading-[0.96] tracking-[-0.035em]">
+            Wedang uwuh hangat, menghadap Merapi
+          </h1>
+          <p data-anim="up" className="mt-5 max-w-[48ch] text-[16px] leading-[1.65] text-white/80 2xl:max-w-[54ch] 2xl:text-[19px]">
+            Kedai rempah dan masakan rumahan di perbukitan Patuk, Gunungkidul. Duduk di balkon kayu lantai dua sambil
+            menunggu matahari turun.
           </p>
-          <div className="mt-5 flex flex-wrap gap-2.5">
-            <a href={site.mapsUrl} target="_blank" rel="noreferrer" className={cx(btnPrimary, 'rounded-[6px]')}>
+          <div data-anim="up" className="mt-7 flex flex-wrap gap-3">
+            <Link to="/menu" className={btnRed}>
+              Lihat menu
+            </Link>
+            <a
+              href={site.mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className={cx(btn, 'rounded-[8px] border border-white/35 text-white hover:bg-white hover:text-kopi-950')}
+            >
               <MapPin strokeWidth={1.75} className="size-4" aria-hidden="true" />
               Rute ke kedai
             </a>
-            <Link to="/menu" className={cx(btnSecondary, 'rounded-[6px] bg-transparent')}>
-              Lihat menu
-            </Link>
           </div>
         </div>
-      </div>
 
-      <div className="relative mt-8 min-h-[340px] flex-1 lg:mt-7 lg:min-h-0">
-        <img
-          src={site.photos.hero}
-          alt="Balkon kayu lantai dua dengan lampu anyaman, menghadap perbukitan Patuk dan Gunung Merapi"
-          width={1440}
-          height={960}
-          fetchPriority="high"
-          data-parallax
-          className="absolute inset-0 size-full object-cover object-[50%_57%]"
-        />
-
-        <Postcard
-          label="Kartu pos dari kedai. Tekan untuk membalik dan melihat jam buka serta alamat."
-          className="absolute right-4 bottom-5 h-[168px] w-[240px] rotate-[4deg] sm:right-8 lg:bottom-auto lg:-top-10 lg:right-[7%] lg:h-[214px] lg:w-[306px]"
-          front={
-            <span className="relative block size-full overflow-hidden">
-              <img
-                src={site.photos.jamuPatuk}
-                alt="Tiga gelas jamu di pagar balkon kayu menghadap lembah Patuk"
-                width={798}
-                height={1024}
-                className="size-full object-cover object-[50%_70%]"
-              />
-              <span className="absolute bottom-3 left-4 font-display text-[24px] leading-none text-white [text-shadow:0_2px_12px_rgb(0_0_0/0.55)] lg:text-[30px]">
-                Salam dari Patuk
-              </span>
-              <span className="absolute top-2.5 right-2.5 grid size-8 place-items-center rounded-full bg-black/35 text-white">
-                <RotateCcw strokeWidth={1.75} className="size-4" aria-hidden="true" />
-              </span>
-            </span>
-          }
-          back={
-            <span className="relative grid size-full grid-cols-[1.15fr_1fr] gap-3 px-4 py-4 text-kopi-900 lg:px-5 lg:py-5">
-              <span className="border-r border-kopi-200 pr-3 font-display text-[16px] leading-[1.25] lg:text-[19px]">
-                Mampir sore, ya. Mataharinya turun pas di depan balkon.
-              </span>
-              <span className="flex flex-col justify-end gap-1.5 pt-14 text-[11px] leading-snug text-kopi-700 lg:pt-16 lg:text-[12px]">
-                <span className="border-b border-kopi-200 pb-1">Setiap hari 10.00–20.00</span>
-                <span className="border-b border-kopi-200 pb-1">Jl. Patuk–Tawang KM 4</span>
-                <span className="border-b border-kopi-200 pb-1">Gunungkidul</span>
-              </span>
-              <Postmark lines={['PATUK', '★', 'GUNUNGKIDUL']} className="absolute top-2.5 right-2.5 size-[50px] text-[7px] lg:size-[64px] lg:text-[8px]" />
-            </span>
-          }
-        />
+        <dl className="grid grid-cols-3 gap-4 border-t border-white/20 pt-5 lg:grid-cols-1 lg:gap-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
+          {facts.map((f) => (
+            <div key={f.label} data-anim="up">
+              <dt className="sr-only">{f.label}</dt>
+              <dd className="font-display text-[clamp(24px,2.6vw,48px)] font-bold leading-none tabular-nums text-emas">{f.value}</dd>
+              <dd className="mt-1.5 text-[12.5px] leading-snug text-white/70">{f.label}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

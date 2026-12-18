@@ -15,7 +15,6 @@ export const site = {
   hours: [
     { day: 'Senin – Minggu', time: '10.00 – 20.00' },
   ],
-  eventCapacity: '70–100 orang',
   logo: '/images/logo-bungadi.webp',
   photos: {
     hero: '/images/suasana-kedai.webp',
