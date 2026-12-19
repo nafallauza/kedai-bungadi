@@ -8,14 +8,7 @@ import { formatDate, formatRupiah } from '../../utils/format';
 import { ACTIVE_STATUSES, ORDER_LATE_MINUTES, isPaid } from '../../utils/order';
 import { deltaPct } from '../../utils/salesSummary';
 import { ColumnChart, RankedBars } from '../../components/charts';
-import { Loading, PageHeader, Segmented, cx, panel } from '../../components/ui';
-
-const PERIODS = [
-  { days: 1, label: 'Hari ini' },
-  { days: 7, label: '7 hari' },
-  { days: 14, label: '14 hari' },
-  { days: 30, label: '30 hari' },
-];
+import { AdminSkeleton, PageHeader, PeriodPicker, cx, makePeriod, panel } from '../../components/ui';
 
 function Delta({ value, before }) {
   const pct = deltaPct(value, before);
@@ -96,21 +89,26 @@ function Attention() {
 }
 
 export default function SummaryPage() {
-  const [days, setDays] = useState(7);
+  const today = dayKey(new Date());
+  const [period, setPeriod] = useState(() => makePeriod('7d', today));
+  const days = Math.round((Date.parse(period.to) - Date.parse(period.from)) / 86400000) + 1;
+  const untilKey = period.to;
   const [summary, setSummary] = useState(null);
 
   useEffect(() => {
     let active = true;
-    const load = () => getSalesSummary(days).then((s) => active && setSummary(s));
+    // Periode yang berakhir sebelum hari ini dihitung sampai akhir hari itu (WIB)
+    const until = untilKey === dayKey(new Date()) ? new Date() : new Date(`${untilKey}T23:59:59+07:00`);
+    const load = () => getSalesSummary(days, until).then((s) => active && setSummary(s));
     load();
     const unsub = subscribe((e) => e.type === 'orders' && load());
     return () => {
       active = false;
       unsub();
     };
-  }, [days]);
+  }, [days, untilKey]);
 
-  if (!summary) return <Loading text="Menghitung ringkasan penjualan…" />;
+  if (!summary) return <AdminSkeleton />;
 
   const peakHour = summary.hourly.reduce(
     (best, h) => (h.orders > best.orders ? h : best),
@@ -142,14 +140,13 @@ export default function SummaryPage() {
     <div className="px-4 py-6 sm:px-6 lg:px-8">
       <PageHeader
         title="Ringkasan"
-        subtitle={`Dibanding ${isToday ? 'hari yang sama minggu lalu, sampai jam ini' : `${days} hari sebelumnya`}. Riwayat lama masih data contoh.`}
+        subtitle={
+          period.id === 'today'
+            ? 'Dibanding hari yang sama minggu lalu, sampai jam ini.'
+            : `${formatDate(`${period.from}T12:00:00+07:00`)} sampai ${formatDate(`${period.to}T12:00:00+07:00`)}, dibanding ${days} hari sebelumnya.`
+        }
       >
-        <Segmented
-          label="Periode"
-          value={days}
-          onChange={setDays}
-          options={PERIODS.map((p) => ({ id: p.days, label: p.label }))}
-        />
+        <PeriodPicker label="Periode" value={period} onChange={setPeriod} today={today} />
       </PageHeader>
 
       <Attention />
@@ -196,7 +193,7 @@ export default function SummaryPage() {
                 value: d.revenue,
               }))}
               format={formatRupiah}
-              labelEvery={days > 14 ? 3 : 1}
+              labelEvery={Math.max(1, Math.ceil(days / 14))}
               caption="Pendapatan harian Wedang Uwuh Bu Ngadi"
             />
           )}

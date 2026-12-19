@@ -1,11 +1,10 @@
 import { useMemo, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Banknote, ChevronLeft, ChevronRight, Download, QrCode } from 'lucide-react';
-import { useOrders } from '../../lib/hooks';
-import { HISTORY_DAYS, generateSalesHistory } from '../../data/salesSample';
+import { Banknote, Download, QrCode } from 'lucide-react';
+import { useTransactions } from '../../lib/hooks';
 import { formatRupiah } from '../../utils/format';
-import { dailyReport, dayKey, filterRows, historyToRows, shiftDay, toCsv } from '../../utils/dailyReport';
-import { Loading, PageHeader, PaymentBadge, Segmented, StatusBadge, btn, cx, iconBtn, panel } from '../../components/ui';
+import { dailyReport, dayKey, filterRows, toCsv } from '../../utils/dailyReport';
+import { AdminSkeleton, PageHeader, PaymentBadge, PeriodPicker, Segmented, StatusBadge, btn, cx, makePeriod, panel } from '../../components/ui';
 
 const longDate = (day) =>
   new Date(`${day}T12:00:00+07:00`).toLocaleDateString('id-ID', {
@@ -15,12 +14,15 @@ const longDate = (day) =>
 const timeWib = (iso) =>
   new Date(iso).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
 
+const shortDate = (iso) =>
+  new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' });
+
 const itemSummary = (items) => items.map((it) => `${it.qty}× ${it.name}${it.choice ? ` ${it.choice.toLowerCase()}` : ''}`).join(', ');
 
-function downloadCsv(list, day) {
+function downloadCsv(list, name) {
   // BOM supaya Excel membaca huruf UTF-8 dengan benar
   const url = URL.createObjectURL(new Blob(['﻿', toCsv(list)], { type: 'text/csv;charset=utf-8' }));
-  const a = Object.assign(document.createElement('a'), { href: url, download: `transaksi-${day}.csv` });
+  const a = Object.assign(document.createElement('a'), { href: url, download: `transaksi-${name}.csv` });
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -36,12 +38,13 @@ function Method({ method }) {
   );
 }
 
-function Row({ r }) {
+function Row({ r, withDate }) {
   const cancelled = r.status === 'dibatalkan';
   const who = r.orderType === 'bungkus' ? 'Bungkus' : r.tableName;
   return (
-    <li className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1.5 px-4 py-3.5 sm:px-5 lg:grid-cols-[56px_minmax(0,1fr)_minmax(0,1.5fr)_150px_104px] lg:items-center lg:gap-y-0">
+    <li className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1.5 px-4 py-3.5 sm:px-5 lg:grid-cols-[96px_minmax(0,1fr)_minmax(0,1.5fr)_150px_104px] lg:items-center lg:gap-y-0">
       <p className="text-[13px] tabular-nums text-kopi-600 lg:order-none">
+        {withDate && <span className="mr-1.5">{shortDate(r.createdAt)}</span>}
         {timeWib(r.createdAt)}
         <span className="ml-2 font-semibold text-kopi-950 lg:hidden">{r.code ?? 'Contoh'}</span>
       </p>
@@ -75,18 +78,17 @@ function Row({ r }) {
 }
 
 export default function TransactionsPage() {
-  const { data: orders, loading } = useOrders();
   const today = dayKey(new Date());
-  const [day, setDay] = useState(today);
+  const [period, setPeriod] = useState(() => makePeriod('today', today));
+  const { from, to } = period;
+  const { data: orders, loading, pending, error, reload } = useTransactions(from, to);
   const [filter, setFilter] = useState(useLocation().state?.filter ?? 'semua');
 
-  const history = useMemo(() => historyToRows(generateSalesHistory()), []);
-  const report = useMemo(() => dailyReport([...(orders ?? []), ...history], day), [orders, history, day]);
+  const report = useMemo(() => dailyReport(orders ?? [], from, to), [orders, from, to]);
   const rows = filterRows(report.list, filter);
-  const minDay = shiftDay(today, -HISTORY_DAYS);
   const hasSample = report.list.some((r) => r.sample);
 
-  if (loading) return <Loading text="Memuat transaksi…" />;
+  if (loading) return <AdminSkeleton />;
 
   const kpis = [
     {
@@ -117,55 +119,20 @@ export default function TransactionsPage() {
 
   return (
     <div className="px-4 py-6 sm:px-6 lg:px-8">
-      <PageHeader title="Transaksi" subtitle={`${longDate(day)}, jam WIB`}>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center rounded-[10px] bg-(--staff-track) p-[3px]">
-            <button
-              type="button"
-              className={iconBtn}
-              onClick={() => setDay(shiftDay(day, -1))}
-              disabled={day <= minDay}
-              aria-label="Hari sebelumnya"
-            >
-              <ChevronLeft strokeWidth={1.75} className="size-5" />
-            </button>
-            <input
-              type="date"
-              value={day}
-              min={minDay}
-              max={today}
-              onChange={(e) => e.target.value && setDay(e.target.value)}
-              aria-label="Pilih tanggal"
-              className="min-h-[44px] rounded-[8px] bg-white px-3 text-[14px] font-medium text-kopi-950 shadow-[0_1px_2px_rgb(21_17_13/0.06)]"
-            />
-            <button
-              type="button"
-              className={iconBtn}
-              onClick={() => setDay(shiftDay(day, 1))}
-              disabled={day >= today}
-              aria-label="Hari berikutnya"
-            >
-              <ChevronRight strokeWidth={1.75} className="size-5" />
-            </button>
-          </div>
-          {day !== today && (
-            <button type="button" onClick={() => setDay(today)} className="min-h-[44px] rounded-[8px] px-3 text-[14px] font-semibold text-kopi-700 hover:bg-kopi-100">
-              Hari ini
-            </button>
-          )}
-          <button
-            type="button"
-            onClick={() => downloadCsv(rows, day)}
-            disabled={rows.length === 0}
-            className={cx(btn, 'min-h-[44px] bg-kopi-950 px-4 text-white hover:bg-kopi-800')}
-          >
-            <Download strokeWidth={1.75} className="size-4" aria-hidden="true" />
-            Unduh CSV
-          </button>
-        </div>
+      <PageHeader title="Transaksi" subtitle={`${from === to ? longDate(from) : `${longDate(from)} sampai ${longDate(to)}`}, jam WIB`}>
+        <PeriodPicker label="Periode transaksi" value={period} onChange={setPeriod} today={today} />
+        <button
+          type="button"
+          onClick={() => downloadCsv(rows, from === to ? from : `${from}_${to}`)}
+          disabled={rows.length === 0}
+          className={cx(btn, 'min-h-[46px] bg-kopi-950 px-4 text-white hover:bg-kopi-800')}
+        >
+          <Download strokeWidth={1.75} className="size-4" aria-hidden="true" />
+          Unduh CSV
+        </button>
       </PageHeader>
 
-      <section aria-label="Rekap hari ini" className="mt-6 grid grid-cols-2 gap-3 xl:grid-cols-4">
+      <section aria-label="Rekap periode" className="mt-6 grid grid-cols-2 gap-3 xl:grid-cols-4">
         {kpis.map((k) => (
           <div key={k.label} className={cx(panel, 'px-4 py-4 sm:px-5')}>
             <p className="text-[12.5px] font-medium text-kopi-600">{k.label}</p>
@@ -186,26 +153,35 @@ export default function TransactionsPage() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Segmented label="Saring transaksi" value={filter} onChange={setFilter} options={filters} className="max-w-full overflow-x-auto" />
           {hasSample && (
-            <p className="text-[12.5px] text-kopi-600">Tanggal ini memakai riwayat contoh, belum dari kasir asli.</p>
+            <p className="text-[12.5px] text-kopi-600">Periode ini memakai riwayat contoh, belum dari kasir asli.</p>
           )}
         </div>
 
         <div className={cx(panel, 'mt-3 overflow-hidden')}>
-          <div className="hidden grid-cols-[56px_minmax(0,1fr)_minmax(0,1.5fr)_150px_104px] gap-x-4 bg-(--staff-track)/60 px-5 py-2.5 text-[12.5px] font-medium text-kopi-600 lg:grid">
+          <div className="hidden grid-cols-[96px_minmax(0,1fr)_minmax(0,1.5fr)_150px_104px] gap-x-4 bg-(--staff-track)/60 px-5 py-2.5 text-[12.5px] font-medium text-kopi-600 lg:grid">
             <span>Jam</span>
             <span>Struk</span>
             <span>Pesanan</span>
             <span>Bayar</span>
             <span className="text-right">Total</span>
           </div>
-          {rows.length === 0 ? (
+          {error && pending ? (
+            <div className="px-5 py-12 text-center text-[14px] text-[#b42318]" role="alert">
+              <p>Transaksi gagal dimuat: {error}</p>
+              <button type="button" onClick={reload} className={cx(btn, 'mt-3 border border-(--staff-line) bg-white text-kopi-900')}>
+                Coba lagi
+              </button>
+            </div>
+          ) : pending ? (
+            <p className="px-5 py-12 text-center text-[14px] text-kopi-600">Memuat transaksi…</p>
+          ) : rows.length === 0 ? (
             <p className="px-5 py-12 text-center text-[14px] text-kopi-600">
-              {report.list.length === 0 ? 'Belum ada transaksi di tanggal ini.' : 'Tidak ada transaksi yang cocok dengan saringan ini.'}
+              {report.list.length === 0 ? 'Belum ada transaksi di periode ini.' : 'Tidak ada transaksi yang cocok dengan saringan ini.'}
             </p>
           ) : (
             <ul className="divide-y divide-(--staff-line)">
               {rows.map((r) => (
-                <Row key={r.id} r={r} />
+                <Row key={r.id} r={r} withDate={from !== to} />
               ))}
             </ul>
           )}

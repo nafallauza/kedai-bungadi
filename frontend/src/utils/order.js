@@ -1,4 +1,4 @@
-// Alur status pesanan: diterima → diproses → siap diantar → selesai
+// Alur status pesanan: diterima → diproses → siap diambil → selesai
 export const STATUS_FLOW = ['diterima', 'diproses', 'siap_diantar', 'selesai'];
 
 export const ORDER_STATUS = {
@@ -14,18 +14,18 @@ export const ORDER_STATUS = {
     customerText: 'Sedang disiapkan di dapur. Perkiraan siap sekitar 10 menit lagi.',
     badge: 'bg-[#eef4fb] text-[#1d4ed8] ring-1 ring-[#c9dcf7]',
     dot: 'bg-[#1d4ed8]',
-    action: 'Siap diantar',
+    action: 'Siap diambil',
   },
   siap_diantar: {
-    label: 'Siap diantar',
-    customerText: 'Pesanan sudah siap dan sedang diantar ke mejamu.',
+    label: 'Siap diambil',
+    customerText: 'Pesanan sudah siap. Silakan ambil di meja kasir.',
     badge: 'bg-[#edf7f0] text-[#166534] ring-1 ring-[#c2e4cc]',
     dot: 'bg-[#15803d]',
     action: 'Tandai selesai',
   },
   selesai: {
     label: 'Selesai',
-    customerText: 'Pesanan sudah diantar ke meja. Selamat menikmati!',
+    customerText: 'Pesanan sudah diambil. Selamat menikmati!',
     badge: 'bg-kopi-100 text-kopi-700 ring-1 ring-kopi-200',
     dot: 'bg-kopi-500',
     action: 'Selesai',
@@ -89,12 +89,16 @@ export const countItems = (items) => items.reduce((sum, it) => sum + it.qty, 0);
 // Kunci keranjang: "menuId", atau "menuId:pilihan" untuk menu dengan pilihan (panas/es, dadar/ceplok)
 export const cartKey = (menuId, choiceId) => (choiceId ? `${menuId}:${choiceId}` : menuId);
 
+// Normalisasi catatan keranjang: mendukung array per porsi maupun string lama di sessionStorage
+export const normalizeNotes = (val) => (Array.isArray(val) ? val : val ? [String(val)] : []);
+
 // Catatan per porsi → baris pesanan: porsi dengan catatan sama digabung (tanpa catatan lebih dulu)
 // mis. qty 3, ['tanpa es', '', ''] → [{ qty 2, note '' }, { qty 1, note 'tanpa es' }]
 export function groupPortionNotes(qty, notes = []) {
+  const list = normalizeNotes(notes);
   const counts = new Map();
   for (let i = 0; i < qty; i += 1) {
-    const note = (notes[i] ?? '').trim();
+    const note = (list[i] ?? '').trim();
     counts.set(note, (counts.get(note) ?? 0) + 1);
   }
   return [...counts]
@@ -102,13 +106,20 @@ export function groupPortionNotes(qty, notes = []) {
     .sort((a, b) => (b.note === '') - (a.note === ''));
 }
 
-// Isi keranjang → baris pesanan lengkap dengan pilihan, harga, dan catatan dapur per item
+// Isi keranjang → baris pesanan lengkap dengan pilihan, harga, dan catatan per porsi
 export function cartLines(menu, cart, itemNotes = {}) {
   return Object.entries(cart).flatMap(([key, qty]) => {
     const [menuId, choiceId] = key.split(':');
     const item = menu.find((m) => m.id === menuId);
     if (!item) return [];
     const choice = item.option?.choices.find((c) => c.id === choiceId);
+    const raw = normalizeNotes(itemNotes[key]);
+    const notes = Array.from({ length: qty }, (_, i) => raw[i] ?? '');
+    const grouped = groupPortionNotes(qty, notes);
+    const noteSummary = grouped
+      .filter((g) => g.note)
+      .map((g) => (qty > 1 ? `${g.qty}× ${g.note}` : g.note))
+      .join('; ');
     return [
       {
         key,
@@ -119,10 +130,24 @@ export function cartLines(menu, cart, itemNotes = {}) {
         choice: choice?.name ?? null,
         price: choice?.price ?? item.price,
         qty,
-        note: itemNotes[key] ?? '',
+        notes,
+        note: noteSummary,
       },
     ];
   });
+}
+
+// Pecah baris keranjang berdasarkan catatan per porsi agar dapur melihat catatan tiap porsi secara akurat
+export function expandOrderItems(lines) {
+  return lines.flatMap((l) =>
+    groupPortionNotes(l.qty, l.notes ?? (l.note ? [l.note] : [])).map((g) => ({
+      menuId: l.menuId,
+      choiceId: l.choiceId,
+      choice: l.choice,
+      qty: g.qty,
+      note: g.note,
+    })),
+  );
 }
 
 export const lineName = (line) => (line.choice ? `${line.name} (${line.choice})` : line.name);
